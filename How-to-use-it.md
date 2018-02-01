@@ -77,25 +77,25 @@
 
 
    Keyboard Shortcuts:  
-	'r' Label currently selected clicks as false  
-	'f' Label all clicks in current window as false  
-	'i' Label currently selected clicks as true (does not work if brush color is red,yellow, or bright green)  
-	't' Label all clicks in current window as true  
-	'm' Label all clicks in current window as misidentified  
-	'y' Display summary info for only currently selected clicks (mean spectrum and mean timeseries will be shown in black)  
-	'u' Update window contents according to current brush selection and color  
-	'j' Jump to a non-consecutive session (prompt in matlab command window will ask you for a session number  
-	'b' Go back one bout  
-	'a' Adjust LTSA contrast and brightness  
-	's' Update maximum ICI scale  
-	'<' Change RMS threshold in plot 51  
-	':' Change PP threshold in plot 51 
-	'^' Change high frequency threshold in plot 51  
-	'!' Change frequency scale in plot 53
-	'^' Change high frequency threshold in plot 53  
-     	'd' Change recieved level scale on top subplot of fig 201  
-    	'x' or 'z' Test a random subset of detections to estimate false positive cue rate  
-    	'w' Test a random subset of time bins to estimate false positive bin rate  
+	`r` Label currently selected clicks as false  
+	`f` Label all clicks in current window as false  
+	`i` Label currently selected clicks as true (does not work if brush color is red,yellow, or bright green)  
+	`t` Label all clicks in current window as true  
+	`m` Label all clicks in current window as misidentified  
+	`y` Display summary info for only currently selected clicks (mean spectrum and mean timeseries will be shown in black)  
+	`u' Update window contents according to current brush selection and color  
+	`j` Jump to a non-consecutive session (prompt in Matlab command window will ask you for a session number  
+	`b` Go back one bout  
+	`a` Adjust LTSA contrast and brightness  
+	`s` Update maximum ICI scale  
+	`<` Change RMS threshold in plot 51  
+	`:` Change PP threshold in plot 51 
+	`^` Change high frequency threshold in plot 51  
+	`!` Change frequency scale in plot 53
+	`^` Change high frequency threshold in plot 53  
+     	`d` Change received level scale on top subplot of fig 201  
+    	`x` or `z` Test a random subset of detections to estimate false positive cue rate  
+    	`w` Test a random subset of time bins to estimate false positive bin rate  
 
    - **Output:**  
      `*ID.mat` - This file contains a 2xn matrix in which the first column contains the detection time, and the second column contains an ID number associated with that detection. The ID number is given by the brush color used by the analyste to identify that detection type.  
