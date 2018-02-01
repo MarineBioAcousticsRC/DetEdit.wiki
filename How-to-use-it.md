@@ -1,1 +1,1 @@
-something
+To use DetEdit we need the TPWS files
