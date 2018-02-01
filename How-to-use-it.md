@@ -83,7 +83,7 @@
 	`t` Label all clicks in current window as true  
 	`m` Label all clicks in current window as misidentified  
 	`y` Display summary info for only currently selected clicks (mean spectrum and mean timeseries will be shown in black)  
-	`u' Update window contents according to current brush selection and color  
+	`u` Update window contents according to current brush selection and color  
 	`j` Jump to a non-consecutive session (prompt in Matlab command window will ask you for a session number  
 	`b` Go back one bout  
 	`a` Adjust LTSA contrast and brightness  
@@ -98,7 +98,7 @@
     	`w` Test a random subset of time bins to estimate false positive bin rate  
 
    - **Output:**  
-     `*ID.mat` - This file contains a 2xn matrix in which the first column contains the detection time, and the second column contains an ID number associated with that detection. The ID number is given by the brush color used by the analyste to identify that detection type.  
+     `*ID.mat` - This file contains a 2xn matrix in which the first column contains the detection time, and the second column contains an ID number associated with that detection. The ID number is given by the brush color used by the analyst to identify that detection type.  
 
      `*FD.mat` - This file contains a 1Xn vector consisting of the times of all detections marked as false positives by the user.  
 
