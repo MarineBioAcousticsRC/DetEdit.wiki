@@ -3,7 +3,7 @@
 ##### Edetect.m   
 
   `Edetect` is a basic energy detector designed for use with xwav files. Used for beaked whale detections. 
-            * Ask Kait Frasier for code on dolphin detections or Alba Solsona Berga on sperm whales detections.
+            (* Ask Kait Frasier for code on dolphin detections or Alba Solsona Berga on sperm whales detections).
   
   - **Input:**  
     User is prompted to supply inputs including:  
