@@ -1,7 +1,6 @@
 #### 1. Detect
 
-##### Edetect.m  (used for beaked whale detections) 
-Ask Kait Frasier for dolphin detections or Alba Solsona Berga for sperm whales detections.
+##### Edetect.m  (used for beaked whale detections)* 
 
   `Edetect` is a basic energy detector designed for use with xwav files.
   
