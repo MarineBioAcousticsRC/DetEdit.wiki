@@ -1,4 +1,18 @@
-#### 1. Detect
+#### 1. Create LTSA
+   `mkLtsa`creates Long-Term Spectral Averages (LTSA) from WAV or XWAV files. An LTSA is a compressed format to view large 
+           datasets. It accepts 4 filename formats:
+     1.  yymmdd-HHMMSS
+     2.  yymmdd_HHMMSS
+     3.  yyyymmdd_HHMMSS 
+     4.  yymmddHHMMSS
+     5.  yyyymmddTHHMMS
+
+   - **Input:**
+     User is prompted to enter directory path with audio files, to store .ltsa file, and specify parameters. 
+
+
+
+#### 2. Detect
 
 ##### Edetect.m   
 
@@ -22,7 +36,7 @@
      MUSN = unfiltered timeseries  
      MUSP = unfiltered spectrum  
 
-#### 2. Make LTSA snippets
+#### 3. Make LTSA snippets
 
 ##### mkLTSAsessions.m  
   `mkLTSAsessions` prepares small LTSAs for each detection bout.  
@@ -43,7 +57,7 @@
   - **Output:**  
    A `*_LTSA.mat` file is produced.
 
-#### 3. Edit detections
+#### 4. Edit detections
 
 ##### detEdit.m
 
@@ -108,7 +122,7 @@
 
      NOTE: `ID.mat`,`FD.mat`, and `MD.mat` files are updated each time a bout is edited.
 
-#### 4. Update detections
+#### 5. Update detections
 
 ##### modDet.m
 
