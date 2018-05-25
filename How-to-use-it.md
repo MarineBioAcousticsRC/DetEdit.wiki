@@ -1,11 +1,11 @@
 #### 1. Create LTSA
    `mkLtsa`creates Long-Term Spectral Averages (LTSA) from WAV or XWAV files. An LTSA is a compressed format to view large 
            datasets. It accepts 4 filename formats:
-     1.  yymmdd-HHMMSS
-     2.  yymmdd_HHMMSS
-     3.  yyyymmdd_HHMMSS 
-     4.  yymmddHHMMSS
-     5.  yyyymmddTHHMMS
+##### 1.  yymmdd-HHMMSS
+##### 2.  yymmdd_HHMMSS
+##### 3.  yyyymmdd_HHMMSS 
+##### 4.  yymmddHHMMSS
+##### 5.  yyyymmddTHHMMS
 
    - **Input:**
      User is prompted to enter directory path with audio files, to store .ltsa file, and specify parameters. 
