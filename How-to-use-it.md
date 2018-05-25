@@ -2,6 +2,10 @@
    `mkLtsa`creates Long-Term Spectral Averages (LTSA) from WAV or XWAV files. An LTSA is a compressed format to view large 
            datasets. 
    -**It accepts 4 filename formats:**
+     MPP = peak to peak amplitudes  
+     MTT = time  
+     MSN = timeseries (bandpassed)  
+     MSP = spectrum (bandpassed)  
      1.  `yymmdd-HHMMSS`
      2.  `yymmdd_HHMMSS`
      3.  `yyyymmdd_HHMMSS` 
