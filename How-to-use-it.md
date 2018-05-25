@@ -10,6 +10,8 @@
    - **Input:**
      User is prompted to enter directory path with audio files, to store .ltsa file, and specify parameters. 
 
+   - **Output:**
+     A `*LTSAout.ltsa` file is produced.
 
 
 #### 2. Detect
