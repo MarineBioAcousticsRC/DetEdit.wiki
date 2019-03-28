@@ -250,7 +250,7 @@ Other keyboard shortcuts to modify the interface settings, this will prompt the 
 
 ## Data Analysis
 1. <a href="#FPR">False Positive Rate Evaluation</a>
-1. <a href="#ModDet">Modify Annoation Files</a>
+1. <a href="#ModDet">Modify Annotation Files</a>
 1. <a href="#Sum">Summarize Parameters</a>
 
 <a name='FPR'/>
