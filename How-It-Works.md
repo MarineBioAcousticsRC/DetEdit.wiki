@@ -12,8 +12,8 @@
 ## Flow Chart
 
 The following diagram shows the processing pipeline to get all the parameters and run the interface:
-**!!!need to update fig with new names!!!**
-![FlowChart](https://user-images.githubusercontent.com/29802707/55043134-eccbc280-4ff1-11e9-9595-7dfac3d8e08f.png)
+
+![FlowChart](https://user-images.githubusercontent.com/29802707/55193057-31c33680-5163-11e9-9c5b-dc7e2d35a242.png)
 
 
 <a name='Init'/>
