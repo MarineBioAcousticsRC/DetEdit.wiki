@@ -160,7 +160,6 @@ If given a species code, the specific parameter preferences will override the de
 
 1. <a href="#AnnotFiles">Annotation and classification</a>
 1. <a href="#Tools">Editing tools</a>
-1. <a href="#FPR">False Positive Rate</a>
 
 Using a script containing your data settings (see [yourDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/yourDataSettings.m) for example), you can invoke the interface as follows:
 
