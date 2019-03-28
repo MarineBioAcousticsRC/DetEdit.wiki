@@ -1,11 +1,11 @@
 ## Typical Workflow
 
 1. <a href="#Flow">Flow Chart</a>
-1. <a href="#Init">Initial data preparation</a>
-1. <a href="#UserSet">User data settings</a>
-1. <a href="#SpSet">Species data settings</a>
+1. <a href="#Init">Initial Data Preparation</a>
+1. <a href="#UserSet">User Data Settings</a>
+1. <a href="#SpSet">Species Data Settings</a>
 1. <a href="#DetEdit">DetEdit Interface</a>
-1. <a href="#ModDet">Modify annotation files</a>
+1. <a href="#Analysis">Data Analysis</a>
 
 <a name='Flow'/>
 
@@ -110,7 +110,7 @@ Assumming [mkLTSAsessions](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob
 
 <a name='UserSet'/>
 	  
-## User data settings script
+## User Data Settings Script
 
 Before invoking any of the analysis ([mkLTSAsessions](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/mkLTSAsessions.m), [detEdit](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/detEdit.m), [modDet](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/modDet.m), or [summaryParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/SumPPICIBin.m)), create your data settings script to define directories and parameters. Examples of data settings scripts are found in `DetEdit\Settings` folder. You can make different versions of these templates, with different names for different species, sites or analysis.
 
@@ -132,7 +132,7 @@ More parameter preferences can be specified to override default parameters (see 
 
 <a name='SpSet'/>
 
-## Species data settings script
+## Species Data Settings Script
 
 *DetEdit* is provided with [initSpParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initSpParams.m) with signal-specific parameters for the 4 different analysis ([mkLTSAsessions](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/mkLTSAsessions.m), [detEdit](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/detEdit.m), [modDet](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/modDet.m), and [summaryParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/SumPPICIBin.m)). Different odontocete species parameters and other signals are given in [initSpParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initSpParams.m)
 
@@ -245,6 +245,11 @@ Other keyboard shortcuts to modify the interface settings, this will prompt the 
 |'<'|Change dB RMS threshold|
 |`:`|Change dB Peak-to-peak threshold|	
 |`^`|Change high-frequency threshold|
+
+
+<a name='Analysis'/>
+
+## Data Analysis
 
 ++++++++++++++ continue editing +++++++++++++++++++
 
