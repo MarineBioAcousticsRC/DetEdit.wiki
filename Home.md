@@ -1,6 +1,7 @@
+
+
 ![gratefulDetEdit_opt](https://user-images.githubusercontent.com/29802707/55186161-194b2000-5153-11e9-848a-2cc1eed55222.png)
 
-A graphical user interface for annotating and editing events detected in long-term acoustic monitoring data
 
 
 
