@@ -186,7 +186,7 @@ After, the interface panels will be displayed. Arrange the panel as you wish for
 ### 1. Annotation and classification
 
 Annotation files ( `*_TD.mat`, `*_FD.mat`, and `*_ID.mat`) are created if running [detEdit](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/detEdit.m) for the first time for a `*_TPWS.mat` file.
-All detections (stored in `TPWS.mat` file) are displayed in the interface. The annotations or classification you make would be stored in the corresponding annotation files:
+All detections (stored in `TPWS.mat` file) are displayed in the interface. The annotations or classification you make would be stored in the corresponding annotation files, which will be updated each time a bout is edited.
 
 |Annotation File|Description|Color detections|
 |      :--:     |:--        |     :--:       |
@@ -253,7 +253,6 @@ Other keyboard shortcuts to modify the interface settings, this will prompt the 
 1. <a href="#FPR">False Positive Rate Evaluation</a>
 1. <a href="#ModDet">Modify Annoation Files</a>
 1. <a href="#Sum">Summarize Parameters</a>
-++++++++++++++ continue editing +++++++++++++++++++
 
 <a name='FPR'/>
 
@@ -263,7 +262,7 @@ An estimation of the false positive rate of the dataset
 'x' or 'z' Test a random subset of detections to estimate false positive cue rate  
 'w' Test a random subset of time bins to estimate false positive bin rate  
 
-
+++++++++++++++ continue editing +++++++++++++++++++
    - **Output:**  
      `*ID.mat` - This file contains a 2xn matrix in which the first column contains the detection time, and the second column contains an ID number associated with that detection. The ID number is given by the brush color used by the analyste to identify that detection type.  
 
