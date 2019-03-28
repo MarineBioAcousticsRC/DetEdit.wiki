@@ -186,7 +186,7 @@ After, the interface panels will be displayed. Arrange the panel as you wish for
 ### 1. Annotation and classification
 
 Annotation files ( `*_TD.mat`, `*_FD.mat`, and `*_ID.mat`) are created if running [detEdit](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/detEdit.m) for the first time for a `*_TPWS.mat` file.
-All detections (stored in `TPWS.mat` file) are displayed in the interface, and any annotation or classification made is stored in the corresponding annotation files:
+All detections (stored in `TPWS.mat` file) are displayed in the interface. The annotations or classification you make would be stored in the corresponding annotation files:
 
 |Annotation File|Description|Color detections|
 |      :--:     |:--        |     :--:       |
@@ -233,7 +233,7 @@ Keyboard shortcuts:
 |![Brush_icon_default](https://user-images.githubusercontent.com/29802707/55123830-4fd85a80-50c1-11e9-89fc-4ed2a4595350.PNG) + `u`| |Highlights and displays summary info in black outlined (![black_circle](https://user-images.githubusercontent.com/29802707/55113652-1aba1100-509d-11e9-9786-1b171833d579.PNG)) of selected clicks (:warning: but does not change annotation files)|
 | | ![ID_labeling_color_code](https://user-images.githubusercontent.com/29802707/55115755-83f05300-50a2-11e9-9c01-d040c12ffd7a.png)  + `u` |Detections selected as <a href="#IDColor">ID color code</a>|
 
-Other keyboard shortcuts to modify interface parameters, this will prompt the user to introduce the desired number:
+Other keyboard shortcuts to modify the interface settings, this will prompt the user to introduce the desired number:
 
 |Keyboard|Description|
 |  :--:  |:--        |
@@ -251,7 +251,8 @@ Other keyboard shortcuts to modify interface parameters, this will prompt the us
 <a name='FPR'/>
 
 ### 3. False Positive Rate evaluation
-	  
+
+An estimation of the false positive rate of the dataset 	  
 'x' or 'z' Test a random subset of detections to estimate false positive cue rate  
 'w' Test a random subset of time bins to estimate false positive bin rate  
 
