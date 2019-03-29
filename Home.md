@@ -14,7 +14,7 @@ The tool has been used mainly to process extensive acoustic datasets of odontoce
 
 ------------
 
-Get a quick view of the interface [[Getting Started]], and learn more about [[How It Works]]
+Get a quick view of the interface at [[Getting Started]], and learn more about [[How It Works]]
 
 
 
