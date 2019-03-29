@@ -254,7 +254,7 @@ Other keyboard shortcuts to modify the interface settings, this will prompt the 
 
 <a name='FPR'/>
 
-### 1. False Positive Rate evaluation
+### 1. False Positive Rate Evaluation
 
 An estimation of the false positive rate of the dataset 	  
 'x' or 'z' Test a random subset of detections to estimate false positive cue rate  
@@ -274,5 +274,6 @@ An estimation of the false positive rate of the dataset
 
 ### 2. Modify Annotation Files
 
+<a name='Sum'/>
 
 ### 3. Summarize Parameters
