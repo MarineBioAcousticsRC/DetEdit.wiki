@@ -83,7 +83,7 @@ Create `*_TPWS.mat`files is required to call the interface, so the user can:
 <a name="step3" />
 
 ### 3. Make LTSA snippets
-After `*_TPWS.mat` files have been created, the following step is making the snippets of LTSAs corresponding to the batches of signals saved in `TPWS` files. 
+After `*_TPWS.mat` files have been created, the following step is making the snippets of LTSAs corresponding to bouts of detections saved in `TPWS` files. 
 
 A `*_LTSA.mat` file contains the following matrices of detected signal parameters:
 
