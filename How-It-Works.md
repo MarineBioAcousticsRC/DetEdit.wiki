@@ -256,9 +256,12 @@ Other keyboard shortcuts to modify the interface settings, this will prompt the 
 
 ### 1. False Positive Rate Evaluation
 
-An estimation of the false positive rate of the dataset 	  
-'x' or 'z' Test a random subset of detections to estimate false positive cue rate  
-'w' Test a random subset of time bins to estimate false positive bin rate  
+To estimate the dataset's false positive rate, using the following key will set the interface to display random detections for evaluation:
+- `x` : at the signal level, where random individual detections are displayed.
+- `w` : at the time-bin interval level, where a batch of detections within the defined interval length is displayed and the user has to evaluate if at least one detection within the interval is true.
+Then, the user evaluates the individual signal or the time-bin interval by pressing:
+- `x` as true detection
+- `z` as false detection  	   
 
 ++++++++++++++ continue editing +++++++++++++++++++
    - **Output:**  
