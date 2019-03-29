@@ -57,15 +57,14 @@ A `*_TPWS.mat` file contains the following matrices of detected signal parameter
 |   `MSP`  | Matrix of detection spectra               |
 |   `MSN`  | Matrix of waveforms                       |
 
-Provide `*_TPWS.mat`files is required, so the user can:
-- create matrices manually
-- if it has start times of detected acoustic signals, can create the `*_TPWS.mat` file as follows:
+Create `*_TPWS.mat`files is required to call the interface, so the user can:
+- provide start times of detected acoustic signals to create the `*_TPWS.mat` file as follows:
 
   ```bash
   > edit make_TPWS
   ```
   In the editor window, modify input/output locations and detection parameters to run the script.
-- if it does not have detections, a generic detector can be applied,
+- apply a generic detector if you do not have any acoustic detections:
 	- for use with XWAV files:
 	  ```bash
           > Edetect
