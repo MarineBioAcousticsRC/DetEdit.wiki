@@ -39,11 +39,11 @@ Using the Command Window in MATLAB, the `.ltsa`file is created as follows:
 and follow the prompt windows to specify the audio file format, file directories, and parameters (e.g., time average length and frequency bin size to average the data).
 
 Only 5 filename formats of WAV and XWAV files are supported:
-- `yymmdd-HHMMSS`: SiteName_190326-123700.wav
-- `yymmdd_HHMMSS`: SiteName_190326_123700.wav
+- `yymmdd-HHMMSS`  : SiteName_190326-123700.wav
+- `yymmdd_HHMMSS`  : SiteName_190326_123700.wav
 - `yyyymmdd_HHMMSS`: SiteName_20190326_123700.wav
-- `yymmddHHMMSS`: SiteName_190326123700.wav
-- `yyyymmddTHHMMS`: SiteName_20190326T123700.wav
+- `yymmddHHMMSS`   : SiteName_190326123700.wav
+- `yyyymmddTHHMMS` : SiteName_20190326T123700.wav
 
 <a name="step2" />
 
