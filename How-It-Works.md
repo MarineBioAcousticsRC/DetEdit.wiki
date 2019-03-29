@@ -266,6 +266,13 @@ Then, the evaluation decision is done by pressing the following keyboard shortcu
 - `x`: as true detection
 - `z`: as false detection 
 
+The random detections are selected systematically based on given step size. The user can specify this parameter at [yourDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/yourDataSettings.m), by uncomment as follows:
+
+```bash
+line 42: paramsUser.c4fd = your number; % Detections step size to estimate false detection rate
+````
+
+
 All evaluation decisions are stored in the `*_TD.mat` files. 	   
 
 
