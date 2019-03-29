@@ -192,6 +192,7 @@ All detections (stored in `TPWS.mat` file) are displayed in the interface. The a
 |`*_FD.mat`       |Vector of false detection times|![red_dot](https://user-images.githubusercontent.com/29802707/55113559-d595df00-509c-11e9-8d6c-41138233e73b.PNG)|
 |`*_ID.mat`       |Matrix of ID detection classified based on color <a href="#IDColor">ID color code</a>. 1st column contains detection times and 2nd column the ID label|
 
+All annotation files from this stage are stored in the same directory where `*_TPWS.mat` files are located.
 
 <a name='IDColor'/>
 
@@ -267,18 +268,22 @@ Then, the evaluation decision is done by pressing the following keyboard shortcu
 
 All evaluation decisions are stored in the `*_TD.mat` files. 	   
 
-++++++++++++++ continue editing +++++++++++++++++++ 
- 
-
-     `*FD.mat` - This file contains a 1Xn vector consisting of the times of all detections marked as false positives by the user.  
-
-     `*MD.mat` - This file contains a 1Xn vector consisting of the times of all detections marked as misidentifications by the user.  
-
-     NOTE: `ID.mat`,`FD.mat`, and `MD.mat` files are updated each time a bout is edited.
 
 <a name='ModDet'/>
 
 ### 2. Modify Annotation Files
+
+The user can remove the annotated detections from the `*_TPWS.mat` files as follows:
+
+```bash
+> modDet(@yourDataSettings)
+```
+or you can invoke the function directly
+
+```bash
+> modDet
+```
+and it will prompt you with a window to select the data settings script.
 
 <a name='Sum'/>
 
