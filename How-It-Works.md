@@ -224,8 +224,8 @@ Keyboard shortcuts:
 |`t`| |All detections in current window as true|
 |`f`| |All detections in current window as false| 
 |`u`| |Update window contents| 
-|`space`| |Jump to next consecutive bout (following session window)|
-|`b`| |Jump back one bout (previous session window|
+|`space`| |Jump to next consecutive bout (next window session)|
+|`b`| |Jump back one bout (previous window session)|
 |![Brush_icon_default](https://user-images.githubusercontent.com/29802707/55123830-4fd85a80-50c1-11e9-89fc-4ed2a4595350.PNG) + `r`|![Brush_icon_red](https://user-images.githubusercontent.com/29802707/55124241-cfb2f480-50c2-11e9-84fc-eb6c1fecd755.PNG) + `u` |Detections selected as false|
 |![Brush_icon_default](https://user-images.githubusercontent.com/29802707/55123830-4fd85a80-50c1-11e9-89fc-4ed2a4595350.PNG) + `g`|![Brush_icon_green](https://user-images.githubusercontent.com/29802707/55124374-3b955d00-50c3-11e9-9ca2-66a079ff8777.PNG) + `u` |Detections selected as true|
 |![Brush_icon_default](https://user-images.githubusercontent.com/29802707/55123830-4fd85a80-50c1-11e9-89fc-4ed2a4595350.PNG) + `u`| |Highlights and displays summary info in black outlined (![black_circle](https://user-images.githubusercontent.com/29802707/55113652-1aba1100-509d-11e9-9786-1b171833d579.PNG)) of selected clicks (:warning: but does not change annotation files)|
