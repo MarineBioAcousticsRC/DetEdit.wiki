@@ -188,9 +188,10 @@ All detections (stored in `TPWS.mat` file) are displayed in the interface. The a
 
 |Annotation File|Description|Color detections|
 |      :--:     |:--        |     :--:       |
-|`*_TD.mat`       |True detection times|![blue_dot](https://user-images.githubusercontent.com/29802707/55113554-d3cc1b80-509c-11e9-9b71-953467955fc6.PNG)|
-|`*_FD.mat`       |False detection times|![red_dot](https://user-images.githubusercontent.com/29802707/55113559-d595df00-509c-11e9-8d6c-41138233e73b.PNG)|
-|`*_ID.mat`       |ID detection times classified based on color|<a href="#IDColor">ID color code</a>|
+|`*_TD.mat`       |Vector of true detection times|![blue_dot](https://user-images.githubusercontent.com/29802707/55113554-d3cc1b80-509c-11e9-9b71-953467955fc6.PNG)|
+|`*_FD.mat`       |Vector of false detection times|![red_dot](https://user-images.githubusercontent.com/29802707/55113559-d595df00-509c-11e9-8d6c-41138233e73b.PNG)|
+|`*_ID.mat`       |Matrix of ID detection classified based on color <a href="#IDColor">ID color code</a>. 1st column contains detection times and 2nd column the ID label|
+
 
 <a name='IDColor'/>
 
@@ -256,16 +257,18 @@ Other keyboard shortcuts to modify the interface settings, this will prompt the 
 
 ### 1. False Positive Rate Evaluation
 
-To estimate the dataset's false positive rate, using the following key will set the interface to display random detections for evaluation:
-- `x` : at the signal level, where random individual detections are displayed.
-- `w` : at the time-bin interval level, where a batch of detections within the defined interval length is displayed and the user has to evaluate if at least one detection within the interval is true.
-Then, the user evaluates the individual signal or the time-bin interval by pressing:
-- `x` as true detection
-- `z` as false detection  	   
+To estimate the dataset's false positive rate, the following keyboard shortcuts will set the interface to display random detections for evaluation:
+- `x`: evaluation at the signal level, where random individual detections are displayed.
+- `w`: evaluation at the time-bin interval level, where a batch of detections within the defined interval length is displayed and the user has to evaluate if at least one detection within the interval is true.
 
-++++++++++++++ continue editing +++++++++++++++++++
-   - **Output:**  
-     `*ID.mat` - This file contains a 2xn matrix in which the first column contains the detection time, and the second column contains an ID number associated with that detection. The ID number is given by the brush color used by the analyste to identify that detection type.  
+Then, the evaluation decision is done by pressing the following keyboard shortcuts:
+- `x`: as true detection
+- `z`: as false detection 
+
+All evaluation decisions are stored in the `*_TD.mat` files. 	   
+
+++++++++++++++ continue editing +++++++++++++++++++ 
+ 
 
      `*FD.mat` - This file contains a 1Xn vector consisting of the times of all detections marked as false positives by the user.  
 
