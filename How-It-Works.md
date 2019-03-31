@@ -92,10 +92,10 @@ A `*_LTSA.mat` file contains the following matrices of detected signal parameter
 |   `pt`   | Vector of start times of spectral averages|
 |   `pwr`  | Matrix of power spectral densities        |
 
-Using a script containing the user data settings (see [yourDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/yourDataSettings.m) for example), the LTSA snippets for each detection bout is performed as follows:
+Using a script containing the user data settings (see [myDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/myDataSettings.m) for example), the LTSA snippets for each detection bout is performed as follows:
 
 ```bash
-> mkLTSAsessions(@yourDataSettings)
+> mkLTSAsessions(@myDataSettings)
 ```
 or you can invoke the function directly
 
@@ -111,9 +111,9 @@ Assumming [mkLTSAsessions](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob
 	  
 ## User Data Settings Script
 
-Before invoking any of the analysis ([mkLTSAsessions](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/mkLTSAsessions.m), [detEdit](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/detEdit.m), [modDet](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/modDet.m), or [summaryParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/SumPPICIBin.m)), create your data settings script to define directories and parameters. Examples of data settings scripts are found in `DetEdit\Settings` folder. You can make different versions of these templates, with different names for different species, sites or analysis.
+Before invoking any of the analysis ([mkLTSAsessions](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/mkLTSAsessions.m), [detEdit](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/detEdit.m), [modDet](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/modDet.m), or [summaryParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/summaryParams.m)), create your data settings script to define directories and parameters. Examples of data settings scripts are found in `DetEdit\Settings` folder. You can make different versions of these templates, with different names for different species, sites or analysis.
 
-|Variable |Description|[mkLTSAsessions](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/mkLTSAsessions.m)|[detEdit](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/detEdit.m)|[modDet](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/modDet.m)|[summaryParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/SumPPICIBin.m)|
+|Variable |Description|[mkLTSAsessions](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/mkLTSAsessions.m)|[detEdit](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/detEdit.m)|[modDet](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/modDet.m)|[summaryParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/summaryParams.m)|
 |---------|------------|:--------------:|:-------:|:------:|:-------------:|
 |`filePrefix`|`TPWS.mat` files name to match| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 |`iterationNum`|Iteration number| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
@@ -126,14 +126,14 @@ Before invoking any of the analysis ([mkLTSAsessions](https://github.com/Scripps
 <sup>:heavy_check_mark: = required variable</sup>
 <sup>:large_orange_diamond: = optional variable (only if transfer function was not previously applied) </sup>
 
-More parameter preferences can be specified to override default parameters (see [yourDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/yourDataSettings.m) for more details). Uncomment the parameters as needed to overwrite the default settings specified in [initDefaultParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initDefaultParams.m).
+More parameter preferences can be specified to override default parameters (see [myDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/myDataSettings.m) for more details). Uncomment the parameters as needed to overwrite the default settings specified in [initDefaultParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initDefaultParams.m).
 
 
 <a name='SpSet'/>
 
 ## Species Data Settings Script
 
-*DetEdit* is provided with [initSpParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initSpParams.m) with signal-specific parameters for the 4 different analysis ([mkLTSAsessions](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/mkLTSAsessions.m), [detEdit](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/detEdit.m), [modDet](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/modDet.m), and [summaryParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/SumPPICIBin.m)). Different odontocete species parameters and other signals are given in [initSpParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initSpParams.m)
+*DetEdit* is provided with [initSpParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initSpParams.m) with signal-specific parameters for the 4 different analysis ([mkLTSAsessions](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/mkLTSAsessions.m), [detEdit](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/detEdit.m), [modDet](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/modDet.m), and [summaryParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/summaryParams.m)). Different odontocete species parameters and other signals are given in [initSpParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initSpParams.m)
 
 Species abbreviation code: 
 - ` `  : Unknown signal
@@ -150,7 +150,7 @@ Species abbreviation code:
 - `MFA`: Mid-frequency active sonar
 
 
-If given a species code, the specific parameter preferences will override the default parameters (see parameters in [initDefaultParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initDefaultParams.m) for more details). If you define different parameter values in [yourDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/yourDataSettings.m), those will overwrite the species-specific parameters ([initSpParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initSpParams.m)) and the default parameters ([initDefaultParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initDefaultParams.m)).  
+If given a species code, the specific parameter preferences will override the default parameters (see parameters in [initDefaultParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initDefaultParams.m) for more details). If you define different parameter values in [myDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/myDataSettings.m), those will overwrite the species-specific parameters ([initSpParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initSpParams.m)) and the default parameters ([initDefaultParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initDefaultParams.m)).  
 
 
 <a name='DetEdit'/>
@@ -160,10 +160,10 @@ If given a species code, the specific parameter preferences will override the de
 1. <a href="#AnnotFiles">Annotation and classification</a>
 1. <a href="#Tools">Editing tools</a>
 
-Using a script containing your data settings (see [yourDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/yourDataSettings.m) for example), you can invoke the interface as follows:
+Using a script containing your data settings (see [myDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/myDataSettings.m) for example), you can invoke the interface as follows:
 
 ```bash
-> detEdit(@yourDataSettings)
+> detEdit(@myDataSettings)
 ```
 or you can invoke the interface directly
 
@@ -266,7 +266,7 @@ Then, the evaluation decision is done by pressing the following keyboard shortcu
 - `x`: as true detection
 - `z`: as false detection 
 
-The random detections are selected systematically based on a given step size. The user can specify this parameter at [yourDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/yourDataSettings.m), by uncommenting the line as follows:
+The random detections are selected systematically based on a given step size. The user can specify this parameter at [myDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/myDataSettings.m), by uncommenting the line as follows:
 
 ```bash
 line 42: paramsUser.c4fd = your number;
@@ -283,7 +283,7 @@ All evaluation decisions are stored in the `*_TD.mat` files.
 The user can remove the annotated detections from the `*_TPWS.mat` files as follows:
 
 ```bash
-> modDet(@yourDataSettings)
+> modDet(@myDataSettings)
 ```
 or you can invoke the function directly
 
