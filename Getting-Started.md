@@ -11,6 +11,7 @@ Open [spermwhaleSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/
 ```bash
 tpwsDir = 'E:\detEditexamples\Spermwhale_Test_Set'; % identify  folder containing TPWS files
 ```
+![editSpermWhaleSettings](https://user-images.githubusercontent.com/29802707/55426335-648d7600-5539-11e9-9770-7f605ac727f0.gif)
 
 Then invoke the interface as follows:
 ```bash
