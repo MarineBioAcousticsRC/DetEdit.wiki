@@ -27,8 +27,7 @@ Then invoke the interface as follows:
 
 #### Inspect detections
 
-
-![brushing_highlight](https://user-images.githubusercontent.com/29802707/55436945-80514600-5552-11e9-8308-213fc6d08a0f.gif)
+![brushing_highlight](https://user-images.githubusercontent.com/29802707/55437701-631d7700-5554-11e9-90c9-991a5a748b95.gif)
 
 
 
