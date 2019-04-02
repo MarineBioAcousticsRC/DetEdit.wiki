@@ -25,6 +25,19 @@ Then invoke the interface as follows:
 
 ![brushing_typing](https://user-images.githubusercontent.com/29802707/55435243-4e3de500-554e-11e9-8850-686fd8022ae4.gif)
 
+#### Inspect detections
+
+
+![brushing_highlight](https://user-images.githubusercontent.com/29802707/55436945-80514600-5552-11e9-8308-213fc6d08a0f.gif)
+
+
+
+
+
+
+
+
+
 ## Case study: Dolphins' species
 An example data setting script to demonstrate the parameters used to annotate delphinids acoustic data is provided in `DetEdit\Settings` folder.
 
