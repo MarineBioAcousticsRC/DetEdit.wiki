@@ -6,7 +6,13 @@ Sample *DetEdit* files can be found at https://drive.google.com/drive/folders/0B
 ## Case study: Sperm whale (*Physeter macrocephalus*)
 An example data setting script to demonstrate the parameters used to annotate sperm whale acoustic data is provided in `DetEdit\Settings` folder.
 
-Open [spermwhaleSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/spermwhaleSettings.m) and modify the directories `tpwsDir` corresponding to your folder location:
+Open [spermwhaleSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/spermwhaleSettings.m) or do as follows:
+
+```bash
+> edit spermwhaleSettings
+```
+
+and modify the directories `tpwsDir` corresponding to your folder location:
 
 ```bash
 tpwsDir = 'E:\detEditexamples\Spermwhale_Test_Set'; % identify  folder containing TPWS files
