@@ -22,7 +22,7 @@ Open [spermwhaleSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/
 > edit spermwhaleSettings
 ```
 
-and modify the directories `tpwsDir` corresponding to your folder location:
+and modify the directory `tpwsDir` corresponding to your folder location:
 
 ```bash
 tpwsDir = 'E:\detEditexamples\Spermwhale_Test_Set'; % identify  folder containing TPWS files
