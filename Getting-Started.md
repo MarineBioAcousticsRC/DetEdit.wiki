@@ -24,7 +24,7 @@ Then invoke the interface as follows:
 > detEdit(@spermwhaleSettings)
 ```
 
-![brushing_typing](https://user-images.githubusercontent.com/29802707/55435015-d4a5f700-554d-11e9-99c3-ca8e2bad512f.gif)
+![brushing_typing](https://user-images.githubusercontent.com/29802707/55435243-4e3de500-554e-11e9-8850-686fd8022ae4.gif)
 
 ## Case study: Dolphins' species
 An example data setting script to demonstrate the parameters used to annotate delphinids acoustic data is provided in `DetEdit\Settings` folder.
