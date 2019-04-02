@@ -41,7 +41,7 @@ Once the different panels of the interface are open, you can arrange them as you
 
 The panels' configuration will stay the same unless you close MATLAB. 
 
-The following steps will show you an example of how sperm whale detections were evaluated. You can get a quick view of the [Editing tools](https://github.com/ScrippsWhaleAcoustics/DetEdit/wiki/How-It-Works#Tools) that are available for annotating with the interface.
+The following steps will show you an example of how sperm whale detections were evaluated. You can get a quick view of the [Editing tools](https://github.com/ScrippsWhaleAcoustics/DetEdit/wiki/How-It-Works#Tools) that are available for annotating detections.
 
 <a name='S3'/>
 
