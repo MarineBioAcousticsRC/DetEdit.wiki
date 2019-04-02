@@ -5,6 +5,9 @@ Sample *DetEdit* files can be found at https://drive.google.com/drive/folders/0B
 
 ## Case study: Sperm whale (*Physeter macrocephalus*)
 
+The following steps will guide you through an example of sperm whale detections and how to annotate embedded dolphin detections as false positive detections. 
+You can get a quick view of the [Editing tools](https://github.com/ScrippsWhaleAcoustics/DetEdit/wiki/How-It-Works#Tools) that are available for annotating detections.
+
 1. <a href="#S1">Specify your data settings</a>
 1. <a href="#S2">Invoke the interface</a>
 1. <a href="#S3">Scan bouts of detections </a>
@@ -35,25 +38,28 @@ Invoke the interface as follows:
 ```bash
 > detEdit(@spermwhaleSettings)
 ```
+Progress information will be displayed in the Command Window and you will be asked to specify the Starting session, use 1 to start with the first bout.
+
 Once the different panels of the interface are open, you can arrange them as you wish for better visualization.
 
 ![brushing_typing](https://user-images.githubusercontent.com/29802707/55435243-4e3de500-554e-11e9-8850-686fd8022ae4.gif)
-
-The panels' configuration will stay the same unless you close MATLAB. 
-
-The following steps will show you an example of how sperm whale detections were evaluated. You can get a quick view of the [Editing tools](https://github.com/ScrippsWhaleAcoustics/DetEdit/wiki/How-It-Works#Tools) that are available for annotating detections.
 
 <a name='S3'/>
 
 ### 3. Scan bouts of detections 
 
-Once the interface is open, you can move from one bout to another by using the keyboard shortcut: `space`:
+Once the interface is open, you can move from one bout to another by using the keyboard shortcut: `space`
 
 ![brushing_move_window](https://user-images.githubusercontent.com/29802707/55439669-2fdde680-555a-11e9-93a9-675600ae81e9.gif)
   
 <a name='S4'/>
 
 ### 4. Inspect acoustic parameters from batches of detections
+
+Select  batches of detections using the MATLAB's brushing tool as follows:
+- activate the brush by pressing the panel you want to brush and then press `p`. Brush button will appear selected.
+- select detections by flagging the area of interest (highlighted in yellow).
+- press `u` to uptdate window. Selected detections will be highlighted in black, as well as averaged sound pressure waveform and power spectra of the selected batch of detections.
 
 ![brushing_highlight](https://user-images.githubusercontent.com/29802707/55439742-67e52980-555a-11e9-9111-da243e4b04ec.gif)
 
