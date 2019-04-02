@@ -6,7 +6,7 @@ Sample *DetEdit* files can be found at https://drive.google.com/drive/folders/0B
 ## Case study: Sperm whale (*Physeter macrocephalus*)
 An example data setting script to demonstrate the parameters used to annotate sperm whale acoustic data is provided in `DetEdit\Settings` folder.
 
-Open [spermwhaleSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/spermwhaleSettings.m) or do as follows:
+Open [spermwhaleSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/spermwhaleSettings.m) or using the Command Window in MATLAB as follows:
 
 ```bash
 > edit spermwhaleSettings
