@@ -17,7 +17,6 @@ and modify the directories `tpwsDir` corresponding to your folder location:
 ```bash
 tpwsDir = 'E:\detEditexamples\Spermwhale_Test_Set'; % identify  folder containing TPWS files
 ```
-![editSpermWhaleSettings](https://user-images.githubusercontent.com/29802707/55426631-1fb60f00-553a-11e9-8025-c9cd3204ca23.gif)
 
 Then invoke the interface as follows:
 ```bash
