@@ -13,6 +13,7 @@ You can get a quick view of the [Editing tools](https://github.com/ScrippsWhaleA
 1. <a href="#S3">Scan bouts of detections </a>
 1. <a href="#S4">Inspect acoustic parameters from batches of detections</a>
 1. <a href="#S5">Annotate batches of detections as false positives</a>
+1. <a href="#S6">Annotate batches of detections as true positives (misidentified)</a>
 
 <a name='S1'/>
 
@@ -77,6 +78,19 @@ Annotate batches of detections as false positives using the MATLAB's brushing to
 - press `r` to annotate selection as false positive, detections will be displayed in red as well as averaged sound pressure waveform and power spectra of the annotated detections. Detection times will be automatically saved in the corresponding `*FD.mat` file.
 
 ![brushing_redflag](https://user-images.githubusercontent.com/29802707/55443866-2445ec00-5569-11e9-8e2b-94a4b0e8b5f2.gif) 
+
+<a name='S6'/>
+
+### 6. Annotate batches of detections as true positives (misidentified)
+
+While brushing for false detections, few detections a the beginning of the bout have been annotated as false. It is possible to reverse the annotation to true positives as follows:
+- activate the brush by pressing the panel you want to brush and then press `p`. Brush button will appear selected.
+- select detections by flagging the area of interest (highlighted in yellow).
+- press `g` to annotate selection as true positive, detections will be displayed in blue again. Detection times will be automatically saved again in the corresponding `*TD.mat` file.
+
+![brushing_trueflag](https://user-images.githubusercontent.com/29802707/55444451-58baa780-556b-11e9-858f-c5bb167ef157.gif)
+
+
 
 
 
