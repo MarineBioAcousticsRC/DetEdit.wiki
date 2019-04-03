@@ -62,7 +62,7 @@ Select  batches of detections using the MATLAB's brushing tool as follows:
 - activate the brush by pressing the panel you want to brush and then press `p`. Brush button will appear selected.
 - select detections by flagging the area of interest (highlighted in yellow).
 - press `u` to update window. Selected detections will be highlighted in black, as well as averaged sound pressure waveform and power spectra of the selected batch of detections.
-- press `u` again to update window again and selection is removed.
+- press `u` again to update window and selection is removed.
 
 ![brushing_highlight](https://user-images.githubusercontent.com/29802707/55439742-67e52980-555a-11e9-9111-da243e4b04ec.gif)
 
