@@ -102,18 +102,38 @@ While brushing for false detections, few detections a the beginning of the bout 
 
 
 ## Case study: Dolphins' species
-An example data setting script to demonstrate the parameters used to annotate delphinids acoustic data is provided in `DetEdit\Settings` folder.
 
-Open [dolphinSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/dolphinSettings.m) and modify the directories `tpwsDir` corresponding to your folder location:
+1. <a href="#B1">Specify your data settings</a>
+1. <a href="#B2">Invoke the interface</a>
+1. <a href="#B3">Annotate batches of detections with ID color code</a>
+
+
+<a name='B1'/>
+
+### 1. Specify your data settings
+
+An example data setting script to demonstrate the parameters used to annotate sperm whale acoustic data is provided in `DetEdit\Settings` folder.
+
+Open [dolphinSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/dolphinSettings.m) or use the Command Window in MATLAB as follows:
+
+```bash
+> edit dolphinSettings
+```
+
+and modify the directory `tpwsDir` corresponding to your folder location:
 
 ```bash
 tpwsDir = 'E:\detEditexamples\Dolphin_Test_Set'; % identify  folder containing TPWS files
 ```
+<a name='B2'/>
 
-Then invoke the interface as follows:
+### 2. Invoke the interface
+
+Invoke the interface as follows:
 ```bash
 > detEdit(@dolphinSettings)
 ```
+
 
 
 
