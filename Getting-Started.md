@@ -68,7 +68,14 @@ Select  batches of detections using the MATLAB's brushing tool as follows:
 
 ### 5. Annotate batches of detections as false positives
 
-A specified threshold for peak frequencies and RMS is displayed, which automatically annotates data lower than the specified values as false positive detections. 
+A specified threshold for peak frequencies and RMS is displayed, which automatically annotates data lower than the specified values as false positive detections.
+
+Annotate batches of detections as false positives using the MATLAB's brushing tool as follows:
+- activate the brush by pressing the panel you want to brush and then press `p`. Brush button will appear selected.
+- select detections by flagging the area of interest (highlighted in yellow).
+- press `r` to annotate selection as false positive, detections will be displayed in red as well as averaged sound pressure waveform and power spectra of the annotated detections. Detection times will be automatically saved in the corresponding `*FD.mat` file.
+
+![brushing_redflag](https://user-images.githubusercontent.com/29802707/55443866-2445ec00-5569-11e9-8e2b-94a4b0e8b5f2.gif) 
 
 
 
