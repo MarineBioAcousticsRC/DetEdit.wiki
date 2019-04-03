@@ -12,6 +12,7 @@ You can get a quick view of the [Editing tools](https://github.com/ScrippsWhaleA
 1. <a href="#S2">Invoke the interface</a>
 1. <a href="#S3">Scan bouts of detections </a>
 1. <a href="#S4">Inspect acoustic parameters from batches of detections</a>
+1. <a href="#S5">Annotate batches of detections as false positives</a>
 
 <a name='S1'/>
 
