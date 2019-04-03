@@ -52,7 +52,7 @@ Once the different panels of the interface are open, you can arrange them as you
 
 Once the interface is open, you can move from one bout to another by using the keyboard shortcut: `space`
 
-![brushing_move_window](https://user-images.githubusercontent.com/29802707/55439669-2fdde680-555a-11e9-93a9-675600ae81e9.gif)
+![brushing_move_window](https://user-images.githubusercontent.com/29802707/55444670-6290da80-556c-11e9-8b0d-34e72977dd20.gif)
   
 <a name='S4'/>
 
