@@ -90,8 +90,7 @@ While brushing for false detections, few detections a the beginning of the bout 
 
 ![brushing_trueflag](https://user-images.githubusercontent.com/29802707/55444451-58baa780-556b-11e9-858f-c5bb167ef157.gif)
 
-
-
+Once the data has been annotated, detections can be cleaned or parsed out into sets using [modDet](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/modDet.m) or custom scripts. See [[End-to-End examples]] section for more details.
 
 
 
