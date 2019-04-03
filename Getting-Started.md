@@ -9,7 +9,7 @@ The following steps will guide you through an example of sperm whale detections 
 You can get a quick view of the [Editing tools](https://github.com/ScrippsWhaleAcoustics/DetEdit/wiki/How-It-Works#Tools) that are available for annotating detections.
 
 1. <a href="#S1">Specify your data settings</a>
-1. <a href="#S2">Invoke the interface</a>
+1. <a href="#S2">Launch the interface</a>
 1. <a href="#S3">Scan bouts of detections </a>
 1. <a href="#S4">Inspect acoustic parameters from batches of detections</a>
 1. <a href="#S5">Annotate batches of detections as false positives</a>
@@ -34,7 +34,7 @@ tpwsDir = 'E:\detEditexamples\Spermwhale_Test_Set'; % identify  folder containin
 ```
 <a name='S2'/>
 
-### 2. Invoke the interface
+### 2. Launch the interface
 
 Invoke the interface as follows:
 ```bash
