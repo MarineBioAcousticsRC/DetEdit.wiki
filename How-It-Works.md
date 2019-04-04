@@ -235,7 +235,17 @@ ID detection color legend:
 |7|![color_type7](https://user-images.githubusercontent.com/29802707/55115486-da10c680-50a1-11e9-9d77-6fb2e7dadbf1.png) |
 |8|![color_type8](https://user-images.githubusercontent.com/29802707/55115529-f1e84a80-50a1-11e9-8e2a-e5795058dfc1.png) |
 |9|![color_type9](https://user-images.githubusercontent.com/29802707/55115579-117f7300-50a2-11e9-9369-b41ef025b512.png) |
-|10|![color_type10](https://user-images.githubusercontent.com/29802707/55115617-278d3380-50a2-11e9-848c-daee49c13e26.png) |
+|10|![color_type10](https://user-images.githubusercontent.com/29802707/55115617-278d3380-50a2-11e9-848c-daee49c13e26.png)|
+
+A species label can be given to each ID value label. Default is given at [initDefaultParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initDefaultParams.m):
+
+![legend_species_code](https://user-images.githubusercontent.com/29802707/55583441-ba4b5500-56d6-11e9-8cc3-01bf68b4f7de.PNG)
+
+You can modify the default species labels in [myDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/myDataSettings.m) in the following line:
+
+```bash
+line 77: paramsUser.mySpID = {'Label1','Label2','Label3', 'Label4', 'Label5', 'Label6', 'Label7', 'Label8', 'Label9', 'Label10'};
+```
 
 <a name='Tools'/>
 
