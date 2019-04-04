@@ -366,3 +366,10 @@ and it will prompt you with a window to select the data settings script.
 Histogram plots of peak-to-peak received sound pressure levels, time-interval between detections, and a time series of the weekly presence of the true detections at the signal level and the time-bin interval level will be displayed and stored in the corresponding directory.
 
 ![summaryParams_plots](https://user-images.githubusercontent.com/29802707/55585632-f92fd980-56db-11e9-829c-5a170a0e1722.png)
+
+You would be required to specify an excel file (see [Test dataset](https://drive.google.com/drive/folders/0B3x0FSUOpZkJTG1FVHhCek82bEE) as an example) with the monitoring effort start and end times, and the reference time you want the time series plot to start. You can specify these parameters in [myDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/myDataSettings.m) in the following lines:
+
+```bash
+line 27: effortTimes = 'E:\Effort.xls'; % specify excel file with effort times
+line 28: referenceTime = '2010-04-01'; %reference time format 'yyyy-MM-dd'
+```  
