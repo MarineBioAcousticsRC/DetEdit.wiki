@@ -93,17 +93,10 @@ While brushing for false detections, few detections a the beginning of the bout 
 Once the data has been annotated, detections can be cleaned or parsed out into sets using [modDet](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/modDet.m) or custom scripts. See [[End-to-End examples]] section for more details.
 
 
-
-
-
-
-
-
-
 ## Case study: Dolphins' species
 
 1. <a href="#B1">Specify your data settings</a>
-1. <a href="#B2">Invoke the interface</a>
+1. <a href="#B2">Launch the interface</a>
 1. <a href="#B3">Annotate batches of detections with ID color code</a>
 
 
@@ -126,13 +119,18 @@ tpwsDir = 'E:\detEditexamples\Dolphin_Test_Set'; % identify  folder containing T
 ```
 <a name='B2'/>
 
-### 2. Invoke the interface
+### 2. Launch the interface
 
 Invoke the interface as follows:
 ```bash
 > detEdit(@dolphinSettings)
 ```
 
+<a name='B3'/>
 
+### 3. Annotate batches of detections with ID color code</a>
+
+
+![brushing_colors](https://user-images.githubusercontent.com/29802707/55579989-5d4ba100-56ce-11e9-95b3-1b08f888e0de.gif)
 
 
