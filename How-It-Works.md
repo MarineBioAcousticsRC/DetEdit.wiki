@@ -209,7 +209,7 @@ After, the interface panels will be displayed. Arrange the panel as you wish for
 
 ### 1. Annotation and classification
 
-Annotation files ( `*_TD.mat`, `*_FD.mat`, and `*_ID.mat`) are created if running [detEdit](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/detEdit.m) for the first time for a `*_TPWS.mat` file.
+Annotation files ( `*_TD.mat`, `*_FD.mat`, and `*_ID.mat`) are created if executing [detEdit](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/detEdit.m) for the first time for a `*_TPWS.mat` file.
 All detections (stored in `TPWS.mat` file) are displayed in the interface. The annotations or classification you make would be stored in the corresponding annotation files, which will be updated each time a bout is edited.
 
 |Annotation File|Description|Color detections|
@@ -316,7 +316,7 @@ All evaluation decisions are stored in the `*_TD.mat` files.
 
 ### 2. Modify Annotation Files
 
-The user can remove the annotated detections from the `*_TPWS.mat` files as follows:
+After manually editing the detections using the interface, the user can remove the annotated detections as false positive detections stored in `FD.mat` file from the `*_TPWS.mat` files as follows:
 
 ```bash
 > modDet(@myDataSettings)
@@ -328,6 +328,41 @@ or you can invoke the function directly
 ```
 and it will prompt you with a window to select the data settings script.
 
+This will create `TPWS2.mat` files stored in a new folder (`TPWS2` folder) within the current folder. The `ID.mat` files will be saved in the `TPWS2` folder to maintain the ID detection labels.
+
+Optionally, ID detections stored in `ID.mat` files can be excluded as follows: 
+
+```bash
+line 71: paramsUser.excludeID = 1; % yes - 1 | no - 0. Exclude ID times from MTT files
+```
+or parsed out into sets using custom scripts.
+
+Three different acoustic parameters, peak-to-peak received sound pressure levels, time-interval between detections, and peak frequencies from the detections of the modified file can be computed if desired as follows:
+
+```bash 
+line paramsUser.calcParams = 1;% yes - 1 | no - 0. Calculate Parameters peak-to-peak RLs, inter-detection-interval and peak frequency 
+```
+
+The process of using [detEdit](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/detEdit.m) and [modDet](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/modDet.m) can be repeated iteratively until all detections are annotated, or a sufficiently low percentage of false detections is obtained. For every iteration, new detection and annotation files are generated and stored together in a common directory to keep track of all changes.
+
+
 <a name='Sum'/>
 
 ### 3. Summarize Parameters
+
+A data summary of all the data from one site or from all the files with the same `filePrefix` can be computed as follows:
+
+```bash
+> summaryParams(@myDataSettings)
+```
+or you can invoke the function directly
+
+```bash
+> summaryParams
+```
+
+and it will prompt you with a window to select the data settings script.
+
+Histogram plots of peak-to-peak received sound pressure levels, time-interval between detections, and a time series of the weekly presence of the true detections at the signal level and the time-bin interval level will be displayed and stored in the corresponding directory.
+
+![summaryParams_plots](https://user-images.githubusercontent.com/29802707/55585632-f92fd980-56db-11e9-829c-5a170a0e1722.png)
