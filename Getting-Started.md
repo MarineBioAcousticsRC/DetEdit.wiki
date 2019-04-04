@@ -3,7 +3,7 @@ The *DetEdit* repository contains two dataset examples of odontocete acoustic da
 
 Sample *DetEdit* files can be found at https://drive.google.com/drive/folders/0B1N3RJM5Uw4ha25lVEhLRF9FMUk
 
-1. <a href="#C1">**Case Study: Sperm Whale **</a>
+1. <a href="#C1">**Case Study: Sperm Whale**</a>
 1. <a href="#C2">**Case Study: Dolphins' Species**</a>
 1. <a href="#C3">**What Is The Next Step?**</a>
 
