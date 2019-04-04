@@ -137,10 +137,11 @@ Select  batches of detections using the MATLAB's brushing tool as follows:
 - the previous step is repeated to inspect acoustic features from another batch of detections. Notice that the second selection has a different spectral shape. 
 - press `p` to active the brush, select the color from the dropdown menu of the brushing tool: ![color_type9](https://user-images.githubusercontent.com/29802707/55115579-117f7300-50a2-11e9-9369-b41ef025b512.png). 
 - brush data and selection will be annotated as color type 9: ![color_type9](https://user-images.githubusercontent.com/29802707/55115579-117f7300-50a2-11e9-9369-b41ef025b512.png) that corresponds to Stenella spp. species as following the ID color legend (shown in the image below). Start times and color type ID of the annotated detections will be stored automatically to `ID.mat` file. 
-- press `p` to active the brush, select the color from the dropdown menu of the brushing tool: ![color_type2](https://user-images.githubusercontent.com/29802707/55115238-44753700-50a1-11e9-9f31-3b8ebe809bff.png) . 
-- brush data and selection will be annotated as color type 2: ![color_type2](https://user-images.githubusercontent.com/29802707/55115238-44753700-50a1-11e9-9f31-3b8ebe809bff.png) that corresponds to Dolphin, in this case Risso's dolphin (*Grampus griseus*).
+- press `p` to active the brush, select the color from the dropdown menu of the brushing tool: ![color_type2](https://user-images.githubusercontent.com/29802707/55115238-44753700-50a1-11e9-9f31-3b8ebe809bff.png). 
+- brush data and selection will be annotated as color type 2: ![color_type2](https://user-images.githubusercontent.com/29802707/55115238-44753700-50a1-11e9-9f31-3b8ebe809bff.png) that corresponds to Dolphin, in this case, Risso's dolphin (*Grampus griseus*).
 
+![brushing_colors](https://user-images.githubusercontent.com/29802707/55581124-ef54a900-56d0-11e9-92eb-9360c3bdc689.gif)
 
-![brushing_colors](https://user-images.githubusercontent.com/29802707/55579989-5d4ba100-56ce-11e9-95b3-1b08f888e0de.gif)
+Alternatively, if using automated detectors that label different species acoustic detections, this detections can be evaluated by creating an `ID.mat` file using a custom script to display the labels in the interface as different ID color codes. 
 
 
