@@ -36,9 +36,9 @@ The following diagram shows the processing pipeline to get all the parameters an
 |`TPWS.mat`|Parameters of detected signals. Vector of detections start times (`MTT`), vector of peak-to-peak received sound presssure levels (`MPP`), matrix of time series (`MSN`), and matrix of power spectra (`MSP`).|
 |`LTSA.mat`|LTSA parameters per bout. Matrix of binned power spectral densities (`pwr`) and vector of start times associated with each bin (`pt`).|
 |`.ltsa`|File compression for audio data based on averaging spectra over long-term periods|
-|`*_TD.mat`       |Vector of true detection times|
-|`*_FD.mat`       |Vector of false detection times|
-|`*_ID.mat`       |Matrix of ID detection classified based on color <a href="#IDColor">ID color code</a>. 1st column contains detection times and 2nd column the ID label|
+|`TD.mat`       |Vector of true detection times|
+|`FD.mat`       |Vector of false detection times|
+|`ID.mat`       |Matrix of ID detection classified based on color <a href="#IDColor">ID color code</a>. 1st column contains detection times and 2nd column the ID label|
 
 
 
