@@ -3,7 +3,13 @@ The *DetEdit* repository contains two dataset examples of odontocete acoustic da
 
 Sample *DetEdit* files can be found at https://drive.google.com/drive/folders/0B1N3RJM5Uw4ha25lVEhLRF9FMUk
 
-## Case study: Sperm whale (*Physeter macrocephalus*)
+1. <a href="#C1">Case Study: Sperm Whale (*Physeter macrocephalus*)</a>
+1. <a href="#C2">Case Study: Dolphins' Species</a>
+1. <a href="#C3">What Is The Next Step?</a>
+
+<a name='C1'/>
+
+## Case Study: Sperm Whale (*Physeter macrocephalus*)
 
 The following steps will guide you through an example of sperm whale detections and how to annotate embedded dolphin detections as false positive detections. 
 You can get a quick view of the [Editing tools](https://github.com/ScrippsWhaleAcoustics/DetEdit/wiki/How-It-Works#Tools) that are available for annotating detections.
@@ -92,12 +98,15 @@ While brushing for false detections, few detections a the beginning of the bout 
 
 Once the data has been annotated, detections can be cleaned or parsed out into sets using [modDet](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/modDet.m) or custom scripts. See [[End-to-End examples]] section for more details.
 
+<a name='C2'/>
 
-## Case study: Dolphins' species
+## Case Study: Dolphins' Species
+
+The following steps will guide you through an example of different species of dolphin detections and how to classify the different species using the [Editing tools](https://github.com/ScrippsWhaleAcoustics/DetEdit/wiki/How-It-Works#Tools) that are available for annotating and classifying detections.
 
 1. <a href="#B1">Specify your data settings</a>
 1. <a href="#B2">Launch the interface</a>
-1. <a href="#B3">Annotate batches of detections with ID color code</a>
+1. <a href="#B3">Annotate batches of detections with the [ID color code](https://github.com/ScrippsWhaleAcoustics/DetEdit/wiki/How-It-Works#IDColor)</a>
 
 
 <a name='B1'/>
@@ -128,7 +137,7 @@ Invoke the interface as follows:
 
 <a name='B3'/>
 
-### 3. Annotate batches of detections with ID color code</a>
+### 3. Annotate batches of detections with [ID color code](https://github.com/ScrippsWhaleAcoustics/DetEdit/wiki/How-It-Works#IDColor)</a>
 
 Select  batches of detections using the MATLAB's brushing tool as follows:
 - activate the brush by pressing the panel you want to brush and then press `p`. Brush button will appear selected.
@@ -144,4 +153,9 @@ Select  batches of detections using the MATLAB's brushing tool as follows:
 
 Alternatively, if using automated detectors that label different species acoustic detections, this detections can be evaluated by creating an `ID.mat` file using a custom script to display the labels in the interface as different ID color codes. 
 
+<a name='C3'/>
 
+## What Is The Next Step?
+
+Familiarize yourself with the different functions and files used by the interface. See [[How it works]] to learn how to create the `TPWS.mat` and `LTSA.mat` files and the other capabilities that the interface offers you to evaluate your data.
+[[End-To-End Examples]] are provided to guide you through the processing pipeline.
