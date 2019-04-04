@@ -239,7 +239,7 @@ ID detection color legend:
 
 A species label can be given to each ID value label. Default is given at [initDefaultParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initDefaultParams.m):
 
-![legend_species_code](https://user-images.githubusercontent.com/29802707/55583441-ba4b5500-56d6-11e9-8cc3-01bf68b4f7de.PNG)
+![legend_species_code](https://user-images.githubusercontent.com/29802707/55583749-815fb000-56d7-11e9-8c06-1df503c6dbbb.png)
 
 You can modify the default species labels in [myDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/myDataSettings.m) in the following line:
 
