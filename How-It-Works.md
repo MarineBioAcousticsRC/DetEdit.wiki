@@ -1,7 +1,7 @@
 ## Typical Workflow
 
 1. <a href="#Flow">Flow Chart</a>
-1. <a href="#Table">Main functions description</a>
+1. <a href="#Table">Main Functions and Files Description</a>
 1. <a href="#Init">Initial Data Preparation</a>
 1. <a href="#UserSet">User Data Settings</a>
 1. <a href="#SpSet">Species Data Settings</a>
@@ -18,7 +18,7 @@ The following diagram shows the processing pipeline to get all the parameters an
 
 <a name='Table'/>
 
-## Main Functions Description
+## Main Functions and Files Description
 
 |Function Name|Description|
 |:--:         |:--        |
