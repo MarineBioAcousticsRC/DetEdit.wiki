@@ -22,7 +22,7 @@ The following diagram shows the processing pipeline to get all the parameters an
 
 |Function Name|Description|
 |:--:         |:--        |
-|[detEdit](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/detEdit.m)|Launches the interface and returns user decisions in files grouping the detection labels in different annotation MAT files (TD – true detections, FD – false detections, ID – detection types, see <a href="#AnnotFiles">Annotation and classification</a> for more detail description).|
+|[detEdit](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/detEdit.m)|Launches the interface and returns user decisions in files grouping the detection labels in different annotation MAT files (TD – true detections, FD – false detections, ID – detection types|
 |[myDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/myDataSettings.m)|Users’ specific parameters to run [detEdit](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/detEdit.m), [mkLTSAsessions](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/mkLTSAsessions.m), [modDet](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/modDet.m), and [summaryParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/summaryParams.m). Parameters can be specified to overwrite default parameters and species default parameters.|
 |[Edetect](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Edetect.m), [Edetect_wav](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Edetect_wav.m)|Simple energy threshold detector to detect signals from audio files in wave file format (.wav; [Edetect_wav](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Edetect_wav.m)) or extended wave file format (.x.wav; [Edetect](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Edetect.m)).|
 |[mkLTSAsessions](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/mkLTSAsessions.m)|Makes LTSAs per bout from LTSA of the corresponding deployment. Returns vector containing start times of spectral averages and power spectral densities into `*LTSA.mat` files.|
@@ -33,7 +33,13 @@ The following diagram shows the processing pipeline to get all the parameters an
 
 |File Name|Description|
 |:--:     |:--        |
-|`TPWS.mat`|Parameters of detected signals. Vector of start times (MTT), vector of peak-to-peak received sound presssure levels (MPP), matrix of time series (MSN), and matrix of spectra (MSP).|
+|`TPWS.mat`|Parameters of detected signals. Vector of detections start times (`MTT`), vector of peak-to-peak received sound presssure levels (`MPP`), matrix of time series (`MSN`), and matrix of power spectra (`MSP`).|
+|`LTSA.mat`|LTSA parameters per bout. Matrix of binned power spectral densities (`pwr`) and vector of start times associated with each bin (`pt`).|
+|`.ltsa`|File compression for audio data based on averaging spectra over long-term periods|
+|`*_TD.mat`       |Vector of true detection times|
+|`*_FD.mat`       |Vector of false detection times|
+|`*_ID.mat`       |Matrix of ID detection classified based on color <a href="#IDColor">ID color code</a>. 1st column contains detection times and 2nd column the ID label|
+
 
 
 <a name='Init'/>
