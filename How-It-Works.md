@@ -116,7 +116,7 @@ A `*_LTSA.mat` file contains the following matrices of detected signal parameter
 | Variable | Description                               |
 |----------|-------------------------------------------|
 |   `pt`   | Vector of start times of spectral averages|
-|   `pwr`  | Matrix of power spectral densities        |
+|   `pwr`  | Matrix of power spectral density averages, where columns are dictated by the step size used to average frequency spectrum bins.        |
 
 Using a script containing the user data settings (see [myDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/myDataSettings.m) for example), the LTSA snippets for each detection bout is performed as follows:
 
