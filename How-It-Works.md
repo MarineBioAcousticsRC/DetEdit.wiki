@@ -80,8 +80,8 @@ A `*_TPWS.mat` file contains the following matrices of detected signal parameter
 |----------|-------------------------------------------|
 |   `MTT`  | Vector of start times of detections       |
 |   `MPP`  | Vector of received level amplitudes (dB<sub>pp</sub>)|
-|   `MSP`  | Matrix of detection spectra               |
-|   `MSN`  | Matrix of waveforms                       |
+|   `MSP`  | Matrix of detection spectra, where columns are dictated by the size of the fast-Fourier transform (FFT) used to generate the spectra each row represents a unique detection.              |
+|   `MSN`  | Matrix of waveforms, where columns are dictated by the window length used to extract the time series and each row represents a unique detection.                       |
 
 Create `*_TPWS.mat`files is required to call the interface, so the user can:
 - provide start times of detected acoustic signals to create the `*_TPWS.mat` file as follows:
