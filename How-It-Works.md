@@ -14,7 +14,7 @@
 
 The following diagram shows the processing pipeline to get all the parameters and run the interface:
 
-![FlowChart](https://user-images.githubusercontent.com/29802707/55445224-27dc7180-556f-11e9-82a8-50fad234a4fd.png)
+[![FlowChart](https://user-images.githubusercontent.com/29802707/55445224-27dc7180-556f-11e9-82a8-50fad234a4fd.png)](https://user-images.githubusercontent.com/29802707/55445224-27dc7180-556f-11e9-82a8-50fad234a4fd.png)
 
 <a name='Table'/>
 
@@ -33,7 +33,7 @@ The following diagram shows the processing pipeline to get all the parameters an
 
 |File Name|Description|
 |:--:     |:--        |
-|`TPWS.mat`|Parameters of detected signals. Vector of detections start times (`MTT`), vector of peak-to-peak received sound presssure levels (`MPP`), matrix of time series (`MSN`), and matrix of power spectra (`MSP`).|
+|`TPWS.mat`|Parameters of detected signals. Vector of detections start times (`MTT`), vector of peak-to-peak received sound pressure levels (`MPP`), matrix of time series (`MSN`), and matrix of power spectra (`MSP`).|
 |`LTSA.mat`|LTSA parameters per bout. Matrix of binned power spectral densities (`pwr`) and vector of start times associated with each bin (`pt`).|
 |`.ltsa`|File compression for audio data based on averaging spectra over long-term periods|
 |`TD.mat`       |Vector of true detection times|
@@ -83,7 +83,7 @@ A `*_TPWS.mat` file contains the following matrices of detected signal parameter
 |   `MSP`  | Matrix of detection spectra, where columns are dictated by the size of the fast-Fourier transform (FFT) used to generate the spectra each row represents a unique detection.              |
 |   `MSN`  | Matrix of waveforms, where columns are dictated by the window length used to extract the time series and each row represents a unique detection.                       |
 
-Create `*_TPWS.mat`files is required to call the interface, so the user can:
+Create `*_TPWS.mat` file is required to call the interface, so the user can:
 - provide start times of detected acoustic signals to create the `*_TPWS.mat` file as follows:
 
   ```bash
@@ -202,7 +202,7 @@ While running, the user will be presented with progress information and at the b
 
 After, the interface panels will be displayed. Arrange the panel as you wish for better visualization:
 
-![Interface](https://user-images.githubusercontent.com/29802707/55111061-bc8a2f80-5096-11e9-9165-3f096b7c150c.png)
+[![Interface](https://user-images.githubusercontent.com/29802707/55111061-bc8a2f80-5096-11e9-9165-3f096b7c150c.png)](https://user-images.githubusercontent.com/29802707/55111061-bc8a2f80-5096-11e9-9165-3f096b7c150c.png)
 
 
 <a name='AnnotFiles'/>
@@ -239,7 +239,7 @@ ID detection color legend:
 
 A species label can be given to each ID value label. Default is given at [initDefaultParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initDefaultParams.m):
 
-![legend_species_code](https://user-images.githubusercontent.com/29802707/55583749-815fb000-56d7-11e9-8c06-1df503c6dbbb.png)
+[![legend_species_code](https://user-images.githubusercontent.com/29802707/55583749-815fb000-56d7-11e9-8c06-1df503c6dbbb.png)](https://user-images.githubusercontent.com/29802707/55583749-815fb000-56d7-11e9-8c06-1df503c6dbbb.png)
 
 You can modify the default species labels in [myDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/myDataSettings.m) in the following line:
 
@@ -267,7 +267,7 @@ Keyboard shortcuts:
 |![Brush_icon_default](https://user-images.githubusercontent.com/29802707/55123830-4fd85a80-50c1-11e9-89fc-4ed2a4595350.PNG) + `r`|![Brush_icon_red](https://user-images.githubusercontent.com/29802707/55124241-cfb2f480-50c2-11e9-84fc-eb6c1fecd755.PNG) + `u` |Detections selected as false|
 |![Brush_icon_default](https://user-images.githubusercontent.com/29802707/55123830-4fd85a80-50c1-11e9-89fc-4ed2a4595350.PNG) + `g`|![Brush_icon_green](https://user-images.githubusercontent.com/29802707/55124374-3b955d00-50c3-11e9-9ca2-66a079ff8777.PNG) + `u` |Detections selected as true|
 |![Brush_icon_default](https://user-images.githubusercontent.com/29802707/55123830-4fd85a80-50c1-11e9-89fc-4ed2a4595350.PNG) + `u`| |Highlights and displays summary info in black outlined (![black_circle](https://user-images.githubusercontent.com/29802707/55113652-1aba1100-509d-11e9-9786-1b171833d579.PNG)) of selected clicks (:warning: but does not change annotation files)|
-| | ![ID_labeling_color_code](https://user-images.githubusercontent.com/29802707/55115755-83f05300-50a2-11e9-9c01-d040c12ffd7a.png)  + `u` |Detections selected as <a href="#IDColor">ID color code</a>|
+| | [![ID_labeling_color_code](https://user-images.githubusercontent.com/29802707/55115755-83f05300-50a2-11e9-9c01-d040c12ffd7a.png)](https://user-images.githubusercontent.com/29802707/55115755-83f05300-50a2-11e9-9c01-d040c12ffd7a.png)  + `u` |Detections selected as <a href="#IDColor">ID color code</a>|
 
 Other keyboard shortcuts to modify the interface settings, this will prompt the user to introduce the desired number:
 
@@ -365,7 +365,7 @@ and it will prompt you with a window to select the data settings script.
 
 Histogram plots of peak-to-peak received sound pressure levels, time-interval between detections, and a time series of the weekly presence of the true detections at the signal level and the time-bin interval level will be displayed and stored in the corresponding directory.
 
-![summaryParams_plots](https://user-images.githubusercontent.com/29802707/55585632-f92fd980-56db-11e9-829c-5a170a0e1722.png)
+[![summaryParams_plots](https://user-images.githubusercontent.com/29802707/55585632-f92fd980-56db-11e9-829c-5a170a0e1722.png)](https://user-images.githubusercontent.com/29802707/55585632-f92fd980-56db-11e9-829c-5a170a0e1722.png)
 
 You would be required to specify an excel file (see [Test dataset](https://drive.google.com/drive/folders/0B3x0FSUOpZkJTG1FVHhCek82bEE) as an example) with the monitoring effort start and end times, and the reference time you want the time series plot to start. You can specify these parameters in [myDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/myDataSettings.m) in the following lines:
 
