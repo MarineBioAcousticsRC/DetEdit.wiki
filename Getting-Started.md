@@ -49,7 +49,7 @@ Progress information will be displayed in the Command Window and you will be ask
 
 Once the different panels of the interface are open, you can arrange them as you wish for better visualization.
 
-![brushing_typing](https://user-images.githubusercontent.com/29802707/55435243-4e3de500-554e-11e9-8850-686fd8022ae4.gif)
+[![brushing_typing](https://user-images.githubusercontent.com/29802707/55435243-4e3de500-554e-11e9-8850-686fd8022ae4.gif)](https://user-images.githubusercontent.com/29802707/55435243-4e3de500-554e-11e9-8850-686fd8022ae4.gif)
 
 <a name='S3'/>
 
