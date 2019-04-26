@@ -57,7 +57,7 @@ Once the different panels of the interface are open, you can arrange them as you
 
 Once the interface is open, you can move from one bout to another by using the keyboard shortcut: `space`
 
-![brushing_move_window](https://user-images.githubusercontent.com/29802707/55444714-9409a600-556c-11e9-8519-dd4b1641832d.gif)
+[![brushing_move_window](https://user-images.githubusercontent.com/29802707/55444714-9409a600-556c-11e9-8519-dd4b1641832d.gif)](https://user-images.githubusercontent.com/29802707/55444714-9409a600-556c-11e9-8519-dd4b1641832d.gif)
   
 <a name='S4'/>
 
@@ -69,7 +69,7 @@ Select  batches of detections using the MATLAB's brushing tool as follows:
 - press `u` to update window. Selected detections will be highlighted in black, as well as averaged sound pressure waveform and power spectra of the selected batch of detections.
 - press `u` again to update window and selection is removed.
 
-![brushing_highlight](https://user-images.githubusercontent.com/29802707/55439742-67e52980-555a-11e9-9111-da243e4b04ec.gif)
+[![brushing_highlight](https://user-images.githubusercontent.com/29802707/55439742-67e52980-555a-11e9-9111-da243e4b04ec.gif)](https://user-images.githubusercontent.com/29802707/55439742-67e52980-555a-11e9-9111-da243e4b04ec.gif)
 
 <a name='S5'/>
 
@@ -82,7 +82,7 @@ Annotate batches of detections as false positives using the MATLAB's brushing to
 - select detections by flagging the area of interest (highlighted in yellow).
 - press `r` to annotate selection as false positive, detections will be displayed in red as well as averaged sound pressure waveform and power spectra of the annotated detections. Detection times will be automatically saved in the corresponding `*FD.mat` file.
 
-![brushing_redflag](https://user-images.githubusercontent.com/29802707/55443866-2445ec00-5569-11e9-8e2b-94a4b0e8b5f2.gif) 
+[![brushing_redflag](https://user-images.githubusercontent.com/29802707/55443866-2445ec00-5569-11e9-8e2b-94a4b0e8b5f2.gif)](https://user-images.githubusercontent.com/29802707/55443866-2445ec00-5569-11e9-8e2b-94a4b0e8b5f2.gif)  
 
 <a name='S6'/>
 
@@ -93,7 +93,7 @@ While brushing for false detections, few detections a the beginning of the bout 
 - select detections by flagging the area of interest (highlighted in yellow).
 - press `g` to annotate selection as true positive, detections will be displayed in blue again. Detection times will be automatically saved again in the corresponding `*TD.mat` file.
 
-![brushing_trueflag](https://user-images.githubusercontent.com/29802707/55444451-58baa780-556b-11e9-858f-c5bb167ef157.gif)
+[![brushing_trueflag](https://user-images.githubusercontent.com/29802707/55444451-58baa780-556b-11e9-858f-c5bb167ef157.gif)](https://user-images.githubusercontent.com/29802707/55444451-58baa780-556b-11e9-858f-c5bb167ef157.gif)
 
 Once the data has been annotated, detections can be cleaned or parsed out into sets using [modDet](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/modDet.m) or custom scripts. See [[End-to-End examples]] section for more details.
 
@@ -148,7 +148,7 @@ Select  batches of detections using the MATLAB's brushing tool as follows:
 - press `p` to active the brush, select the color from the dropdown menu of the brushing tool: ![color_type2](https://user-images.githubusercontent.com/29802707/55115238-44753700-50a1-11e9-9f31-3b8ebe809bff.png). 
 - brush data and selection will be annotated as color type 2: ![color_type2](https://user-images.githubusercontent.com/29802707/55115238-44753700-50a1-11e9-9f31-3b8ebe809bff.png) that corresponds to Dolphin, in this case, Risso's dolphin (*Grampus griseus*).
 
-![brushing_colors](https://user-images.githubusercontent.com/29802707/55581124-ef54a900-56d0-11e9-92eb-9360c3bdc689.gif)
+[![brushing_colors](https://user-images.githubusercontent.com/29802707/55581124-ef54a900-56d0-11e9-92eb-9360c3bdc689.gif)](https://user-images.githubusercontent.com/29802707/55581124-ef54a900-56d0-11e9-92eb-9360c3bdc689.gif)
 
 Alternatively, if using automated detectors that label different species acoustic detections, this detections can be evaluated by creating an `ID.mat` file using a custom script to display the labels in the interface as different ID color codes. 
 
