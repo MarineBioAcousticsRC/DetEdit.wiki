@@ -202,6 +202,8 @@ While running, the user will be presented with progress information and at the b
 
 After, the interface panels will be displayed. Arrange the panel as you wish for better visualization:
 
+[![Interface](https://user-images.githubusercontent.com/29802707/57050345-fec40500-6c30-11e9-89f4-e3552423f418.png)](![Interface](https://user-images.githubusercontent.com/29802707/57050345-fec40500-6c30-11e9-89f4-e3552423f418.png))
+
 [![Interface](https://user-images.githubusercontent.com/29802707/55111061-bc8a2f80-5096-11e9-9165-3f096b7c150c.png)](https://user-images.githubusercontent.com/29802707/55111061-bc8a2f80-5096-11e9-9165-3f096b7c150c.png)
 
 
