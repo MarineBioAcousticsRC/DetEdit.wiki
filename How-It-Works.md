@@ -308,7 +308,8 @@ The random detections are selected systematically based on a given step size. Th
 ```bash
 line 42: paramsUser.c4fd = your number;
 ````
-this will overwrite the default step size parameter (see [initDefaultParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initDefaultParams.m) for more details).
+this will overwrite the default step size parameter (see [initSpParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initSpParams.m) for more details of each species step size). If no species is specified the step size parameter used is 1, where every single click is evaluated one by one
+ (see [initDefaultParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initDefaultParams.m)).
 
 All evaluation decisions are stored in the `*_TD.mat` files. 	   
 
