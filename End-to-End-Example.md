@@ -17,6 +17,34 @@ The sample audio file (`x.wav`) can be found at [Test datasets](https://drive.go
 
 <a name='mkLtsa'/>
 
-## Step 1. `mkLtsa`: Create LTSA file from a collection of acoustic recordings
+## 1. `mkLtsa`: Create LTSA file from a collection of acoustic recordings
+
+<a name='TPWS'/>
+
+## 2. Create TPWS files
+
+<a name='Edetect'/>
+
+### i. `Edetect`: Apply generic energy detector to detect signals from acoustic recordings
+
+<a name='make_TPWS'/>
+
+### ii. `make_TPWS`: Provide detection times to create TPWS file
+
+<a name='mkLTSAsessions'/>
+
+## 3. `mkLTSAsessions`: Create LTSA sessions files
+
+<a name='detEdit'/>
+
+## 4. `detEdit`: Launch DetEdit interface to annotate detections
+
+<a name='modDet'/>
+
+## 5. `modDet`: Clean up of TPWS files
+
+<a name='summaryParams'/>
+
+## 6. `summaryParams`: Create summary plots of annotated data
 
 :construction: Under construction! 
