@@ -1,5 +1,5 @@
 * [Home](https://github.com/ScrippsWhaleAcoustics/DetEdit/wiki)
-* [Requirements & Quick Setup](https://github.com/ScrippsWhaleAcoustics/DetEdit/wiki/Software-and-data-requirements)
+* [Requirements & Quick Setup](https://github.com/ScrippsWhaleAcoustics/DetEdit/wiki/Requirements-&-Quick-Setup)
 * [Getting Started](https://github.com/ScrippsWhaleAcoustics/DetEdit/wiki/Getting-Started)
 * [How It Works](https://github.com/ScrippsWhaleAcoustics/DetEdit/wiki/How-It-Works)
 * [End-to-End Example](https://github.com/ScrippsWhaleAcoustics/DetEdit/wiki/End-to-End-Example)
