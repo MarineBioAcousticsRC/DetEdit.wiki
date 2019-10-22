@@ -4,5 +4,17 @@ The _DetEdit_ repository contains an audio file example for testing how to detec
 
 The sample audio file (`x.wav`) can be found at [Test datasets](https://drive.google.com/drive/folders/1K9qCa_tJU_i3wP88FO4EtcG3HJAYZ90-) Drive folder.
 
+## Content
+
+1. <a href="#S1">**`mkLtsa`**: Create LTSA file from collection of acoustic recordings</a>
+1. <a href="#S2">Create TPWS files</a>
+   1. <a href="#S2">**`Edetect`**: Apply generic energy detector to detect signals from acoustic recordings</a>
+   1. <a href="#S3">**`make_TPWS`**: Provide detection times to create TPWS file</a>
+1. <a href="#S4">**`mkLTSAsessions`**: Create LTSA sessions files</a>
+1. <a href="#S5">**`detEdit`**: Launch DetEdit interface to annotate detections</a>
+1. <a href="#S6">**`modDet`**: Clean up of TPWS files</a>
+1. <a href="#S7">**`summaryParams`**: Create summary plots of annotated data</a>
+
+
 
 :construction: Under construction! 
