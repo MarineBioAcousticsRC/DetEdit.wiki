@@ -40,6 +40,20 @@ Since these parameters are data sample rate dependent, setup with caution:bangba
 
 Then, select the folder to save the `.ltsa` file. It is recommended to choose the same folder as the audio files so that the LTSA can provide a link and index to these fine-scale data files. The amount of time required to create the LTSA is over several hours for multiple audio files.  
 
+While running, the user will be presented with progress information in the Command Window as follows:
+```
+1 data files for LTSA
+Total number of raw files: 30
+LTSA version 4
+Number of samples for fft: 1000
+XWAV to LTSA Compression Factor: 1000
+ 
+Opened File: 
+G:\EndToEnd_Example_Test_Set\LTSAout.ltsa
+Completed Processing audio file 1
+Time to calculate 450 spectra is 119.0585
+```
+
 <a name='TPWS'/>
 
 ## 2. Create TPWS files
