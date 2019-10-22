@@ -6,15 +6,17 @@ The sample audio file (`x.wav`) can be found at [Test datasets](https://drive.go
 
 ## Content
 
-1. <a href="#S1">**`mkLtsa`**: Create LTSA file from collection of acoustic recordings</a>
-1. <a href="#S2">Create TPWS files</a>
-   1. <a href="#S2a">**`Edetect`**: Apply generic energy detector to detect signals from acoustic recordings</a>
-   1. <a href="#S2b">**`make_TPWS`**: Provide detection times to create TPWS file</a>
-1. <a href="#S4">**`mkLTSAsessions`**: Create LTSA sessions files</a>
-1. <a href="#S5">**`detEdit`**: Launch DetEdit interface to annotate detections</a>
-1. <a href="#S6">**`modDet`**: Clean up of TPWS files</a>
-1. <a href="#S7">**`summaryParams`**: Create summary plots of annotated data</a>
+1. <a href="#mkLtsa">**`mkLtsa`**: Create LTSA file from a collection of acoustic recordings</a>
+1. <a href="#TPWS">Create TPWS files</a>
+   1. <a href="#Edetect">**`Edetect`**: Apply generic energy detector to detect signals from acoustic recordings</a>
+   1. <a href="#make_TPWS">**`make_TPWS`**: Provide detection times to create TPWS file</a>
+1. <a href="#mkLTSAsessions">**`mkLTSAsessions`**: Create LTSA sessions files</a>
+1. <a href="#detEdit">**`detEdit`**: Launch DetEdit interface to annotate detections</a>
+1. <a href="#modDet">**`modDet`**: Clean up of TPWS files</a>
+1. <a href="#summaryParams">**`summaryParams`**: Create summary plots of annotated data</a>
 
+<a name='mkLtsa'/>
 
+## Step 1. `mkLtsa`: Create LTSA file from a collection of acoustic recordings
 
 :construction: Under construction! 
