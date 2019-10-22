@@ -15,6 +15,6 @@ Download or clone _DetEdit_ repository from [Marine Bioacoustics Research Collec
 
 ### Step 2: Add DetEdit to MATLAB
 
-Start MATLAB and set path to include Triton's folders by using the **Set Path** option in MATLAB's home tab:
+Start MATLAB and set path to include DetEdit by using the **Set Path** option in MATLAB's home tab:
 
 ![Set Path](https://user-images.githubusercontent.com/30326591/58836193-f6366400-860c-11e9-9246-99880273a26a.PNG)
