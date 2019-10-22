@@ -1,8 +1,8 @@
 In addition to the DetEdit examples in [[Getting Started]], the following is an additional example showing a complete end-to-end application of _DetEdit_, from audio file to time series plots of detections.
 
-The _DetEdit_ repository contains an audio file example for testing how to detect pulses using [Edetect](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/Edetect.m), and learn how to use the interface to obtain an annotated dataset of beaked whale echolocation click detections.
+The following steps will guide you through an example of acoustic data with a beaked whale encounter, and how to detect beaked whale echolocation clicks applying a generic energy detector, create files required for the _DetEdit_ interface, annotate the data and create summary plots.
 
-The sample audio file (`x.wav`) can be found at [Test datasets](https://drive.google.com/drive/folders/1K9qCa_tJU_i3wP88FO4EtcG3HJAYZ90-) Drive folder.
+Download the `EndToEnd_Example_Test_Set` folder from [Test datasets](https://drive.google.com/drive/u/1/folders/0B1N3RJM5Uw4ha25lVEhLRF9FMUk) Drive folder, and learn how to download and set up _DetEdit_ repository in the [quick setup section](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/Requirements-and-Setup).
 
 ## Content
 
@@ -18,6 +18,15 @@ The sample audio file (`x.wav`) can be found at [Test datasets](https://drive.go
 <a name='mkLtsa'/>
 
 ## 1. `mkLtsa`: Create LTSA file from a collection of acoustic recordings
+
+
+Use the Command Window in MATLAB to create the `.ltsa` file as follows:
+```
+> mkLtsa
+```
+
+
+The `EndToEnd_Example_Test_Set` folder contains one audio file example: `DCPP01C_DL67_130205_054500.x.wav`
 
 <a name='TPWS'/>
 
