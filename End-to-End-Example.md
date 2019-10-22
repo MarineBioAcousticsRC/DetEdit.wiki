@@ -19,14 +19,11 @@ Download the `EndToEnd_Example_Test_Set` folder from [Test datasets](https://dri
 
 ## 1. `mkLtsa`: Create LTSA file from a collection of acoustic recordings
 
-
-Use the Command Window in MATLAB to create the `.ltsa` file as follows:
+An example audio file ( `DCPP01C_DL67_130205_054500.x.wav`) is provided in `EndToEnd_Example_Test_Set` folder. Use the Command Window in MATLAB to create the `.ltsa` file of the example audio file as follows:
 ```
 > mkLtsa
 ```
 
-
-The `EndToEnd_Example_Test_Set` folder contains one audio file example: `DCPP01C_DL67_130205_054500.x.wav`
 
 <a name='TPWS'/>
 
