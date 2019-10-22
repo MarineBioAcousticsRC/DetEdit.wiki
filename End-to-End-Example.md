@@ -2,7 +2,7 @@ In addition to the DetEdit examples in [[Getting Started]], the following is an 
 
 The following steps will guide you through an example of acoustic data with a beaked whale encounter, and how to detect beaked whale echolocation clicks applying a generic energy detector, create files required for the _DetEdit_ interface, annotate the data and create summary plots.
 
-Download the `EndToEnd_Example_Test_Set` folder from [Test datasets](https://drive.google.com/drive/u/1/folders/0B1N3RJM5Uw4ha25lVEhLRF9FMUk) Drive folder, and learn how to download and set up _DetEdit_ repository in the [quick setup section](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/Requirements-and-Setup).
+Download the **EndToEnd_Example_Test_Set** folder from [Test datasets](https://drive.google.com/drive/u/1/folders/0B1N3RJM5Uw4ha25lVEhLRF9FMUk) Drive folder, and learn how to download and set up _DetEdit_ repository in the [quick setup section](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/Requirements-and-Setup).
 
 ## Content
 
@@ -19,11 +19,26 @@ Download the `EndToEnd_Example_Test_Set` folder from [Test datasets](https://dri
 
 ## 1. `mkLtsa`: Create LTSA file from a collection of acoustic recordings
 
-An example audio file ( `DCPP01C_DL67_130205_054500.x.wav`) is provided in `EndToEnd_Example_Test_Set` folder. Use the Command Window in MATLAB to create the `.ltsa` file of the example audio file as follows:
+An example audio file ( `DCPP01C_DL67_130205_054500.x.wav`) is provided in **EndToEnd_Example_Test_Set** folder. Use the Command Window in MATLAB to create the `.ltsa` file of the example audio file as follows:
 ```
 > mkLtsa
 ```
 
+and specify the audio file type: use `1` for WAV files or `2` for XWAV files.
+
+![filetype](https://user-images.githubusercontent.com/29802707/67331190-4afe4c80-f4d2-11e9-94ea-d40f2d7157a8.PNG).
+
+It will prompt you to specify a folder containing a collection of audio files, in this case, select the **EndToEnd_Example_Test_Set** folder. 
+
+After, set up the LTSA parameters:
+* **Time Average**: length of time for each spectral average
+* **Frequency Bin Size** for LTSA
+
+![LTSAparams](https://user-images.githubusercontent.com/29802707/67333733-eb09a500-f4d5-11e9-9cd0-a341548ed495.PNG)
+
+Since these parameters are data sample rate dependent, setup with caution :bangbang:. The default parameters for broad-band data sampled at 200 kHz are usually 5s averages and 200 Hz frequency bins. For other sample rates, such as 48 kHz or 96 kHz, 5s averages and 48 Hz frequency bins are recommended.
+
+Then, select the folder to save the `.ltsa` file. It is recommended to choose the same folder as the audio files so that the LTSA can provide a link and index to these fine-scale data files. The amount of time required to create the LTSA is over several hours for multiple audio files.  
 
 <a name='TPWS'/>
 
