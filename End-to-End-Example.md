@@ -14,6 +14,7 @@ The sample audio file (`x.wav`) can be found at [Test datasets](https://drive.go
 # Step 1: Setup DetEdit Repository
 
 <a name='S1a'/>
+
 ## Step 1a: Download DetEdit Repository
 
 Download or clone Triton repository from [Marine Bioacoustics Research Collective GitHub](https://github.com/MarineBioAcousticsRC/DetEdit) page. Click **Clone or download** and copy your GitHub link.
@@ -21,6 +22,7 @@ Download or clone Triton repository from [Marine Bioacoustics Research Collectiv
 ![download_triton](https://user-images.githubusercontent.com/29802707/65648057-a6ade680-dfb5-11e9-9a9a-6c6efadd796f.png)
 
 <a name='S1b'/>
+
 ## Step 1b: Add DetEdit to MATLAB
 
 Start MATLAB and set path to include Triton's folders by using the **Set Path** option in MATLAB's home tab:
