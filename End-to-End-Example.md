@@ -45,7 +45,7 @@ While running, the user will be presented with progress information.
 
 <details>
 
-<summary>”Click here to visualize printed information in Command Window”</summary>
+<summary>_Click here to visualize printed information in Command Window_</summary>
 
 ```Matlab
 >> mkLtsa
@@ -71,6 +71,14 @@ Time to calculate 450 spectra is 119.0585
 <a name='Edetect'/>
 
 ### i. `Edetect`: Apply generic energy detector to detect signals from acoustic recordings
+
+```Matlab
+>> Edetect
+```
+
+<details>
+
+<summary>_Click here to visualize printed information in Command Window_</summary>
 
 ```Matlab
 > Edetect
@@ -165,6 +173,8 @@ Total Number of Detections for All Events = 2379
  
 Runtime : 57.0215 seconds
 ```
+
+<details>
 
 <a name='make_TPWS'/>
 
