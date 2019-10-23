@@ -28,13 +28,13 @@ An example data setting script to demonstrate the parameters used to annotate sp
 
 Open [spermwhaleSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/spermwhaleSettings.m) or use the Command Window in MATLAB as follows:
 
-```bash
+```Matlab
 > edit spermwhaleSettings
 ```
 
 and modify the directory `tpwsDir` corresponding to your folder location:
 
-```bash
+```Matlab
 tpwsDir = 'E:\detEditexamples\Spermwhale_Test_Set'; % identify  folder containing TPWS files
 ```
 <a name='S2'/>
@@ -42,7 +42,7 @@ tpwsDir = 'E:\detEditexamples\Spermwhale_Test_Set'; % identify  folder containin
 ### 2. Launch the interface
 
 Invoke the interface as follows:
-```bash
+```Matlab
 > detEdit(@spermwhaleSettings)
 ```
 Progress information will be displayed in the Command Window and you will be asked to specify the Starting session, use 1 to start with the first bout.
@@ -116,13 +116,13 @@ An example data setting script to demonstrate the parameters used to annotate sp
 
 Open [dolphinSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/dolphinSettings.m) or use the Command Window in MATLAB as follows:
 
-```bash
+```Matlab
 > edit dolphinSettings
 ```
 
 and modify the directory `tpwsDir` corresponding to your folder location:
 
-```bash
+```Matlab
 tpwsDir = 'E:\detEditexamples\Dolphin_Test_Set'; % identify  folder containing TPWS files
 ```
 <a name='B2'/>
@@ -130,7 +130,7 @@ tpwsDir = 'E:\detEditexamples\Dolphin_Test_Set'; % identify  folder containing T
 ### 2. Launch the interface
 
 Invoke the interface as follows:
-```bash
+```Matlab
 > detEdit(@dolphinSettings)
 ```
 
