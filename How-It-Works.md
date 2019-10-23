@@ -59,8 +59,8 @@ LTSA files (`.ltsa`) are generated from a collection of WAV or XWAV files by ave
       
 
 Using the Command Window in MATLAB, the `.ltsa`file is created as follows:   
-```bash
-> mkLtsa
+```Matlab
+>> mkLtsa
 ```
 and follow the prompt windows to specify the audio file format, file directories, and parameters (e.g., time average length and frequency bin size to average the data).
 
@@ -86,20 +86,20 @@ A `*_TPWS.mat` file contains the following matrices of detected signal parameter
 Create `*_TPWS.mat` file is required to call the interface, so the user can:
 - provide start times of detected acoustic signals to create the `*_TPWS.mat` file as follows:
 
-  ```bash
-  > edit make_TPWS
+  ```Matlab
+  >> edit make_TPWS
   ```
   In the editor window, modify input/output locations and detection parameters to run the script.
 - apply a generic detector if you do not have any acoustic detections:
 	- for use with XWAV files:
-	  ```bash
-          > Edetect
+	  ```Matlab
+          >> Edetect
   	  ```
 	  The user is prompted to supply inputs including a text file or spreadsheet containing detection parameters (see [GOM_BW_pfile_320.xlsx](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/GOM_BW_pfile_320.xlsx) for example), and a directory containing XWAV files.
 		
 	- for use with WAV files:
-	  ```bash
-          > Edetect_wav ('paramFile','E:\DetEdit\GOM_BW_pfile_320.xlsx',...
+	  ```Matlab
+          >> Edetect_wav ('paramFile','E:\DetEdit\GOM_BW_pfile_320.xlsx',...
           'tfFile','E:\MyTransferFunctionFiles\example_sig1_invSensit.tf',...
           'timeFile','E:\DetEdit\BW_Effort.xlsx',...
           'wavDir','E:\MyWAVFiles',...
@@ -120,13 +120,13 @@ A `*_LTSA.mat` file contains the following matrices of detected signal parameter
 
 Using a script containing the user data settings (see [myDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/myDataSettings.m) for example), the LTSA snippets for each detection bout is performed as follows:
 
-```bash
-> mkLTSAsessions(@myDataSettings)
+```Matlab
+>> mkLTSAsessions(@myDataSettings)
 ```
 or you can invoke the function directly
 
-```bash
-> mkLTSAsessions
+```Matlab
+>> mkLTSAsessions
 ```
 and it will prompt you with a window to select the data settings script.
 
@@ -188,13 +188,13 @@ If given a species code, the specific parameter preferences will override the de
 
 Using a script containing your data settings (see [myDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/myDataSettings.m) for example), you can invoke the interface as follows:
 
-```bash
-> detEdit(@myDataSettings)
+```Matlab
+>> detEdit(@myDataSettings)
 ```
 or you can invoke the interface directly
 
-```bash
-> detEdit
+```Matlab
+>> detEdit
 ```
 and it will prompt you with a window to select the data settings script.
 
@@ -243,7 +243,7 @@ A species label can be given to each ID value label. Default is given at [initDe
 
 You can modify the default species labels in [myDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/myDataSettings.m) in the following line:
 
-```bash
+```Matlab
 line 77: paramsUser.mySpID = {'Label1','Label2','Label3', 'Label4', 'Label5', 'Label6', 'Label7', 'Label8', 'Label9', 'Label10'};
 ```
 
@@ -305,7 +305,7 @@ Then, the evaluation decision is done by pressing the following keyboard shortcu
 
 The random detections are selected systematically based on a given step size. The user can specify this parameter at [myDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/myDataSettings.m), by uncommenting the line as follows:
 
-```bash
+```Matlab
 line 42: paramsUser.c4fd = your number;
 ````
 this will overwrite the default step size parameter (see [initSpParams](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/initSpParams.m) for more details of each species step size). If no species name is specified the step size parameter is 1, where every single click is evaluated one by one
@@ -320,13 +320,13 @@ All evaluation decisions are stored in the `*_TD.mat` files.
 
 After manually editing the detections using the interface, the user can remove the annotated detections as false positive detections stored in `FD.mat` file from the `*_TPWS.mat` files as follows:
 
-```bash
-> modDet(@myDataSettings)
+```Matlab
+>> modDet(@myDataSettings)
 ```
 or you can invoke the function directly
 
-```bash
-> modDet
+```Matlab
+>> modDet
 ```
 and it will prompt you with a window to select the data settings script.
 
@@ -334,14 +334,14 @@ This will create `TPWS2.mat` files stored in a new folder (`TPWS2` folder) withi
 
 Optionally, ID detections stored in `ID.mat` files can be excluded as follows: 
 
-```bash
+```Matlab
 line 71: paramsUser.excludeID = 1; % yes - 1 | no - 0. Exclude ID times from MTT files
 ```
 or parsed out into sets using custom scripts.
 
 Three different acoustic parameters, peak-to-peak received sound pressure levels, time-interval between detections, and peak frequencies from the detections of the modified file can be computed if desired as follows:
 
-```bash 
+```Matlab
 line paramsUser.calcParams = 1;% yes - 1 | no - 0. Calculate Parameters peak-to-peak RLs, inter-detection-interval and peak frequency 
 ```
 
@@ -354,13 +354,13 @@ The process of using [detEdit](https://github.com/ScrippsWhaleAcoustics/DetEdit/
 
 A data summary of all the data from one site or from all the files with the same `filePrefix` can be computed as follows:
 
-```bash
-> summaryParams(@myDataSettings)
+```Matlab
+>> summaryParams(@myDataSettings)
 ```
 or you can invoke the function directly
 
-```bash
-> summaryParams
+```Matlab
+>> summaryParams
 ```
 
 and it will prompt you with a window to select the data settings script.
@@ -371,7 +371,7 @@ Histogram plots of peak-to-peak received sound pressure levels, time-interval be
 
 You would be required to specify an excel file (see [Test dataset](https://drive.google.com/drive/folders/0B3x0FSUOpZkJTG1FVHhCek82bEE) as an example) with the monitoring effort start and end times, and the reference time you want the time series plot to start. You can specify these parameters in [myDataSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/myDataSettings.m) in the following lines:
 
-```bash
+```Matlab
 line 27: effortTimes = 'E:\Effort.xls'; % specify excel file with effort times
 line 28: referenceTime = '2010-04-01'; %reference time format 'yyyy-MM-dd'
 ```  
