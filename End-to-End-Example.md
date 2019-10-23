@@ -41,7 +41,7 @@ After, set up the LTSA parameters:
 Then, select the folder to save the `.ltsa` file. It is recommended to choose the same folder as the audio files so that the LTSA can provide a link and index to these fine-scale data files. 
 > The amount of time required to create the LTSA is over several hours for multiple audio files.  
 
-While running, the user will be presented with progress information in the Command Window.
+While running, the user will be presented with progress information.
 
 <details>
 <summary>”Click here to visualize printed information in Command Window”</summary>
@@ -59,7 +59,7 @@ G:\EndToEnd_Example_Test_Set\LTSAout.ltsa
 Completed Processing audio file 1
 Time to calculate 450 spectra is 119.0585
 ```
-<details>
+</details>
 
 <a name='TPWS'/>
 
