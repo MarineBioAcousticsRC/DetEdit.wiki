@@ -46,7 +46,7 @@ Invoke the interface as follows:
 ```Matlab
 >> detEdit(@spermwhaleSettings)
 ```
-Progress information will be displayed in the Command Window and you will be asked to specify the Starting session, use 1 to start with the first bout.
+Progress information will be displayed in the Command Window and you will be asked to specify the Starting session, press <kbd>1</kbd> to start with the first bout.
 
 Once the different panels of the interface are open, you can arrange them as you wish for better visualization.
 
@@ -56,7 +56,7 @@ Once the different panels of the interface are open, you can arrange them as you
 
 ### 3. Scan bouts of detections 
 
-Once the interface is open, you can move from one bout to another by using the keyboard shortcut: `space`
+Once the interface is open, you can move from one bout to another by using the keyboard shortcut: <kbd>space</kbd>
 
 [![brushing_move_window](https://user-images.githubusercontent.com/29802707/55444714-9409a600-556c-11e9-8519-dd4b1641832d.gif)](https://user-images.githubusercontent.com/29802707/55444714-9409a600-556c-11e9-8519-dd4b1641832d.gif)
   
@@ -67,8 +67,8 @@ Once the interface is open, you can move from one bout to another by using the k
 Select  batches of detections using the MATLAB's brushing tool as follows:
 - activate the brush by selecting Brush button ![Brush_icon_default](https://user-images.githubusercontent.com/29802707/58995478-3af70200-87a9-11e9-9a21-bbf8b9a22e32.PNG).
 - select detections by flagging the area of interest (highlighted in yellow).
-- press `y` to display parameters of highlighted detections. Selected detections will be highlighted in black, as well as averaged sound pressure waveform and power spectra of the selected batch of detections.
-- press `u` again to update window and selection is removed.
+- press <kbd>y</kbd> to display parameters of highlighted detections. Selected detections will be highlighted in black, as well as averaged sound pressure waveform and power spectra of the selected batch of detections.
+- press <kbd>u</kbd> again to update window and selection is removed.
 
 ![brushing_highlight](https://user-images.githubusercontent.com/29802707/58995335-ac828080-87a8-11e9-9532-19b611578e83.gif)
 
@@ -81,7 +81,7 @@ A specified threshold for peak frequencies and RMS is displayed, which automatic
 Annotate batches of detections as false positives using the MATLAB's brushing tool as follows:
 - activate the brush by selecting Brush button ![Brush_icon_default](https://user-images.githubusercontent.com/29802707/58995478-3af70200-87a9-11e9-9a21-bbf8b9a22e32.PNG).
 - select detections by flagging the area of interest (highlighted in yellow).
-- press `r` to annotate selection as false positive, detections will be displayed in red as well as averaged sound pressure waveform and power spectra of the annotated detections. Detection times will be automatically saved in the corresponding `*FD.mat` file.
+- press <kbd>r</kbd> to annotate selection as false positive, detections will be displayed in red as well as averaged sound pressure waveform and power spectra of the annotated detections. Detection times will be automatically saved in the corresponding `*FD.mat` file.
 
 ![brushing_redflag](https://user-images.githubusercontent.com/29802707/58995338-b0ae9e00-87a8-11e9-8504-00b7f73f99b7.gif)  
 
@@ -92,7 +92,7 @@ Annotate batches of detections as false positives using the MATLAB's brushing to
 While brushing for false detections, few detections a the beginning of the bout have been annotated as false. It is possible to reverse the annotation to true positives as follows:
 - activate the brush by selecting Brush button ![Brush_icon_default](https://user-images.githubusercontent.com/29802707/58995478-3af70200-87a9-11e9-9a21-bbf8b9a22e32.PNG).
 - select detections by flagging the area of interest (highlighted in yellow).
-- press `g` to annotate selection as true positive, detections will be displayed in blue again. Detection times will be automatically saved again in the corresponding `*TD.mat` file.
+- press <kbd>g</kbd> to annotate selection as true positive, detections will be displayed in blue again. Detection times will be automatically saved again in the corresponding `*TD.mat` file.
 
 ![brushing_trueflag](https://user-images.githubusercontent.com/29802707/58995342-b4422500-87a8-11e9-8449-2d986ba60cd7.gif)
 
@@ -142,7 +142,7 @@ Invoke the interface as follows:
 Select  batches of detections using the MATLAB's brushing tool as follows:
 - activate the brush by selecting Brush button ![Brush_icon_default](https://user-images.githubusercontent.com/29802707/58995478-3af70200-87a9-11e9-9a21-bbf8b9a22e32.PNG).
 - select detections by flagging the area of interest (highlighted in yellow).
-- press `y` to display parameters of highlighted detections. Selected detections will be highlighted in black, as well as averaged sound pressure waveform and power spectra of the selected batch of detections.
+- press <kbd>y</kbd> to display parameters of highlighted detections. Selected detections will be highlighted in black, as well as averaged sound pressure waveform and power spectra of the selected batch of detections.
 - the previous step is repeated to inspect acoustic features from another batch of detections. Notice that the second selection has a different spectral shape. 
 - select the color from the dropdown menu of the brushing tool: ![color_type9](https://user-images.githubusercontent.com/29802707/55115579-117f7300-50a2-11e9-9369-b41ef025b512.png). See ID Color Legend plot for reference. 
 - brush data and selection will be annotated as color type 9: ![color_type9](https://user-images.githubusercontent.com/29802707/55115579-117f7300-50a2-11e9-9369-b41ef025b512.png) that corresponds to Stenella spp. species as following the ID color legend (shown in the image below). Start times and color type ID of the annotated detections will be stored automatically to `ID.mat` file. 
@@ -154,9 +154,9 @@ Select  batches of detections using the MATLAB's brushing tool as follows:
 Alternative, annotate detections with ID colors using the ID Labels code shortcuts:
 - activate the brush by selecting Brush button ![Brush_icon_default](https://user-images.githubusercontent.com/29802707/58995478-3af70200-87a9-11e9-9a21-bbf8b9a22e32.PNG).
 - select detections by flagging the area of interest (highlighted in yellow).
-- press `9` to annotated as color type 9: ![color_type9](https://user-images.githubusercontent.com/29802707/55115579-117f7300-50a2-11e9-9369-b41ef025b512.png) that corresponds to Stenella spp. species as following the ID color legend (shown in the image below). Start times and color type ID of the annotated detections will be stored automatically to `ID.mat` file. 
+- press <kbd>9</kbd> to annotated as color type 9: ![color_type9](https://user-images.githubusercontent.com/29802707/55115579-117f7300-50a2-11e9-9369-b41ef025b512.png) that corresponds to Stenella spp. species as following the ID color legend (shown in the image below). Start times and color type ID of the annotated detections will be stored automatically to `ID.mat` file. 
 - select detections by flagging the area of interest (highlighted in yellow).
-- press `2` to annotated as color type 2: ![color_type2](https://user-images.githubusercontent.com/29802707/55115238-44753700-50a1-11e9-9f31-3b8ebe809bff.png) that corresponds to Dolphin, in this case, Risso's dolphin (*Grampus griseus*).
+- press <kbd>2</kbd> to annotated as color type 2: ![color_type2](https://user-images.githubusercontent.com/29802707/55115238-44753700-50a1-11e9-9f31-3b8ebe809bff.png) that corresponds to Dolphin, in this case, Risso's dolphin (*Grampus griseus*).
 
 ![brushing_colors_numbers](https://user-images.githubusercontent.com/29802707/58995326-a4c2dc00-87a8-11e9-80c8-1b1bbf9feb35.gif)
 
