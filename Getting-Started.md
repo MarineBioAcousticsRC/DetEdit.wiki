@@ -29,7 +29,7 @@ An example data setting script to demonstrate the parameters used to annotate sp
 Open [spermwhaleSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/spermwhaleSettings.m) or use the Command Window in MATLAB as follows:
 
 ```Matlab
-> edit spermwhaleSettings
+>> edit spermwhaleSettings
 ```
 
 and modify the directory `tpwsDir` corresponding to your folder location:
@@ -43,7 +43,7 @@ tpwsDir = 'E:\detEditexamples\Spermwhale_Test_Set'; % identify  folder containin
 
 Invoke the interface as follows:
 ```Matlab
-> detEdit(@spermwhaleSettings)
+>> detEdit(@spermwhaleSettings)
 ```
 Progress information will be displayed in the Command Window and you will be asked to specify the Starting session, use 1 to start with the first bout.
 
@@ -117,7 +117,7 @@ An example data setting script to demonstrate the parameters used to annotate sp
 Open [dolphinSettings](https://github.com/ScrippsWhaleAcoustics/DetEdit/blob/master/Settings/dolphinSettings.m) or use the Command Window in MATLAB as follows:
 
 ```Matlab
-> edit dolphinSettings
+>> edit dolphinSettings
 ```
 
 and modify the directory `tpwsDir` corresponding to your folder location:
@@ -131,7 +131,7 @@ tpwsDir = 'E:\detEditexamples\Dolphin_Test_Set'; % identify  folder containing T
 
 Invoke the interface as follows:
 ```Matlab
-> detEdit(@dolphinSettings)
+>> detEdit(@dolphinSettings)
 ```
 
 <a name='B3'/>
