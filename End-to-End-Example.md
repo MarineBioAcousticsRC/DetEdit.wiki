@@ -24,6 +24,10 @@ An example audio file ( `DCPP01C_DL67_130205_054500.x.wav`) is provided in **End
 > mkLtsa
 ```
 
+```
+> mkLtsa
+```
+
 and specify the audio file type: use `1` for WAV files or `2` for XWAV files.
 
 ![filetype](https://user-images.githubusercontent.com/29802707/67331190-4afe4c80-f4d2-11e9-94ea-d40f2d7157a8.PNG).
