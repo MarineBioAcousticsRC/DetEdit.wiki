@@ -20,11 +20,7 @@ Download the **EndToEnd_Example_Test_Set** folder from [Test datasets](https://d
 ## 1. `mkLtsa`: Create LTSA file from a collection of acoustic recordings
 
 An example audio file ( `DCPP01C_DL67_130205_054500.x.wav`) is provided in **EndToEnd_Example_Test_Set** folder. Use the Command Window in MATLAB to create the `.ltsa` file of the example audio file as follows:
-```matlab
-> mkLtsa
-```
-
-```
+```Matlab
 > mkLtsa
 ```
 
@@ -46,7 +42,7 @@ Then, select the folder to save the `.ltsa` file. It is recommended to choose th
 > The amount of time required to create the LTSA is over several hours for multiple audio files.  
 
 While running, the user will be presented with progress information in the Command Window as follows:
-```matlab
+```Matlab
 1 data files for LTSA
 Total number of raw files: 30
 LTSA version 4
@@ -67,7 +63,7 @@ Time to calculate 450 spectra is 119.0585
 
 ### i. `Edetect`: Apply generic energy detector to detect signals from acoustic recordings
 
-```matlab
+```Matlab
 Edetect_150806
  
 Load Parameter File
