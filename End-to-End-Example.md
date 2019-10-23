@@ -45,7 +45,7 @@ While running, the user will be presented with progress information.
 
 <details>
 
-<summary>_Click here to visualize printed information in Command Window_</summary>
+_<summary>Click here to visualize printed information in Command Window</summary>_
 
 ```Matlab
 >> mkLtsa
@@ -78,7 +78,7 @@ Time to calculate 450 spectra is 119.0585
 
 <details>
 
-<summary>_Click here to visualize printed information in Command Window_</summary>
+_<summary>Click here to visualize printed information in Command Window</summary>_
 
 ```Matlab
 > Edetect
