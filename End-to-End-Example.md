@@ -45,7 +45,6 @@ While running, the user will be presented with progress information.
 
 <details>
 <summary>”Click here to visualize printed information in Command Window”</summary>
-
 ```Matlab
 >> mkLtsa
 1 data files for LTSA
@@ -60,6 +59,7 @@ Completed Processing audio file 1
 Time to calculate 450 spectra is 119.0585
 ```
 </details>
+
 
 <a name='TPWS'/>
 
