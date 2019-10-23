@@ -46,6 +46,7 @@ While running, the user will be presented with progress information.
 <details>
 
 <summary>”Click here to visualize printed information in Command Window”</summary>
+
 ```Matlab
 >> mkLtsa
 1 data files for LTSA
