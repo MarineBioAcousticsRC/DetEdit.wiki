@@ -43,18 +43,19 @@ Then, select the folder to save the `.ltsa` file. It is recommended to choose th
 
 While running, the user will be presented with progress information in the Command Window as follows:
 
-> ```Matlab
-> 1 data files for LTSA
-> Total number of raw files: 30
-> LTSA version 4
-> Number of samples for fft: 1000
-> XWAV to LTSA Compression Factor: 1000
->  
-> Opened File: 
-> G:\EndToEnd_Example_Test_Set\LTSAout.ltsa
-> Completed Processing audio file 1
-> Time to calculate 450 spectra is 119.0585
-> ```
+```Matlab
+> mkLtsa
+1 data files for LTSA
+Total number of raw files: 30
+LTSA version 4
+Number of samples for fft: 1000
+XWAV to LTSA Compression Factor: 1000
+  
+Opened File: 
+G:\EndToEnd_Example_Test_Set\LTSAout.ltsa
+Completed Processing audio file 1
+Time to calculate 450 spectra is 119.0585
+```
 
 
 <a name='TPWS'/>
@@ -65,98 +66,99 @@ While running, the user will be presented with progress information in the Comma
 
 ### i. `Edetect`: Apply generic energy detector to detect signals from acoustic recordings
 
-> ```Matlab
-> Edetect_150806
->  
-> Load Parameter File
-> Parameter File: G:\EndToEnd_Example_Test_Set\BeakedWhale_parameters_file.xlsx
->  
-> Load Transfer Function File
-> Transfer Function: G:\EndToEnd_Example_Test_Set\682_120919_invSensit.tf
->  
-> Load event time file
-> G:\EndToEnd_Example_Test_Set\Effort_time_DCPP01C_DL67_130205_054500_Edetect_output.txt
->  
-> Edetect_151202
->  
-> Parameter File: G:\EndToEnd_Example_Test_Set\BeakedWhale_parameters_file.xlsx
->  
-> Event Time File: G:\EndToEnd_Example_Test_Set\Effort_time_DCPP01C_DL67_130205_054500.xlsx
->  
-> Number of Events to run Edetector : 1
->  
-> Select Drive with Xwaves
-> Select Drive with Xwaves
->  
-> 1  xwav data files in directory G:\EndToEnd_Example_Test_Set\.                                                        
-> Error - No data files in this directory: G:\EndToEnd_Example_Test_Set\..                                                       
-> Go to next directory
->  
-> Event 1  2013-02-05 05:45:00  2013-02-05 06:19:57
-> Number of rawfiles to evaluate 28
-> Raw File 1  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 0
-> Raw File 2  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 0
-> Raw File 3  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 31
-> Raw File 4  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 263
-> Raw File 5  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 218
-> Raw File 6  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 215
-> Raw File 7  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 246
-> Raw File 8  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 264
-> Raw File 9  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 268
-> Raw File 10  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 270
-> Raw File 11  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 248
-> Raw File 12  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 109
-> Raw File 13  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 42
-> Raw File 14  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 14
-> Raw File 15  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 102
-> Raw File 16  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 87
-> Raw File 17  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 2
-> Raw File 18  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 0
-> Raw File 19  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 0
-> Raw File 20  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 0
-> Raw File 21  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 0
-> Raw File 22  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 0
-> Raw File 23  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 0
-> Raw File 24  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 0
-> Raw File 25  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 0
-> Raw File 26  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 0
-> Raw File 27  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 0
-> Raw File 28  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-> Number of Detections in Raw file = 0
->  
-> Number of Detections in Event = 2379
->  
-> Total Number of Detections for All Events = 2379
->  
-> Runtime : 57.0215 seconds
-> ```
+```Matlab
+> Edetect
+Edetect_150806
+ 
+Load Parameter File
+Parameter File: G:\EndToEnd_Example_Test_Set\BeakedWhale_parameters_file.xlsx
+ 
+Load Transfer Function File
+Transfer Function: G:\EndToEnd_Example_Test_Set\682_120919_invSensit.tf
+ 
+Load event time file
+G:\EndToEnd_Example_Test_Set\Effort_time_DCPP01C_DL67_130205_054500_Edetect_output.txt
+ 
+Edetect_151202
+ 
+Parameter File: G:\EndToEnd_Example_Test_Set\BeakedWhale_parameters_file.xlsx
+ 
+Event Time File: G:\EndToEnd_Example_Test_Set\Effort_time_DCPP01C_DL67_130205_054500.xlsx
+ 
+Number of Events to run Edetector : 1
+ 
+Select Drive with Xwaves
+Select Drive with Xwaves
+ 
+1  xwav data files in directory G:\EndToEnd_Example_Test_Set\.                                                        
+Error - No data files in this directory: G:\EndToEnd_Example_Test_Set\..                                                       
+Go to next directory
+ 
+Event 1  2013-02-05 05:45:00  2013-02-05 06:19:57
+Number of rawfiles to evaluate 28
+Raw File 1  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 0
+Raw File 2  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 0
+Raw File 3  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 31
+Raw File 4  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 263
+Raw File 5  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 218
+Raw File 6  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 215
+Raw File 7  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 246
+Raw File 8  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 264
+Raw File 9  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 268
+Raw File 10  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 270
+Raw File 11  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 248
+Raw File 12  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 109
+Raw File 13  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 42
+Raw File 14  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 14
+Raw File 15  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 102
+Raw File 16  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 87
+Raw File 17  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 2
+Raw File 18  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 0
+Raw File 19  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 0
+Raw File 20  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 0
+Raw File 21  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 0
+Raw File 22  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 0
+Raw File 23  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 0
+Raw File 24  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 0
+Raw File 25  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 0
+Raw File 26  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 0
+Raw File 27  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 0
+Raw File 28  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in Raw file = 0
+ 
+Number of Detections in Event = 2379
+ 
+Total Number of Detections for All Events = 2379
+ 
+Runtime : 57.0215 seconds
+```
 
 <a name='make_TPWS'/>
 
