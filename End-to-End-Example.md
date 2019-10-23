@@ -44,6 +44,7 @@ Then, select the folder to save the `.ltsa` file. It is recommended to choose th
 While running, the user will be presented with progress information.
 
 <details>
+
 <summary>”Click here to visualize printed information in Command Window”</summary>
 ```Matlab
 >> mkLtsa
@@ -58,6 +59,7 @@ G:\EndToEnd_Example_Test_Set\LTSAout.ltsa
 Completed Processing audio file 1
 Time to calculate 450 spectra is 119.0585
 ```
+
 </details>
 
 
