@@ -160,11 +160,11 @@ Alternative, annotate detections with ID colors using the ID Labels code shortcu
 ![brushing_colors_numbers](https://user-images.githubusercontent.com/29802707/58995326-a4c2dc00-87a8-11e9-80c8-1b1bbf9feb35.gif)
 
 
-Alternatively, if using automated detectors that label different species acoustic detections, this detections can be evaluated by creating an `ID.mat` file using a custom script to display the labels in the interface as different ID color codes. 
+Alternatively, if using automated detectors that label different species acoustic detections, these detections can be evaluated by creating an `ID.mat` file using a custom script to display the labels in the interface as different ID color codes. 
 
 <a name='C3'/>
 
 ## What Is The Next Step?
 
 Familiarize yourself with the different functions and files used by the interface. See [[How it works]] to learn how to create the `TPWS.mat` and `LTSA.mat` files and the other capabilities that the interface offers you to evaluate your data.
-[[End-To-End Examples]] are provided to guide you through the processing pipeline.
+[[End-To-End Example]] are provided to guide you through the processing pipeline.
