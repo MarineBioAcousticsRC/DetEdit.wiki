@@ -21,7 +21,7 @@ Download the **EndToEnd_Example_Test_Set** folder from [Test datasets](https://d
 
 An example audio file ( `DCPP01C_DL67_130205_054500.x.wav`) is provided in **EndToEnd_Example_Test_Set** folder. Use the Command Window in MATLAB to create the `.ltsa` file of the example audio file as follows:
 ```Matlab
-> mkLtsa
+>> mkLtsa
 ```
 
 and specify the audio file type: use <kbd>1</kbd> for WAV files or <kbd>1</kbd> for XWAV files.
@@ -41,10 +41,13 @@ After, set up the LTSA parameters:
 Then, select the folder to save the `.ltsa` file. It is recommended to choose the same folder as the audio files so that the LTSA can provide a link and index to these fine-scale data files. 
 > The amount of time required to create the LTSA is over several hours for multiple audio files.  
 
-While running, the user will be presented with progress information in the Command Window as follows:
+While running, the user will be presented with progress information in the Command Window.
+
+<details>
+<summary>”Click here to visualize printed information in Command Window”</summary>
 
 ```Matlab
-> mkLtsa
+>> mkLtsa
 1 data files for LTSA
 Total number of raw files: 30
 LTSA version 4
@@ -56,7 +59,7 @@ G:\EndToEnd_Example_Test_Set\LTSAout.ltsa
 Completed Processing audio file 1
 Time to calculate 450 spectra is 119.0585
 ```
-
+<details>
 
 <a name='TPWS'/>
 
