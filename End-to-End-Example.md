@@ -90,7 +90,9 @@ The detector parameter spreadsheet 8 parameters
 |bpf high freq (Hz)|95000| Band-pass filter high frequency|
 |threshold (dB re uPa<sub>pp</sub>)|121|minimum received level threshold|
 |frequency for transfer function (Hz)|40200|calibrate data corresponding to peak frequency of signal on-axis|
-|time lockout btw detections (ms)|30||
+|time lockout btw detections (ms)|30|Minimum time for next signal to be detected|
+|pulse length (ms)|1|Maximum signal length to be detected|
+|un-filtered data|0|Store unfiltered spectra of detections|
 
 ```
 Sample rate #/sec   bpf low freq [Hz]   bpf high freq[Hz]   threshold dB re uPa pp   Frequency for Transfer Function   time lockout btw detections [milliseconds]   pulse length[milliseconds]	  un-filtered data?
