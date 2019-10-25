@@ -207,6 +207,7 @@ Number of Detections in file segment = 0
  
 Number of Detections in Event = 2379
 
+TPWS file saved in G:\EndToEnd_Example_Test_Set\DCPP01C_event_times_TPWS1.mat
 Total Number of Detections for All Events = 2379
  
 Runtime : 20.4387 seconds
