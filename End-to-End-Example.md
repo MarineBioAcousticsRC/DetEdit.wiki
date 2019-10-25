@@ -4,7 +4,7 @@ The following steps will guide you through an example of acoustic data with a be
 
 Download the **EndToEnd_Example_Test_Set** folder from [Test datasets](https://drive.google.com/drive/u/1/folders/0B1N3RJM5Uw4ha25lVEhLRF9FMUk) Drive folder, and learn how to download and set up _DetEdit_ repository in the [quick setup section](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/Requirements-and-Setup).
 
-# Content
+## Content
 
 1. <a href="#mkLtsa">**`mkLtsa`**: Create LTSA file from a collection of acoustic recordings</a>
 1. <a href="#TPWS">Create TPWS files</a>
@@ -17,7 +17,7 @@ Download the **EndToEnd_Example_Test_Set** folder from [Test datasets](https://d
 
 <a name='mkLtsa'/>
 
-# 1. `mkLtsa`: Create LTSA file from a collection of acoustic recordings
+## 1. `mkLtsa`: Create LTSA file from a collection of acoustic recordings
 
 An example audio file ( `DCPP01C_DL67_130205_054500.x.wav`) is provided in **EndToEnd_Example_Test_Set** folder. Use the Command Window in MATLAB to create the `.ltsa` file of the example audio file as follows:
 ```Matlab
@@ -66,11 +66,11 @@ Time to calculate 450 spectra is 119.0585
 
 <a name='TPWS'/>
 
-# 2. Create TPWS files
+## 2. Create TPWS files
 
 <a name='Edetect'/>
 
-## i. `Edetect`: Apply generic energy detector to detect signals from acoustic recordings
+### i. `Edetect`: Apply generic energy detector to detect signals from acoustic recordings
 
 [Edetect](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/Edetect.m) applies a simple energy detector on audio files. User is required to select a folder or multiple folders containing audio files, provide a spreadsheet containing detector parameters, transfer function, and a spreadsheet containing the times to search for signals.
 
@@ -79,7 +79,7 @@ An example of each file required to execute the generic energy detector are prov
 * Event time file: `DCPP01C_event_times.xlsx`
 * Transfer function file: `682_120919_invSensit.tf`
 
-### Detector parameter files:
+#### Detector parameter files:
 
 The detector parameter to specify:
 
@@ -94,11 +94,11 @@ The detector parameter to specify:
 |Pulse length (ms)|1|Maximum signal length to be detected|
 |Un-filtered data|0|Store unfiltered spectra of detections|
 
-### Event time file:
+#### Event time file:
 
 A spreadsheet containing start and end times (in serial number) to search for signals. `DCPP01C_event_times.xlsx` contains the start and end times of the audio data. Or multiple start and end times can be given to localized the search.  
 
-### Transfer function: 
+#### Transfer function: 
 
 File containing preamp gain at different frequencies based on the individual hydrophone calibration. 
 
@@ -220,22 +220,22 @@ The summary printed information in the Command Window while executing the generi
 
 <a name='make_TPWS'/>
 
-## ii. `make_TPWS`: Provide detection times to create TPWS file
+### ii. `make_TPWS`: Provide detection times to create TPWS file
 
 <a name='mkLTSAsessions'/>
 
-# 3. `mkLTSAsessions`: Create LTSA sessions files
+## 3. `mkLTSAsessions`: Create LTSA sessions files
 
 <a name='detEdit'/>
 
-# 4. `detEdit`: Launch DetEdit interface to annotate detections
+## 4. `detEdit`: Launch DetEdit interface to annotate detections
 
 <a name='modDet'/>
 
-# 5. `modDet`: Clean up of TPWS files
+## 5. `modDet`: Clean up of TPWS files
 
 <a name='summaryParams'/>
 
-# 6. `summaryParams`: Create summary plots of annotated data
+## 6. `summaryParams`: Create summary plots of annotated data
 
 :construction: Under construction! 
