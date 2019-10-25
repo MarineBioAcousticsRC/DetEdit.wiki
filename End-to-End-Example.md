@@ -124,6 +124,7 @@ You can execute [Edetect](https://github.com/MarineBioAcousticsRC/DetEdit/blob/m
     'tfFile','G:\EndToEnd_Example_Test_Set\682_120919_invSensit.tf',...
     'timeFile','G:\EndToEnd_Example_Test_Set\DCPP01C_event_times.xlsx',...
     'audioDir','G:\EndToEnd_Example_Test_Set',...
+    'outputFileName','DCPP01C_Zc',...
     'fileType',2,... 
     'channel',1)
 ```
@@ -222,7 +223,7 @@ Number of Detections in file segment = 0
  
 Number of Detections in Event = 2379
 
-TPWS file saved in G:\EndToEnd_Example_Test_Set\DCPP01C_event_times_TPWS1.mat
+TPWS file saved in G:\EndToEnd_Example_Test_Set\DCPP01C_Zc_TPWS1.mat
 Total Number of Detections for All Events = 2379
  
 Runtime : 20.4387 seconds
