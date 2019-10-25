@@ -76,6 +76,16 @@ Time to calculate 450 spectra is 119.0585
 >> Edetect
 ```
 
+or
+
+```Matlab
+>> Edetect('paramFile','G:\EndToEnd_Example_Test_Set\BeakedWhale_parameters_file.xlsx',...
+    'tfFile','G:\EndToEnd_Example_Test_Set\682_120919_invSensit.tf',...
+    'timeFile','G:\EndToEnd_Example_Test_Set\Effort_time_DCPP01C_DL67_130205_054500.xlsx',...
+    'audioDir','G:\EndToEnd_Example_Test_Set',...
+    'fileType',2,... 
+    'channel',1)
+```
 <details>
 
 _<summary>Click here to visualize printed information in Command Window</summary>_
