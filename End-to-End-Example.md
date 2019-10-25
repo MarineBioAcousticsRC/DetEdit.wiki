@@ -76,8 +76,8 @@ Time to calculate 450 spectra is 119.0585
 
 An example of each file required to execute the generic energy detector are provided in the **EndToEnd_Example_Test_Set** folder:
 * Detector parameter file:`BeakedWhale_parameters_file.xlsx`
+* Event time file: `Effort_time_DCPP01C_DL67_130205_054500.xlsx`
 * Transfer function file: `682_120919_invSensit.tf`
-* Effort time file: `Effort_time_DCPP01C_DL67_130205_054500.xlsx`
 
 #### Detector parameter files
 
@@ -94,9 +94,13 @@ The detector parameter spreadsheet 8 parameters
 |pulse length (ms)|1|Maximum signal length to be detected|
 |un-filtered data|0|Store unfiltered spectra of detections|
 
-```
-Sample rate #/sec   bpf low freq [Hz]   bpf high freq[Hz]   threshold dB re uPa pp   Frequency for Transfer Function   time lockout btw detections [milliseconds]   pulse length[milliseconds]	  un-filtered data?
-``` 
+#### Event time file
+
+A spreadsheet containing start and end times (in serial number) to search for signals. `Effort_time_DCPP01C_DL67_130205_054500.xlsx` contains the start and end times of the audio data. Or multiple start and end times can be given to localized the search.  
+
+#### Transfer function 
+
+File containing preamp gain at different frequencies based on the individual hydrophone calibration. 
 
 ```Matlab
 >> Edetect
