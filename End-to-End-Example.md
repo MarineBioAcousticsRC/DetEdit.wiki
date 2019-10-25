@@ -85,14 +85,14 @@ The detector parameter to specify:
 
 |Parameter|Value|Description|
 |:---     |:---:|:---       |
-|sample rate (#/sec)|200000| Your data sample rate|
-|bpf low freq (Hz)|10000| Band-pass filter low frequency|
-|bpf high freq (Hz)|95000| Band-pass filter high frequency|
-|threshold (dB re uPa<sub>pp</sub>)|121|minimum received level threshold|
-|frequency for transfer function (Hz)|40200|calibrate data corresponding to peak frequency of signal on-axis|
-|time lockout btw detections (ms)|30|Minimum time for next signal to be detected|
-|pulse length (ms)|1|Maximum signal length to be detected|
-|un-filtered data|0|Store unfiltered spectra of detections|
+|Sample rate (#/sec)|200000| Your data sample rate|
+|Bpf low freq (Hz)|10000| Band-pass filter low frequency|
+|Bpf high freq (Hz)|95000| Band-pass filter high frequency|
+|Threshold (dB re uPa<sub>pp</sub>)|121|Minimum received level threshold|
+|Frequency for transfer function (Hz)|40200|Calibrate data corresponding to peak frequency of signal on-axis|
+|Time lockout btw detections (ms)|30|Minimum time for next signal to be detected|
+|Pulse length (ms)|1|Maximum signal length to be detected|
+|Un-filtered data|0|Store unfiltered spectra of detections|
 
 #### Event time file:
 
