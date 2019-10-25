@@ -103,15 +103,17 @@ The detector parameter to specify:
 
 <a name='eventFile'/>
 
-#### Event time file:
+### Event time file:
 
 A spreadsheet containing start and end times (in serial number) to search for signals. `DCPP01C_event_times.xlsx` contains the start and end times of the audio data. Or multiple start and end times can be given to localized the search.  
 
 <a name='tfFile'/>
 
-#### Transfer function: 
+### Transfer function: 
 
 File containing preamp gain at different frequencies based on the individual hydrophone calibration. 
+
+### Execute generic energy detector: 
 
 You can execute [Edetect](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/Edetect.m) providing the files and folders directly in the function call as follows:
 
