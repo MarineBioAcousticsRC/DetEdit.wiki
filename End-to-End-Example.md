@@ -25,7 +25,7 @@ Download the **EndToEnd_Example_Test_Set** folder from [Test datasets](https://d
 
 ## 1. `mkLtsa`: Create LTSA file from a collection of acoustic recordings
 
-An example audio file ( `DCPP01C_DL67_130205_054500.x.wav`) is provided in **EndToEnd_Example_Test_Set** folder. Use the Command Window in MATLAB to create the `.ltsa` file of the example audio file as follows:
+An example audio file ( `DCPP01C_DL67_130205_054500.x.wav`) is provided in [EndToEnd_Example_Test_Set](https://drive.google.com/drive/u/1/folders/0B1N3RJM5Uw4ha25lVEhLRF9FMUk) folder. Use the Command Window in MATLAB to create the `.ltsa` file of the example audio file as follows:
 ```Matlab
 >> mkLtsa
 ```
@@ -34,7 +34,7 @@ and specify the audio file type: press <kbd>1</kbd> for WAV files or <kbd>2</kbd
 
 ![filetype](https://user-images.githubusercontent.com/29802707/67331190-4afe4c80-f4d2-11e9-94ea-d40f2d7157a8.PNG).
 
-It will prompt you to specify a folder containing a collection of audio files, in this case, select the **EndToEnd_Example_Test_Set** folder. 
+It will prompt you to specify a folder containing a collection of audio files, in this case, select the [EndToEnd_Example_Test_Set](https://drive.google.com/drive/u/1/folders/0B1N3RJM5Uw4ha25lVEhLRF9FMUk) folder. 
 
 After, set up the LTSA parameters:
 * **Time Average**: length of time for each spectral average
@@ -80,7 +80,7 @@ Time to calculate 450 spectra is 119.0585
 
 [Edetect](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/Edetect.m) applies a simple energy detector on audio files. User is required to select a folder or multiple folders containing audio files, provide a spreadsheet containing detector parameters, transfer function, and a spreadsheet containing the times to search for signals.
 
-An example of each file required to execute the generic energy detector are provided in the **EndToEnd_Example_Test_Set** folder:
+An example of each file required to execute the generic energy detector are provided in the [EndToEnd_Example_Test_Set](https://drive.google.com/drive/u/1/folders/0B1N3RJM5Uw4ha25lVEhLRF9FMUk) folder:
 
 - <a href="#paramFile">Detector parameter file:`BeakedWhale_parameters_file.xlsx`</a>
 - <a href="#eventFile">Event time file: `DCPP01C_event_times.xlsx`</a>
@@ -238,7 +238,7 @@ The summary printed information in the Command Window will be stored automatical
 
 ### ii. `make_TPWS`: Provide detection times to create TPWS file
 
-The input to the _DetEdit_ GUI is a Matlab binary file (`*TPWS1.mat`), which contains matrices of detection start times, peak-to-peak received levels, waveform, and spectra parameters from acoustic detections. These [matrices](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/How-It-Works#2-make-tpws-files-start-time-peak-to-peak-amplitude-waveform-and-spectra-parameters) can be created manually by the user or with [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m). Two example `.mat` files with detections are provided in **EndToEnd_Example_Test_Set folder to test and learn how to use [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m).
+The input to the _DetEdit_ GUI is a Matlab binary file (`*TPWS1.mat`), which contains matrices of detection start times, peak-to-peak received levels, waveform, and spectra parameters from acoustic detections. These [matrices](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/How-It-Works#2-make-tpws-files-start-time-peak-to-peak-amplitude-waveform-and-spectra-parameters) can be created manually by the user or with [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m). Two example `.mat` files with detections are provided in [EndToEnd_Example_Test_Set](https://drive.google.com/drive/u/1/folders/0B1N3RJM5Uw4ha25lVEhLRF9FMUk) folder to test and learn how to use [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m).
 
 <a name='mkLTSAsessions'/>
 
