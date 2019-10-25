@@ -80,9 +80,9 @@ Time to calculate 450 spectra is 119.0585
 
 An example of each file required to execute the generic energy detector are provided in the **EndToEnd_Example_Test_Set** folder:
 
-- [x] <a href="#paramFile">Detector parameter file:`BeakedWhale_parameters_file.xlsx`</a>
-- [x] <a href="#eventFile">Event time file: `DCPP01C_event_times.xlsx`</a>
-- [x] <a href="#tfFile">Transfer function file: `682_120919_invSensit.tf`</a>
+- <a href="#paramFile">Detector parameter file:`BeakedWhale_parameters_file.xlsx`</a>
+- <a href="#eventFile">Event time file: `DCPP01C_event_times.xlsx`</a>
+- <a href="#tfFile">Transfer function file: `682_120919_invSensit.tf`</a>
 
 <a name='paramFile'/>
 
