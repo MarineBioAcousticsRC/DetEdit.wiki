@@ -238,6 +238,8 @@ The summary printed information in the Command Window will be stored automatical
 
 ### ii. `make_TPWS`: Provide detection times to create TPWS file
 
+The input to the _DetEdit_ GUI is a Matlab binary file (`*TPWS1.mat`), which contains matrices of detection start times, peak-to-peak received levels, waveform, and spectra parameters from acoustic detections. These matrices can be created manually by the user or with [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m) which builds the primary matrices (see a detailed description in [TPWS file matrices]  (https://github.com/MarineBioAcousticsRC/DetEdit/wiki/How-It-Works#2-make-tpws-files-start-time-peak-to-peak-amplitude-waveform-and-spectra-parameters). 
+
 <a name='mkLTSAsessions'/>
 
 ## 3. `mkLTSAsessions`: Create LTSA sessions files
