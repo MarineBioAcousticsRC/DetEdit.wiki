@@ -212,6 +212,7 @@ Total Number of Detections for All Events = 2379
  
 Runtime : 20.4387 seconds
 ```
+The summary printed information in the Command Window while executing the generic energy detector, will be stored in a text file automatically (e.g. `Effort_time_DCPP01C_DL67_130205_054500_Edetect_output.txt`). 
 
 <details>
 
