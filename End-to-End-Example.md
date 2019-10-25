@@ -76,7 +76,7 @@ Time to calculate 450 spectra is 119.0585
 
 An example of each file required to execute the generic energy detector are provided in the **EndToEnd_Example_Test_Set** folder:
 * Detector parameter file:`BeakedWhale_parameters_file.xlsx`
-* Event time file: `Effort_time_DCPP01C_DL67_130205_054500.xlsx`
+* Event time file: `DCPP01C_event_times.xlsx`
 * Transfer function file: `682_120919_invSensit.tf`
 
 #### Detector parameter files:
@@ -96,7 +96,7 @@ The detector parameter to specify:
 
 #### Event time file:
 
-A spreadsheet containing start and end times (in serial number) to search for signals. `Effort_time_DCPP01C_DL67_130205_054500.xlsx` contains the start and end times of the audio data. Or multiple start and end times can be given to localized the search.  
+A spreadsheet containing start and end times (in serial number) to search for signals. `DCPP01C_event_times.xlsx` contains the start and end times of the audio data. Or multiple start and end times can be given to localized the search.  
 
 #### Transfer function: 
 
@@ -107,7 +107,7 @@ You can execute [Edetect](https://github.com/MarineBioAcousticsRC/DetEdit/blob/m
 ```Matlab
 >> Edetect('paramFile','G:\EndToEnd_Example_Test_Set\BeakedWhale_parameters_file.xlsx',...
     'tfFile','G:\EndToEnd_Example_Test_Set\682_120919_invSensit.tf',...
-    'timeFile','G:\EndToEnd_Example_Test_Set\Effort_time_DCPP01C_DL67_130205_054500.xlsx',...
+    'timeFile','G:\EndToEnd_Example_Test_Set\DCPP01C_event_times.xlsx',...
     'audioDir','G:\EndToEnd_Example_Test_Set',...
     'fileType',2,... 
     'channel',1)
@@ -135,12 +135,12 @@ Loading Parameter File
 Transfer Function: G:\EndToEnd_Example_Test_Set\682_120919_invSensit.tf
 Loading Transfer Function File
 
-Event Time File: G:\EndToEnd_Example_Test_Set\Effort_time_DCPP01C_DL67_130205_054500.xlsx
+Event Time File: G:\EndToEnd_Example_Test_Set\DCPP01C_event_times.xlsx
 Load event time file
 
 No file type specified. Reading pseudo-wav (x.wav) files.
 
-G:\EndToEnd_Example_Test_Set\Effort_time_DCPP01C_DL67_130205_054500_Edetect_output.txt
+G:\EndToEnd_Example_Test_Set\DCPP01C_event_times_Edetect_output.txt
 
 Number of Events to run Edetector : 1
 
