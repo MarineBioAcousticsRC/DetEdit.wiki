@@ -91,97 +91,96 @@ or
 _<summary>Click here to visualize printed information in Command Window</summary>_
 
 ```Matlab
-> Edetect
-Edetect_150806
- 
-Load Parameter File
+>> Edetect
+
 Parameter File: G:\EndToEnd_Example_Test_Set\BeakedWhale_parameters_file.xlsx
- 
-Load Transfer Function File
+Loading Parameter File
 Transfer Function: G:\EndToEnd_Example_Test_Set\682_120919_invSensit.tf
- 
-Load event time file
-G:\EndToEnd_Example_Test_Set\Effort_time_DCPP01C_DL67_130205_054500_Edetect_output.txt
- 
-Edetect_151202
- 
-Parameter File: G:\EndToEnd_Example_Test_Set\BeakedWhale_parameters_file.xlsx
- 
+Loading Transfer Function File
+
 Event Time File: G:\EndToEnd_Example_Test_Set\Effort_time_DCPP01C_DL67_130205_054500.xlsx
- 
+Load event time file
+
+No file type specified. Reading pseudo-wav (x.wav) files.
+
+G:\EndToEnd_Example_Test_Set\Effort_time_DCPP01C_DL67_130205_054500_Edetect_output.txt
+
 Number of Events to run Edetector : 1
+
  
-Select Drive with Xwaves
-Select Drive with Xwaves
- 
-1  xwav data files in directory G:\EndToEnd_Example_Test_Set\.                                                        
-Error - No data files in this directory: G:\EndToEnd_Example_Test_Set\..                                                       
+1  audio data files in directory G:\EndToEnd_Example_Test_Set
+No data files in this directory: G:\EndToEnd_Example_Test_Set\682_120919
 Go to next directory
  
-Event 1  2013-02-05 05:45:00  2013-02-05 06:19:57
-Number of rawfiles to evaluate 28
-Raw File 1  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 0
-Raw File 2  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 0
-Raw File 3  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 31
-Raw File 4  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 263
-Raw File 5  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 218
-Raw File 6  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 215
-Raw File 7  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 246
-Raw File 8  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 264
-Raw File 9  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 268
-Raw File 10  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 270
-Raw File 11  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 248
-Raw File 12  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 109
-Raw File 13  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 42
-Raw File 14  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 14
-Raw File 15  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 102
-Raw File 16  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 87
-Raw File 17  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 2
-Raw File 18  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 0
-Raw File 19  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 0
-Raw File 20  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 0
-Raw File 21  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 0
-Raw File 22  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 0
-Raw File 23  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 0
-Raw File 24  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 0
-Raw File 25  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 0
-Raw File 26  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 0
-Raw File 27  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 0
-Raw File 28  G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
-Number of Detections in Raw file = 0
+No data files in this directory: G:\EndToEnd_Example_Test_Set\from_old_Edetect
+Go to next directory
+ 
+No data files in this directory: G:\EndToEnd_Example_Test_Set\github_images
+Go to next directory
+ 
+Number of data chunks to evaluate 28
+Detecting in chunk 1 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 0
+Detecting in chunk 2 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 0
+Detecting in chunk 3 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 31
+Detecting in chunk 4 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 263
+Detecting in chunk 5 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 218
+Detecting in chunk 6 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 215
+Detecting in chunk 7 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 246
+Detecting in chunk 8 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 264
+Detecting in chunk 9 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 268
+Detecting in chunk 10 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 270
+Detecting in chunk 11 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 248
+Detecting in chunk 12 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 109
+Detecting in chunk 13 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 42
+Detecting in chunk 14 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 14
+Detecting in chunk 15 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 102
+Detecting in chunk 16 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 87
+Detecting in chunk 17 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 2
+Detecting in chunk 18 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 0
+Detecting in chunk 19 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 0
+Detecting in chunk 20 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 0
+Detecting in chunk 21 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 0
+Detecting in chunk 22 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 0
+Detecting in chunk 23 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 0
+Detecting in chunk 24 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 0
+Detecting in chunk 25 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 0
+Detecting in chunk 26 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 0
+Detecting in chunk 27 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 0
+Detecting in chunk 28 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
+Number of Detections in file segment = 0
  
 Number of Detections in Event = 2379
- 
+
 Total Number of Detections for All Events = 2379
  
-Runtime : 57.0215 seconds
+Runtime : 20.4387 seconds
 ```
 
 <details>
