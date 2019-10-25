@@ -79,9 +79,9 @@ An example of each file required to execute the generic energy detector are prov
 * Event time file: `Effort_time_DCPP01C_DL67_130205_054500.xlsx`
 * Transfer function file: `682_120919_invSensit.tf`
 
-#### Detector parameter files
+#### Detector parameter files:
 
-The detector parameter spreadsheet 8 parameters
+The detector parameter to specify:
 
 |Parameter|Value|Description|
 |:---     |:---:|:---       |
@@ -94,19 +94,15 @@ The detector parameter spreadsheet 8 parameters
 |pulse length (ms)|1|Maximum signal length to be detected|
 |un-filtered data|0|Store unfiltered spectra of detections|
 
-#### Event time file
+#### Event time file:
 
 A spreadsheet containing start and end times (in serial number) to search for signals. `Effort_time_DCPP01C_DL67_130205_054500.xlsx` contains the start and end times of the audio data. Or multiple start and end times can be given to localized the search.  
 
-#### Transfer function 
+#### Transfer function: 
 
 File containing preamp gain at different frequencies based on the individual hydrophone calibration. 
 
-```Matlab
->> Edetect
-```
-
-or
+You can execute [Edetect](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/Edetect.m) providing the files and folders directly in the function call as follows:
 
 ```Matlab
 >> Edetect('paramFile','G:\EndToEnd_Example_Test_Set\BeakedWhale_parameters_file.xlsx',...
@@ -116,6 +112,16 @@ or
     'fileType',2,... 
     'channel',1)
 ```
+
+or through GUI tools that will prompt the user to select the files and folders: 
+```Matlab
+>> Edetect
+```
+> It would assume that audio files provided would be of extended wave file format (`.x.wav`). If you still want to execute it through GUI tools for `.wav` file format, call it as follows:
+```Matlab
+>> Edetect('fileType',2)
+```
+
 <details>
 
 _<summary>Click here to visualize printed information in Command Window</summary>_
