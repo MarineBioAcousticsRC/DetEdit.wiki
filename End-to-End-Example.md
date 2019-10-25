@@ -15,6 +15,10 @@ Download the **EndToEnd_Example_Test_Set** folder from [Test datasets](https://d
 1. <a href="#modDet">**`modDet`**: Clean up of TPWS files</a>
 1. <a href="#summaryParams">**`summaryParams`**: Create summary plots of annotated data</a>
 
+
+***
+
+
 <a name='mkLtsa'/>
 
 ## 1. `mkLtsa`: Create LTSA file from a collection of acoustic recordings
@@ -75,11 +79,14 @@ Time to calculate 450 spectra is 119.0585
 [Edetect](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/Edetect.m) applies a simple energy detector on audio files. User is required to select a folder or multiple folders containing audio files, provide a spreadsheet containing detector parameters, transfer function, and a spreadsheet containing the times to search for signals.
 
 An example of each file required to execute the generic energy detector are provided in the **EndToEnd_Example_Test_Set** folder:
-* Detector parameter file:`BeakedWhale_parameters_file.xlsx`
-* Event time file: `DCPP01C_event_times.xlsx`
-* Transfer function file: `682_120919_invSensit.tf`
 
-#### Detector parameter files:
+- [x] <a href="#paramFile">Detector parameter file:`BeakedWhale_parameters_file.xlsx`</a>
+- [x] <a href="#eventFile">Event time file: `DCPP01C_event_times.xlsx`</a>
+- [x] <a href="#tfFile">Transfer function file: `682_120919_invSensit.tf`</a>
+
+<a name='paramFile'/>
+
+### Detector parameter files:
 
 The detector parameter to specify:
 
