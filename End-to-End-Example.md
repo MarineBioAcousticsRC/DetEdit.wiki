@@ -109,14 +109,6 @@ Number of Events to run Edetector : 1
 
  
 1  audio data files in directory G:\EndToEnd_Example_Test_Set
-No data files in this directory: G:\EndToEnd_Example_Test_Set\682_120919
-Go to next directory
- 
-No data files in this directory: G:\EndToEnd_Example_Test_Set\from_old_Edetect
-Go to next directory
- 
-No data files in this directory: G:\EndToEnd_Example_Test_Set\github_images
-Go to next directory
  
 Number of data chunks to evaluate 28
 Detecting in chunk 1 in G:\EndToEnd_Example_Test_Set\DCPP01C_DL67_130205_054500.x.wav
