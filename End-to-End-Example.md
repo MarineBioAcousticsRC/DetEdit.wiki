@@ -16,10 +16,12 @@ Download the **EndToEnd_Example_Test_Set** folder from [Test datasets](https://d
 1. <a href="#summaryParams">**`summaryParams`**: Create summary plots of annotated data</a>
 
 
+
 ***
 
 
 <a name='mkLtsa'/>
+
 
 ## 1. `mkLtsa`: Create LTSA file from a collection of acoustic recordings
 
