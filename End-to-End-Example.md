@@ -72,6 +72,13 @@ Time to calculate 450 spectra is 119.0585
 
 ### i. `Edetect`: Apply generic energy detector to detect signals from acoustic recordings
 
+[Edetect](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/Edetect.m) applies a simple energy detector on audio files. User is required to select a folder or multiple folders containing audio files, provide a spreadsheet containing detector parameters, transfer function, and a spreadsheet containing the times to search for signals.
+
+An example of each file required to execute the generic energy detector are provided in the *EndToEnd_Example_Test_Set* folder:
+* Detector parameter file:`BeakedWhale_parameters_file.xlsx`
+* Transfer function file: `682_120919_invSensit.tf`
+* Effort time file: `Effort_time_DCPP01C_DL67_130205_054500.xlsx`
+
 ```Matlab
 >> Edetect
 ```
