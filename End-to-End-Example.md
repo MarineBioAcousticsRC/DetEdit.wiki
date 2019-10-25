@@ -231,7 +231,7 @@ Runtime : 20.4387 seconds
 </details>
 
 
-The summary printed information in the Command Window while executing the generic energy detector, will be stored in a text file automatically (e.g. `Effort_time_DCPP01C_DL67_130205_054500_Edetect_output.txt`). 
+The summary printed information in the Command Window will be stored automatically in a text file (e.g. `Effort_time_DCPP01C_DL67_130205_054500_Edetect_output.txt`). 
 
 <a name='make_TPWS'/>
 
