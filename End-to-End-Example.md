@@ -74,10 +74,27 @@ Time to calculate 450 spectra is 119.0585
 
 [Edetect](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/Edetect.m) applies a simple energy detector on audio files. User is required to select a folder or multiple folders containing audio files, provide a spreadsheet containing detector parameters, transfer function, and a spreadsheet containing the times to search for signals.
 
-An example of each file required to execute the generic energy detector are provided in the *EndToEnd_Example_Test_Set* folder:
+An example of each file required to execute the generic energy detector are provided in the **EndToEnd_Example_Test_Set** folder:
 * Detector parameter file:`BeakedWhale_parameters_file.xlsx`
 * Transfer function file: `682_120919_invSensit.tf`
 * Effort time file: `Effort_time_DCPP01C_DL67_130205_054500.xlsx`
+
+#### Detector parameter files
+
+The detector parameter spreadsheet 8 parameters
+
+|Parameter|Value|Description|
+|:---     |:---:|:---       |
+|sample rate (#/sec)|200000| Your data sample rate|
+|bpf low freq (Hz)|10000| Band-pass filter low frequency|
+|bpf high freq (Hz)|95000| Band-pass filter high frequency|
+|threshold (dB re uPa<sub>pp</sub>)|121|minimum received level threshold|
+|frequency for transfer function (Hz)|40200|calibrate data corresponding to peak frequency of signal on-axis|
+|time lockout btw detections (ms)|30||
+
+```
+Sample rate #/sec   bpf low freq [Hz]   bpf high freq[Hz]   threshold dB re uPa pp   Frequency for Transfer Function   time lockout btw detections [milliseconds]   pulse length[milliseconds]	  un-filtered data?
+``` 
 
 ```Matlab
 >> Edetect
