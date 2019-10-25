@@ -112,6 +112,7 @@ You can execute [Edetect](https://github.com/MarineBioAcousticsRC/DetEdit/blob/m
     'fileType',2,... 
     'channel',1)
 ```
+> multiple folders can be specified to search for audio files by giving `audioDir` the multiple paths as 'audioDir',{'G:\EndToEnd_Example_Test_Set';'G:\Other_folder'},... 
 
 or through GUI tools that will prompt the user to select the files and folders: 
 ```Matlab
