@@ -101,9 +101,13 @@ The detector parameter to specify:
 |Pulse length (ms)|1|Maximum signal length to be detected|
 |Un-filtered data|0|Store unfiltered spectra of detections|
 
+<a name='eventFile'/>
+
 #### Event time file:
 
 A spreadsheet containing start and end times (in serial number) to search for signals. `DCPP01C_event_times.xlsx` contains the start and end times of the audio data. Or multiple start and end times can be given to localized the search.  
+
+<a name='tfFile'/>
 
 #### Transfer function: 
 
