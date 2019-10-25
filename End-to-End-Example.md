@@ -232,7 +232,7 @@ Runtime : 20.4387 seconds
 </details>
 
 
-The summary printed information in the Command Window will be stored automatically in a text file (e.g. `Effort_time_DCPP01C_DL67_130205_054500_Edetect_output.txt`). 
+The summary printed information in the Command Window will be stored automatically in a text file (e.g. `DCPP01C_Zc_Edetect_output.txt`). 
 
 <a name='make_TPWS'/>
 
