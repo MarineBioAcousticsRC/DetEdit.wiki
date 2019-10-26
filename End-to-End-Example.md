@@ -238,7 +238,8 @@ The summary printed information in the Command Window will be stored automatical
 
 ### ii. `make_TPWS`: Provide detection times to create TPWS file
 
-The input to the _DetEdit_ GUI is a Matlab binary file (`*TPWS1.mat`), which contains matrices of detection start times, peak-to-peak received levels, waveform, and spectra parameters from acoustic detections. These [matrices](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/How-It-Works#2-make-tpws-files-start-time-peak-to-peak-amplitude-waveform-and-spectra-parameters) can be created manually by the user or with [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m). Two example `.mat` files with detections are provided in [EndToEnd_Example_Test_Set](https://drive.google.com/drive/u/1/folders/0B1N3RJM5Uw4ha25lVEhLRF9FMUk) folder to test and learn how to use [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m).
+The input to the _DetEdit_ GUI is a Matlab binary file (`*TPWS1.mat`), which contains matrices of detection start times, peak-to-peak received levels, waveform, and spectra parameters from acoustic detections. These [matrices](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/How-It-Works#2-make-tpws-files-start-time-peak-to-peak-amplitude-waveform-and-spectra-parameters) can be created manually by the user or with [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m). An example detection file (`DCPP01C_beakedwhale_detections.mat`) with detections are provided in [EndToEnd_Example_Test_Set](https://drive.google.com/drive/u/1/folders/0B1N3RJM5Uw4ha25lVEhLRF9FMUk) folder to test and learn how to use [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m).
+
 
 <a name='mkLTSAsessions'/>
 
