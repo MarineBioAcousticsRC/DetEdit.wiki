@@ -245,11 +245,65 @@ The input to the _DetEdit_ GUI is a Matlab binary file (`*TPWS1.mat`), which con
 
 <a name='Example1'/>
 
-#### Example 1: if the user has detection times, waveform and spectra of each detection
+#### **Example 1: if the user has detection times, waveform and spectra of each detection**
+
+Modify [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m) to match with your directory paths, desired output file name, and corresponding matrices names stored in your `.mat` file.
+The detection file (`DCPP01C_beakedwhale_detections.mat`) contains 4 variables:
+* **detWaveform** is the variable name containing a matrix of detection time series.
+* **detTimes** is the variable name containing a vector of detection times.
+* **detSpectra** is the variable name containing a matrix of detection spectra.
+* **freqVector** is the variable name containing a vector of frequencies.
+
+```Matlab
+inDir = 'G:\EndToEnd_Example_Test_Set'; % identify folder containing detection files.
+myFileFlag = 'DCPP01C_beaked_whale_detections.mat'; % include a string to match for identifying the files to be processed.
+iterationNum = 1; % Iteration number, usually 1 when creating TPWS files from scratch.
+saveDir = 'G:\EndToEnd_Example_Test_Set\output';
+outputFileName = 'DCPP01C_Zc';
+
+%% Begin calculations
+% Find all the files to be processed
+detectionFileList = dir(fullfile(inDir,myFileFlag));
+
+% Initialize variables
+fnew = [];
+MSP = [];
+MSN = [];
+MTT = [];
+MPP = [];
+
+% Iterate over each file, collecting and calculating the various
+% parameters.
+for iFile = 1:length(detectionFileList)
+    % load each detection file
+    thisDetFile = fullfile(detectionFileList(iFile).folder,...
+        detectionFileList(iFile).name);
+    load(thisDetFile)
+
+    [MPPnew,MTTnew,MSPnew,MSNnew,fnew] = make_TPWS_vars('timeSeries',detWaveform,...
+        'detectionTimes',detTimes,'signalSpectra',detSpectra,'f',freqVector,...
+        'peak2peakAmp',40200);
+    
+    MPP = [MPP;MPPnew];
+    MTT = [MTT;MTTnew];
+    MSN = [MSN;MSNnew];
+    MSP = [MSP;MSPnew];
+    f   = fnew;
+    
+    % Optionally can add logic in here for rolling into a new output file
+    % if things get too large (>1.5 million detections is a rough estimate 
+    % of max desirable file size). Preallocating space for MSP and MSN will
+    % improve performance.
+end
+
+% Save output
+fullOutputFileName = [outputFileName,'_TPWS',num2str(iterationNum),'.mat'];
+save(fullfile(saveDir,fullOutputFileName),'MPP','MSP','MSN','MTT','f','-v7.3')
+```
 
 <a name='Example2'/>
 
-#### Example 2: if the user has detection times and waveform of each detection
+#### **Example 2: if the user has detection times and waveform of each detection**
 
 <a name='mkLTSAsessions'/>
 
