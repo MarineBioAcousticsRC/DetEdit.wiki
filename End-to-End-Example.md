@@ -254,6 +254,8 @@ The detection file (`DCPP01C_beakedwhale_detections.mat`) contains 4 variables:
 * **detSpectra** is the variable name containing a matrix of detection spectra.
 * **freqVector** is the variable name containing a vector of frequencies.
 
+In this example spectra of detections are provided, and therefore a vector with the corresponding frequencies must be given as well. In addition, the user is required to specify a minimum received level (dB<sub>pp</sub> re 1uPa) 
+
 Modify _make_TPWS_ as follows:
 ```Matlab
 % make_TPWS.m
@@ -305,11 +307,12 @@ fullOutputFileName = [outputFileName,'_TPWS',num2str(iterationNum),'.mat'];
 save(fullfile(saveDir,fullOutputFileName),'MPP','MSP','MSN','MTT','f','-v7.3')
 ```
 
-> If the user provides spectra of detections, a vector with the corresponding frequencies must be given as well. In addition, the user is required to specify a minimum received level (dB<sub>pp</sub> re 1uPa) 
 
 <a name='Example2'/>
 
 #### **Example 2: if the user has detection times and waveform of each detection**
+
+The minimum required variables to create TPWS files with _make_TPWS_ are start times and the waveform of each detection. If spectra are not provided, _make_TPWs_ will require to specify the `fftLenght`, `sampleRate`, and highly recommended as well the `BandPassEdges`
 
 <a name='mkLTSAsessions'/>
 
