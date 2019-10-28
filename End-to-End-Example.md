@@ -44,8 +44,8 @@ After, set up the LTSA parameters:
 
 > Since these parameters are data sample rate dependent, setup with caution. The default parameters for broadband data sampled at 200 kHz are usually 5s averages and 200 Hz frequency bins. For other sample rates, such as 48 kHz or 96 kHz, 5s averages and 48 Hz frequency bins are recommended.
 
-Then, select the folder to save the `.ltsa` file. It is recommended to choose the same folder as the audio files so that the LTSA can provide a link and index to these fine-scale data files. 
-> The amount of time required to create the LTSA is over several hours for multiple audio files.  
+Then, select the folder to save the `.ltsa` file. 
+> It is recommended to choose the same folder as the audio files so that the LTSA can provide a link and index to these fine-scale data files. The amount of time required to create the LTSA is over several hours for multiple audio files.  
 
 While running, the user will be presented with progress information.
 
@@ -90,7 +90,7 @@ An example of each file required to execute the generic energy detector are prov
 
 ### Detector parameter files:
 
-The detector parameter to specify:
+The detector parameters to specify:
 
 |Parameter|Value|Description|
 |:---     |:---:|:---       |
@@ -107,13 +107,13 @@ The detector parameter to specify:
 
 ### Event time file:
 
-A spreadsheet containing start and end times (in serial number) to search for signals. `DCPP01C_event_times.xlsx` contains the start and end times of the audio data. Or multiple start and end times can be given to localized the search.  
+A spreadsheet containing start and end times (in serial date number format) to search for signals. `DCPP01C_event_times.xlsx` contains the start and end times of the audio data. Or multiple start and end times can be given to localized the search.  
 
 <a name='tfFile'/>
 
 ### Transfer function: 
 
-File containing preamp gain at different frequencies based on the individual hydrophone calibration. 
+The transfer function file (`682_120919_invSensit.tf`) containing preamp gain at different frequencies based on the individual hydrophone calibration. 
 
 ### Execute generic energy detector: 
 
@@ -136,7 +136,7 @@ or through GUI tools that will prompt the user to select the files and folders:
 ```
 > It would assume that audio files provided would be of extended wave file format (`.x.wav`). If you still want to execute it through GUI tools for `.wav` file format, call it as follows:
 ```Matlab
->> Edetect('fileType',2)
+>> Edetect('fileType',1)
 ```
 
 <details>
@@ -240,6 +240,16 @@ The summary printed information in the Command Window will be stored automatical
 
 The input to the _DetEdit_ GUI is a Matlab binary file (`*TPWS1.mat`), which contains matrices of detection start times, peak-to-peak received levels, waveform, and spectra parameters from acoustic detections. These [matrices](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/How-It-Works#2-make-tpws-files-start-time-peak-to-peak-amplitude-waveform-and-spectra-parameters) can be created manually by the user or with [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m). An example detection file (`DCPP01C_beakedwhale_detections.mat`) with detections are provided in [EndToEnd_Example_Test_Set](https://drive.google.com/drive/u/1/folders/0B1N3RJM5Uw4ha25lVEhLRF9FMUk) folder to test and learn how to use [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m).
 
+* <a href="#Example1">Example 1: if the user has detection times, waveform and spectra of each detection</a>
+* <a href="#Example2">Example 2: if the user has detection times and waveform of each detection</a>
+
+<a name='Example1'/>
+
+#### Example 1: if the user has detection times, waveform and spectra of each detection
+
+<a name='Example2'/>
+
+#### Example 2: if the user has detection times and waveform of each detection
 
 <a name='mkLTSAsessions'/>
 
