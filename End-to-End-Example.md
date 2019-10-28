@@ -97,7 +97,7 @@ The detector parameters to specify:
 |Sample rate (#/sec)|200000| Your data sample rate|
 |Bpf low freq (Hz)|10000| Band-pass filter low frequency|
 |Bpf high freq (Hz)|95000| Band-pass filter high frequency|
-|Threshold (dB re uPa<sub>pp</sub>)|121|Minimum received level threshold|
+|Threshold (dB<sub>pp</sub> re uPa)|121|Minimum received level threshold|
 |Frequency for transfer function (Hz)|40200|Calibrate data corresponding to peak frequency of signal on-axis|
 |Time lockout btw detections (ms)|30|Minimum time for next signal to be detected|
 |Pulse length (ms)|1|Maximum signal length to be detected|
@@ -254,7 +254,11 @@ The detection file (`DCPP01C_beakedwhale_detections.mat`) contains 4 variables:
 * **detSpectra** is the variable name containing a matrix of detection spectra.
 * **freqVector** is the variable name containing a vector of frequencies.
 
+Modify _make_TPWS_ as follows:
 ```Matlab
+% make_TPWS.m
+
+% Define input/output locations
 inDir = 'G:\EndToEnd_Example_Test_Set'; % identify folder containing detection files.
 myFileFlag = 'DCPP01C_beaked_whale_detections.mat'; % include a string to match for identifying the files to be processed.
 iterationNum = 1; % Iteration number, usually 1 when creating TPWS files from scratch.
@@ -282,7 +286,7 @@ for iFile = 1:length(detectionFileList)
 
     [MPPnew,MTTnew,MSPnew,MSNnew,fnew] = make_TPWS_vars('timeSeries',detWaveform,...
         'detectionTimes',detTimes,'signalSpectra',detSpectra,'f',freqVector,...
-        'peak2peakAmp',40200);
+        'peak2peakAmp',121);
     
     MPP = [MPP;MPPnew];
     MTT = [MTT;MTTnew];
@@ -300,6 +304,8 @@ end
 fullOutputFileName = [outputFileName,'_TPWS',num2str(iterationNum),'.mat'];
 save(fullfile(saveDir,fullOutputFileName),'MPP','MSP','MSN','MTT','f','-v7.3')
 ```
+
+> If the user provides spectra of detections, a vector with the corresponding frequencies must be given as well. In addition, the user is required to specify a minimum received level (dB<sub>pp</sub> re 1uPa) 
 
 <a name='Example2'/>
 
