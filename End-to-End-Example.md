@@ -432,7 +432,7 @@ or you can invoke the function directly
 
 and it will prompt you with a window to select the data settings script.
 
-
+While running, the user will be presented with progress information.
 
 <details>
 
