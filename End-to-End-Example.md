@@ -247,17 +247,23 @@ The input to the _DetEdit_ GUI is a Matlab binary file (`*TPWS1.mat`), which con
 
 #### **Example file containing start times and waveform of each detection**
 
-The user is required to modify [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m) to match the directory paths, desired output file name, and variables provided from a detection file (`.mat`). The minimum required variables in the detection file to create a TPWS file are:
-* start detection times
+The user is required to modify [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m) to match the variable names provided from a detection file (`.mat`) and the directory paths. The minimum required variables in the detection file to create a TPWS file are:
+* detection start times
 * waveform for each detection
 * transfer function: preamp gain per frequency  
 
-Spectra matrices and received levels (dB<sub>pp</sub> re 1uPa) for each detection would be computed. The user is required to specify several detection parameters: `fftLength`, `sampleRate` 
+The detection file (`DCPP01C_beakedwhale_detections_example1.mat`) contains 3 variables: 
+* _detTimes_ vector of detection start times
+* _detWaveform_ is matrix of detection time series.
+* _transferFunction_ matrix with frequency and gain values.
 
+Spectra matrices and received levels (dB<sub>pp</sub> re 1uPa) for each detection would be computed. The user is required to specify `fftLength` and `sampleRate`. It is recommended to specify `bandPassEdges` as well. 
+
+Modify _make_TPWS_ as follows:
 ```Matlab
 % Define input/output locations
 inDir = 'G:\EndToEnd_Example_Test_Set'; % identify folder containing detection files.
-myFileFlag = 'DCPP01C_beaked_whale_detections2.mat'; % include a string to match for identifying the files to be processed.
+myFileFlag = 'DCPP01C_beaked_whale_detections_example1.mat'; % include a string to match for identifying the files to be processed.
 iterationNum = 1; % Iteration number, usually 1 when creating TPWS files from scratch.
 saveDir = 'G:\EndToEnd_Example_Test_Set\output';
 outputFileName = 'DCPP01C_Zc';
@@ -282,8 +288,7 @@ for iFile = 1:length(detectionFileList)
     load(thisDetFile)
     
     [MPPnew,MTTnew,MSPnew,MSNnew,fnew] = make_TPWS_vars('timeSeries',detWaveform,...
-        'detectionTimes',detTimes,...
-        'fftLength',200,'sampleRate',200000,'bandPassEdges',[5 95],...
+        'detectionTimes',detTimes,'fftLength',200,'sampleRate',200000,'bandPassEdges',[5 95],...
         'tfFunFrequency',transferFunction(:,1),'tfFunValues',transferFunction(:,2));
     
     MPP = [MPP;MPPnew];
@@ -301,12 +306,11 @@ end
 % Save output
 fullOutputFileName = [outputFileName,'_TPWS',num2str(iterationNum),'.mat'];
 save(fullfile(saveDir,fullOutputFileName),'MPP','MSP','MSN','MTT','f','-v7.3')
-
 ```
 
 <a name='Example2'/>
 
-#### **Example 2: if the user has detection times, waveform and spectra of each detection**
+#### **Example file containing start times, waveform, and spectra of each detection**
 
 Modify [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m) to match with your directory paths, desired output file name, and corresponding matrices names stored in your `.mat` file.
 The detection file (`DCPP01C_beakedwhale_detections.mat`) contains 4 variables:
