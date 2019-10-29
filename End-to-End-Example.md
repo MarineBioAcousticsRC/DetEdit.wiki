@@ -42,7 +42,7 @@ After, set up the LTSA parameters:
 
 ![LTSAparams](https://user-images.githubusercontent.com/29802707/67333733-eb09a500-f4d5-11e9-9cd0-a341548ed495.PNG)
 
-> Since these parameters are data sample rate dependent, setup with caution. The default parameters for broadband data sampled at 200 kHz are usually 5s averages and 200 Hz frequency bins. For other sample rates, such as 48 kHz or 96 kHz, 5s averages and 48 Hz frequency bins are recommended.
+> Since these parameters are data sample rate dependent, setup with caution. The default parameters for broadband data sampled at 200 kHz are usually 5s averages and 100 Hz frequency bins. For other sample rates, such as 48 kHz or 96 kHz, 5s averages and 48 Hz frequency bins are recommended.
 
 Then, select the folder to save the `.ltsa` file. 
 > It is recommended to choose the same folder as the audio files so that the LTSA can provide a link and index to these fine-scale data files. The amount of time required to create the LTSA is over several hours for multiple audio files.  
