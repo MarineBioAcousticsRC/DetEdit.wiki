@@ -254,6 +254,55 @@ The user is required to modify [make_TPWS](https://github.com/MarineBioAcoustics
 
 Spectra matrices and received levels (dB<sub>pp</sub> re 1uPa) for each detection would be computed. The user is required to specify several detection parameters: `fftLength`, `sampleRate` 
 
+```Matlab
+% Define input/output locations
+inDir = 'G:\EndToEnd_Example_Test_Set'; % identify folder containing detection files.
+myFileFlag = 'DCPP01C_beaked_whale_detections2.mat'; % include a string to match for identifying the files to be processed.
+iterationNum = 1; % Iteration number, usually 1 when creating TPWS files from scratch.
+saveDir = 'G:\EndToEnd_Example_Test_Set\output';
+outputFileName = 'DCPP01C_Zc';
+
+%% Begin calculations
+% Find all the files to be processed
+detectionFileList = dir(fullfile(inDir,myFileFlag));
+
+% Initialize variables
+fnew = [];
+MSP = [];
+MSN = [];
+MTT = [];
+MPP = [];
+
+% Iterate over each file, collecting and calculating the various
+% parameters.
+for iFile = 1:length(detectionFileList)
+    % load each detection file
+    thisDetFile = fullfile(detectionFileList(iFile).folder,...
+        detectionFileList(iFile).name);
+    load(thisDetFile)
+    
+    [MPPnew,MTTnew,MSPnew,MSNnew,fnew] = make_TPWS_vars('timeSeries',detWaveform,...
+        'detectionTimes',detTimes,...
+        'fftLength',200,'sampleRate',200000,'bandPassEdges',[5 95],...
+        'tfFunFrequency',transferFunction(:,1),'tfFunValues',transferFunction(:,2));
+    
+    MPP = [MPP;MPPnew];
+    MTT = [MTT;MTTnew];
+    MSN = [MSN;MSNnew];
+    MSP = [MSP;MSPnew];
+    f   = fnew;
+    
+    % Optionally can add logic in here for rolling into a new output file
+    % if things get too large (>1.5 million detections is a rough estimate 
+    % of max desirable file size). Preallocating space for MSP and MSN will
+    % improve performance.
+end
+
+% Save output
+fullOutputFileName = [outputFileName,'_TPWS',num2str(iterationNum),'.mat'];
+save(fullfile(saveDir,fullOutputFileName),'MPP','MSP','MSN','MTT','f','-v7.3')
+
+```
 
 <a name='Example2'/>
 
