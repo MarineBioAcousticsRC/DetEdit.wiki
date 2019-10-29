@@ -40,7 +40,7 @@ After, set up the LTSA parameters:
 * **Time Average**: length of time for each spectral average
 * **Frequency Bin Size** for LTSA
 
-![LTSAparams](https://user-images.githubusercontent.com/29802707/67333733-eb09a500-f4d5-11e9-9cd0-a341548ed495.PNG)
+![LTSAparams](https://user-images.githubusercontent.com/29802707/67796188-cc0e9400-fa3c-11e9-9009-938dc098a532.PNG)
 
 > Since these parameters are data sample rate dependent, setup with caution. The default parameters for broadband data sampled at 200 kHz are usually 5s averages and 100 Hz frequency bins. For other sample rates, such as 48 kHz or 96 kHz, 5s averages and 48 Hz frequency bins are recommended.
 
