@@ -450,12 +450,18 @@ Done with file G:\EndToEnd_Example_Test_Set\DCPP01C_Cuviers_TPWS1.mat
 Elasped Time : 13.6579 s
 ```
 
-
 </details>
 
 <a name='detEdit'/>
 
 ## 4. `detEdit`: Launch DetEdit interface to annotate detections
+
+Following the previous three steps, three files should have been created:
+
+- [x] `DCPP01C_Cuviers_TPWS1.mat`
+- [x] `DCPP01C_Cuviers_LTSA1.mat`
+- [x] `EndToEnd_Example_Settings.m`
+
 
 <a name='modDet'/>
 
