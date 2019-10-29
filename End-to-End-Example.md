@@ -266,7 +266,7 @@ inDir = 'G:\EndToEnd_Example_Test_Set'; % identify folder containing detection f
 myFileFlag = 'DCPP01C_beaked_whale_detections_example1.mat'; % include a string to match for identifying the files to be processed.
 iterationNum = 1; % Iteration number, usually 1 when creating TPWS files from scratch.
 saveDir = 'G:\EndToEnd_Example_Test_Set\output';
-outputFileName = 'DCPP01C_Zc';
+outputFileName = 'DCPP01C_Cuviers';
 
 %% Begin calculations
 % Find all the files to be processed
@@ -329,7 +329,7 @@ inDir = 'G:\EndToEnd_Example_Test_Set'; % identify folder containing detection f
 myFileFlag = 'DCPP01C_beaked_whale_detections_example2.mat'; % include a string to match for identifying the files to be processed.
 iterationNum = 1; % Iteration number, usually 1 when creating TPWS files from scratch.
 saveDir = 'G:\EndToEnd_Example_Test_Set\output';
-outputFileName = 'DCPP01C_Zc';
+outputFileName = 'DCPP01C_Cuviers';
 
 %% Begin calculations
 % Find all the files to be processed
@@ -366,7 +366,11 @@ fullOutputFileName = [outputFileName,'_TPWS',num2str(iterationNum),'.mat'];
 save(fullfile(saveDir,fullOutputFileName),'MPP','MSP','MSN','MTT','f','-v7.3')
 ```
 
+A TPWS file (e.g. `DCPP01C_Cuviers_TPWS1.mat`) will be created with the matrices in the format required for _DetEdit_
+
 <a name='mkLTSAsessions'/>
+
+
 
 ## 3. `mkLTSAsessions`: Create LTSA sessions files
 
