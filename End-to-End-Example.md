@@ -62,7 +62,7 @@ Number of samples for fft: 1000
 XWAV to LTSA Compression Factor: 1000
   
 Opened File: 
-G:\EndToEnd_Example_Test_Set\LTSAout.ltsa
+G:\EndToEnd_Example_Test_Set\DCPPC01.ltsa
 Completed Processing audio file 1
 Time to calculate 450 spectra is 119.0585
 ```
