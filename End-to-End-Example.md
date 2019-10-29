@@ -417,6 +417,36 @@ paramsUser.c4fd = 100; % Detections step size to estimate false detection rate
 paramsUser.threshRMS = 58; % default for < command, RMS threshold cutoff
 ```
 
+Using `EndToEnd_Example_Settings.m`, the LTSA snippets for each detection bout is performed as follows:
+
+```Matlab
+>> mkLTSAsessions(@EndToEnd_Example_Settings)
+```
+> This will work if _EndToEnd_Example_Test_Set_ folder is added in the Matlab set path
+
+or you can invoke the function directly
+
+>> mkLTSAsessions
+and it will prompt you with a window to select the data settings script.
+
+<details>
+
+_<summary>Click here to visualize printed information in Command Window</summary>_
+
+```Matlab
+>> mkLTSAsessions
+No TF Applied 
+ Removed too low:148
+reading ltsa headers, please be patient ...
+done reading ltsa headers
+Number Bouts : 1
+Session: 1  Start: 05-Feb-2013 05:45:00  End:05-Feb-2013 06:22:30   Duration: 975.4317 sec
+Done with file G:\EndToEnd_Example_Test_Set\DCPP01C_Cuviers_TPWS1.mat
+Elasped Time : 13.6579 s
+```
+
+</details>
+
 <a name='detEdit'/>
 
 ## 4. `detEdit`: Launch DetEdit interface to annotate detections
