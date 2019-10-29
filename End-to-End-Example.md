@@ -372,8 +372,10 @@ After executing the modified make_TPWS, a TPWS file (e.g. `DCPP01C_Cuviers_TPWS1
 
 ## 3. `mkLTSAsessions`: Create LTSA sessions files
 
-After `DCPP01C_Cuviers_TPWS1.mat` files have been created, the following step is making the snippets of LTSAs corresponding to bouts of detections saved in TPWS files.
-A data settings script is required to create LTSAs snippets and annotate data. The audio file contains a recording of a beaked whale encounter, and the data setting script is modified as follows:
+After `DCPP01C_Cuviers_TPWS1.mat` has been created, the following step is making the snippets of LTSAs corresponding to bouts of detections.
+
+### Create data Settings Script - EndToEnd_Example_Settings
+A data settings script is required to create LTSAs snippets and annotate data. An example script (`EndToEnd_Example_Settings.m`) based on the [beakedwhaleSettings](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/Settings/beakedwhaleSettings.m) file is created for this example and also provided in the `EndToEnd_Example_Test_Set` folder:
 
 ```Matlab
 % Based of beakedwhaleSettings
@@ -392,7 +394,7 @@ sampleRate = 200; % replace with your sample rate
 sp = 'Zc'; % species code 
 % Example:  '' (Unknown), 'De' (Dolphin), 'Pm' (sperm whale)
 % (See comments in initSpParams.m for more species codes)
-tpwsDir = 'G:\EndToEnd_Example_Test_Set'; % identify folder containing TPWS files
+tpwsDir = 'G:\EndToEnd_Example_Test_Set\TPWS'; % identify folder containing TPWS files
 
 % Specific input/output locations (comment them if not in use)
 % tfName = 'E:\MyTFfolder'; % identify folder containing transfer function 
