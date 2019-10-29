@@ -378,6 +378,7 @@ After `DCPP01C_Cuviers_TPWS1.mat` has been created, the following step is making
 A data settings script is required to create LTSAs snippets and annotate data. An example script (`EndToEnd_Example_Settings.m`) based on the [beakedwhaleSettings](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/Settings/beakedwhaleSettings.m) file is created for this example and also provided in the `EndToEnd_Example_Test_Set` folder:
 
 ```Matlab
+% EndToEnd_Example_Settings.m
 % Based of beakedwhaleSettings
 
 % Example script to define directories and parameter preference for the
