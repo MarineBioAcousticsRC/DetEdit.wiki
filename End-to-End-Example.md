@@ -468,7 +468,7 @@ Invoke the interface as follows:
 >> detEdit(@EndToEnd_Example_Settings)
 ```
 
-The user will be ask to select the starting session, press <kbd>1</kbd>, to start with the first bout.
+The user will be ask to select the starting session, press <kbd>1</kbd> to start with the first bout.
 
 <details>
 
