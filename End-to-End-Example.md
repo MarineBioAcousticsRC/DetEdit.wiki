@@ -456,12 +456,39 @@ Elasped Time : 13.6579 s
 
 ## 4. `detEdit`: Launch DetEdit interface to annotate detections
 
-Following the previous three steps, three files should have been created:
+Following the previous three steps, the user should have the following files required to invoke the _DetEdit_ interface:
 
 - [x] `DCPP01C_Cuviers_TPWS1.mat`
 - [x] `DCPP01C_Cuviers_LTSA1.mat`
 - [x] `EndToEnd_Example_Settings.m`
 
+Invoke the interface as follows:
+
+```Matlab
+>> detEdit(@EndToEnd_Example_Settings)
+```
+
+The user will be ask to select the starting session, press <kbd>1</kbd>, to start with the first bout.
+
+<details>
+
+_<summary>Click here to visualize printed information in Command Window</summary>_
+
+```Matlab
+>> detEdit("EndToEnd_Example_Settings)
+No TF Applied
+Made new FD file
+Made new ID file
+ Removed too low:148
+ Removed 1 detections that do not match detection times
+Number Bouts : 1
+Loading LTSA Sessions, please wait ...
+Done Loading LTSA Sessions
+ Make new TD file
+Starting Session:  
+```
+
+</details>
 
 <a name='modDet'/>
 
