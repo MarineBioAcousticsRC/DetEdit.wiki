@@ -265,7 +265,7 @@ Modify _make_TPWS_ as follows:
 inDir = 'G:\EndToEnd_Example_Test_Set'; % identify folder containing detection files.
 myFileFlag = 'DCPP01C_beaked_whale_detections_example1.mat'; % include a string to match for identifying the files to be processed.
 iterationNum = 1; % Iteration number, usually 1 when creating TPWS files from scratch.
-saveDir = 'G:\EndToEnd_Example_Test_Set\output';
+saveDir = 'G:\EndToEnd_Example_Test_Set\TPWS';
 outputFileName = 'DCPP01C_Cuviers';
 
 %% Begin calculations
@@ -328,7 +328,7 @@ Modify _make_TPWS_ as follows:
 inDir = 'G:\EndToEnd_Example_Test_Set'; % identify folder containing detection files.
 myFileFlag = 'DCPP01C_beaked_whale_detections_example2.mat'; % include a string to match for identifying the files to be processed.
 iterationNum = 1; % Iteration number, usually 1 when creating TPWS files from scratch.
-saveDir = 'G:\EndToEnd_Example_Test_Set\output';
+saveDir = 'G:\EndToEnd_Example_Test_Set\TPWS';
 outputFileName = 'DCPP01C_Cuviers';
 
 %% Begin calculations
@@ -366,13 +366,53 @@ fullOutputFileName = [outputFileName,'_TPWS',num2str(iterationNum),'.mat'];
 save(fullfile(saveDir,fullOutputFileName),'MPP','MSP','MSN','MTT','f','-v7.3')
 ```
 
-A TPWS file (e.g. `DCPP01C_Cuviers_TPWS1.mat`) will be created with the matrices in the format required for _DetEdit_
+After executing the modified make_TPWS, a TPWS file (e.g. `DCPP01C_Cuviers_TPWS1.mat`) will be created in the specified folder, in this case, the `TPWS` folder.
 
 <a name='mkLTSAsessions'/>
 
-
-
 ## 3. `mkLTSAsessions`: Create LTSA sessions files
+
+After `DCPP01C_Cuviers_TPWS1.mat` files have been created, the following step is making the snippets of LTSAs corresponding to bouts of detections saved in TPWS files.
+A data settings script is required to create LTSAs snippets and annotate data. The audio file contains a recording of a beaked whale encounter, and the data setting script is modified as follows:
+
+```Matlab
+% Based of beakedwhaleSettings
+
+% Example script to define directories and parameter preference for the
+% interface. You can make different versions of this, with different names
+% for different species or sites.
+
+% Define input/output locations.REQUIRED
+filePrefix = 'DCPP01C'; % TPWS file name to match. 
+% Optional, replace file prefix to a more generic name to specify settings 
+% for mkLTSAsessions or modDet, it will run in multiple files.
+% Example: GofMX_DT03 (will run modDet to all files matching the generic name) 
+iterationNum = '1'; % iteration number
+sampleRate = 200; % replace with your sample rate
+sp = 'Zc'; % species code 
+% Example:  '' (Unknown), 'De' (Dolphin), 'Pm' (sperm whale)
+% (See comments in initSpParams.m for more species codes)
+tpwsDir = 'G:\EndToEnd_Example_Test_Set'; % identify folder containing TPWS files
+
+% Specific input/output locations (comment them if not in use)
+% tfName = 'E:\MyTFfolder'; % identify folder containing transfer function 
+% files (.tf). Required if spectra has not been calculated peak to received levels 
+
+ltsaDir = 'G:\EndToEnd_Example_Test_Set'; % identify folder containing ltsa files (.ltsa)
+% REQUIRED to run mkLTSAsessions.m
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% Setting preferences to override defaults parameters for the interface
+% (Uncomment these in as needed to override detEdit defaults defined at
+% initDefaultParams.m and initSpParams.m)
+
+%% Bout preferences
+% paramsUser.threshRL = 130; % minimum RL threshold in dB peak-to-peak
+paramsUser.tfSelect = 0; % freq used for transfer function, leave at 0 if no adjustment
+paramsUser.c4fd = 100; % Detections step size to estimate false detection rate
+paramsUser.threshRMS = 58; % default for < command, RMS threshold cutoff
+```
 
 <a name='detEdit'/>
 
