@@ -426,8 +426,13 @@ Using `EndToEnd_Example_Settings.m`, the LTSA snippets for each detection bout i
 
 or you can invoke the function directly
 
+```Matlab
 >> mkLTSAsessions
+```
+
 and it will prompt you with a window to select the data settings script.
+
+
 
 <details>
 
@@ -444,6 +449,7 @@ Session: 1  Start: 05-Feb-2013 05:45:00  End:05-Feb-2013 06:22:30   Duration: 97
 Done with file G:\EndToEnd_Example_Test_Set\DCPP01C_Cuviers_TPWS1.mat
 Elasped Time : 13.6579 s
 ```
+
 
 </details>
 
