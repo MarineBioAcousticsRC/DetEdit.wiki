@@ -238,14 +238,26 @@ The summary printed information in the Command Window will be stored automatical
 
 ### ii. `make_TPWS`: Provide detection times to create TPWS file
 
-The input to the _DetEdit_ GUI is a Matlab binary file (`*TPWS1.mat`), which contains matrices of detection start times, peak-to-peak received levels, waveform, and spectra parameters from acoustic detections. These [matrices](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/How-It-Works#2-make-tpws-files-start-time-peak-to-peak-amplitude-waveform-and-spectra-parameters) can be created manually by the user or with [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m). An example detection file (`DCPP01C_beakedwhale_detections.mat`) with detections are provided in [EndToEnd_Example_Test_Set](https://drive.google.com/drive/u/1/folders/0B1N3RJM5Uw4ha25lVEhLRF9FMUk) folder to test and learn how to use [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m).
+The input to the _DetEdit_ GUI is a Matlab binary file (`*TPWS1.mat`), which contains matrices of detection start times, peak-to-peak received levels, waveform, and spectra parameters from acoustic detections. These [matrices](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/How-It-Works#2-make-tpws-files-start-time-peak-to-peak-amplitude-waveform-and-spectra-parameters) can be created manually by the user or with [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m). Two example detection files with detections are provided in [EndToEnd_Example_Test_Set](https://drive.google.com/drive/u/1/folders/0B1N3RJM5Uw4ha25lVEhLRF9FMUk) folder to test and learn how to use [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m).
 
-* <a href="#Example1">Example 1: if the user has detection times, waveform and spectra of each detection</a>
-* <a href="#Example2">Example 2: if the user has detection times and waveform of each detection</a>
+* <a href="#Example1"> File containing start times and waveform of each detection: `DCPP01C_beakedwhale_detections_example1.mat`</a>
+* <a href="#Example2">File containing start times, waveform and spectra of each detection: `DCPP01C_beakedwhale_detections_example2.mat` </a>
 
 <a name='Example1'/>
 
-#### **Example 1: if the user has detection times, waveform and spectra of each detection**
+#### **Example file containing start times and waveform of each detection**
+
+The user is required to modify [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m) to match the directory paths, desired output file name, and variables provided from a detection file (`.mat`). The minimum required variables in the detection file to create a TPWS file are:
+* start detection times
+* waveform for each detection
+* transfer function: preamp gain per frequency  
+
+Spectra matrices and received levels (dB<sub>pp</sub> re 1uPa) for each detection would be computed. The user is required to specify several detection parameters: `fftLength`, `sampleRate` 
+
+
+<a name='Example2'/>
+
+#### **Example 2: if the user has detection times, waveform and spectra of each detection**
 
 Modify [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m) to match with your directory paths, desired output file name, and corresponding matrices names stored in your `.mat` file.
 The detection file (`DCPP01C_beakedwhale_detections.mat`) contains 4 variables:
@@ -306,13 +318,6 @@ end
 fullOutputFileName = [outputFileName,'_TPWS',num2str(iterationNum),'.mat'];
 save(fullfile(saveDir,fullOutputFileName),'MPP','MSP','MSN','MTT','f','-v7.3')
 ```
-
-
-<a name='Example2'/>
-
-#### **Example 2: if the user has detection times and waveform of each detection**
-
-The minimum required variables to create TPWS files with _make_TPWS_ are start times and the waveform of each detection. If spectra are not provided, _make_TPWs_ will require to specify the `fftLenght`, `sampleRate`, and highly recommended as well the `BandPassEdges`
 
 <a name='mkLTSAsessions'/>
 
