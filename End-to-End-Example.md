@@ -567,11 +567,11 @@ Elasped Time : 7.5421 s
 
 Invoke the interface again:
 
-![beaked_whale_example_results_itr2](https://user-images.githubusercontent.com/29802707/68273843-5eee9600-001c-11ea-84ca-ff92c789a1d2.PNG)
-
 ```Matlab
 >> detEdit(@EndToEnd_Example_Settings)
-``
+```
+
+![beaked_whale_example_results_itr2](https://user-images.githubusercontent.com/29802707/68273843-5eee9600-001c-11ea-84ca-ff92c789a1d2.PNG)
 
 <details>
 
