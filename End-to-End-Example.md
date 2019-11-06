@@ -571,8 +571,6 @@ Invoke the interface again:
 >> detEdit(@EndToEnd_Example_Settings)
 ```
 
-![beaked_whale_example_results_itr2](https://user-images.githubusercontent.com/29802707/68273843-5eee9600-001c-11ea-84ca-ff92c789a1d2.PNG)
-
 <details>
 
 _<summary>Click here to visualize printed information in Command Window</summary>_
@@ -600,6 +598,8 @@ END SESSION: 1 Start: 05-Feb-2013 05:48:18 End:05-Feb-2013 06:04:33
 ```
 
 </details>
+
+![beaked_whale_example_results_itr2](https://user-images.githubusercontent.com/29802707/68273843-5eee9600-001c-11ea-84ca-ff92c789a1d2.PNG)
 
 > Notice that the annotated false detections have been removed
 
