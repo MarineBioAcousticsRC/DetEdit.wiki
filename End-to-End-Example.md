@@ -228,6 +228,8 @@ Total Number of Detections for All Events = 2379
 Runtime : 20.4387 seconds
 ```
 
+[Edetect](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/Edetect.m) stores the received levels and spectra in the `TPWS` file without the preamp gain. _DetEdit_, in this case, will ask the user to provide the transfer function.
+
 </details>
 
 
@@ -237,12 +239,7 @@ The summary printed information in the Command Window will be stored automatical
 
 ### ii. `make_TPWS`: Provide detection times to create TPWS file
 
-The input to the _DetEdit_ GUI is a Matlab binary file (`*TPWS1.mat`), which contains matrices of detection start times, peak-to-peak received levels, waveform, and spectra parameters from acoustic detections. These [matrices](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/How-It-Works#2-make-tpws-files-start-time-peak-to-peak-amplitude-waveform-and-spectra-parameters) can be created manually by the user or with [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m). Two example detection files with detections are provided in [EndToEnd_Example_Test_Set](https://drive.google.com/drive/u/1/folders/0B1N3RJM5Uw4ha25lVEhLRF9FMUk) folder to test and learn how to use [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m).
-
-* <a href="#Example1"> File containing start times and waveform of each detection: `DCPP01C_beakedwhale_detections_example1.mat`</a>
-* <a href="#Example2">File containing start times, waveform and spectra of each detection: `DCPP01C_beakedwhale_detections_example2.mat` </a>
-
-<a name='Example1'/>
+The input to the _DetEdit_ GUI is a Matlab binary file (`*TPWS1.mat`), which contains matrices of detection start times, peak-to-peak received levels, waveform, and spectra parameters from acoustic detections. These [matrices](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/How-It-Works#2-make-tpws-files-start-time-peak-to-peak-amplitude-waveform-and-spectra-parameters) can be created manually by the user or with [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m). An example detection files with detections are provided in [EndToEnd_Example_Test_Set](https://drive.google.com/drive/u/1/folders/0B1N3RJM5Uw4ha25lVEhLRF9FMUk) folder to test and learn how to use [make_TPWS](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/make_TPWS.m).
 
 #### **Example file containing start times and waveform of each detection**
 
@@ -307,64 +304,6 @@ fullOutputFileName = [outputFileName,'_TPWS',num2str(iterationNum),'.mat'];
 save(fullfile(saveDir,fullOutputFileName),'MPP','MSP','MSN','MTT','f','-v7.3')
 ```
 
-<a name='Example2'/>
-
-#### **Example file containing start times, waveform, and spectra of each detection**
-
-A vector with the corresponding frequencies is required if the user provides spectra of detections. In addition, the user is required to specify a minimum received level (dB<sub>pp</sub> re 1uPa).
-
-The detection file (`DCPP01C_beakedwhale_detections_example2.mat`) contains 4 variables: 
-* _detTimes_ vector of detection start times.
-* _detWaveform_ is matrix of detection time series.
-* _detSpectra_ matrix of spectra.
-* _freqVector_ vector of frequencies.
-
-Modify _make_TPWS_ as follows:
-```Matlab
-% make_TPWS.m
-
-% Define input/output locations
-inDir = 'G:\EndToEnd_Example_Test_Set'; % identify folder containing detection files.
-myFileFlag = 'DCPP01C_beaked_whale_detections_example2.mat'; % include a string to match for identifying the files to be processed.
-iterationNum = 1; % Iteration number, usually 1 when creating TPWS files from scratch.
-saveDir = 'G:\EndToEnd_Example_Test_Set';
-outputFileName = 'DCPP01C_Cuviers';
-
-%% Begin calculations
-% Find all the files to be processed
-detectionFileList = dir(fullfile(inDir,myFileFlag));
-
-% Initialize variables
-fnew = [];
-MSP = [];
-MSN = [];
-MTT = [];
-MPP = [];
-
-% Iterate over each file, collecting and calculating the various
-% parameters.
-for iFile = 1:length(detectionFileList)
-    % load each detection file
-    thisDetFile = fullfile(detectionFileList(iFile).folder,...
-        detectionFileList(iFile).name);
-    load(thisDetFile)
-
-    [MPPnew,MTTnew,MSPnew,MSNnew,fnew] = make_TPWS_vars('timeSeries',detWaveform,...
-        'detectionTimes',detTimes,'signalSpectra',detSpectra,'f',freqVector,...
-        'peak2peakAmp',121);
-    
-    MPP = [MPP;MPPnew];
-    MTT = [MTT;MTTnew];
-    MSN = [MSN;MSNnew];
-    MSP = [MSP;MSPnew];
-    f   = fnew;
-end
-
-% Save output
-fullOutputFileName = [outputFileName,'_TPWS',num2str(iterationNum),'.mat'];
-save(fullfile(saveDir,fullOutputFileName),'MPP','MSP','MSN','MTT','f','-v7.3')
-```
-
 After executing the modified make_TPWS, a TPWS file (e.g. `DCPP01C_Cuviers_TPWS1.mat`) will be created in the specified folder.
 
 <a name='mkLTSAsessions'/>
@@ -414,6 +353,16 @@ ltsaDir = 'G:\EndToEnd_Example_Test_Set'; % identify folder containing ltsa file
 paramsUser.tfSelect = 40200; % freq used for transfer function, leave at 0 if no adjustment
 paramsUser.c4fd = 100; % Detections step size to estimate false detection rate
 paramsUser.threshRMS = 58; % default for < command, RMS threshold cutoff
+```
+
+If amplitude has not been adjusted for the preamp gain to received levels in the `TPWS` files, the user has to specify in the `EndToEnd_Example_Settings` file where to find the transfer function file and the frequency to calculate the peak-to-peak amplitude to received levels. Spectra are adjusted for all the corresponding frequencies. Add the following lines in `EndTo End_Example_Settings` file as follows:
+
+```
+line 19: % Specific input/output locations (comment them if not in use)
+line 20: tfName = 'G:\EndToEnd_Example_Test_Set'; % identify folder containing transfer function 
+line 21: % files (.tf). Required if spectra have not been calculated peak to received levels 
+
+line 38: paramsUser.tfSelect = 40200; % freq used for transfer function, leave at 0 if no adjustment
 ```
 
 Using `EndToEnd_Example_Settings.m`, the LTSA snippets for each detection bout is performed as follows:
