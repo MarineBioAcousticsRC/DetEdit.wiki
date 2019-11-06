@@ -515,13 +515,21 @@ END SESSION: 1 Start: 05-Feb-2013 05:48:18 End:05-Feb-2013 06:04:33
 ```
 </details>
 
-An example is shown on how to select signals as false detections. Although the selected signals here are from the same species, this selection is just for the purpose of showing how signals could be annotated as false detections and be remove posteriorly using [modDet](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/modDet.m).
+
+A batch of detections are annotated as false positives using the MATLAB's brushing tool as follows:
+- activate the brush by selecting Brush button ![Brush_icon_default](https://user-images.githubusercontent.com/29802707/58995478-3af70200-87a9-11e9-9a21-bbf8b9a22e32.PNG).
+- select detections by flagging the area of interest (highlighted in yellow).
+- press <kbd>r</kbd> to annotate selection as false positive, detections will be displayed in red as well as averaged sound pressure waveform and power spectra of the annotated detections. Detection times will be automatically saved in the corresponding `*FD.mat` file.
+
+> The selection performed here is just for the purpose of showing how signals are annotated as false detections.
 
 ![brushing_colors_numbers](https://user-images.githubusercontent.com/29802707/68271449-5fcff980-0015-11ea-88e2-a6f68a241d23.gif)
 
 <a name='modDet'/>
 
 ## 5. `modDet`: Clean up of TPWS files
+
+[modDet](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/modDet.m).
 
 <a name='summaryParams'/>
 
