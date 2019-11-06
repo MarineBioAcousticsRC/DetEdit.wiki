@@ -577,6 +577,7 @@ Invoke the interface again:
 
 _<summary>Click here to visualize printed information in Command Window</summary>_
 
+```Matlab
 >> detEdit(@EndToEnd_Example_Settings)
 No TF Applied
 Made new FD file
@@ -596,6 +597,7 @@ Press any other key to go forward
  No identified detections (ID)
  True Detections: 2203
 END SESSION: 1 Start: 05-Feb-2013 05:48:18 End:05-Feb-2013 06:04:33
+```
 
 </details>
 
