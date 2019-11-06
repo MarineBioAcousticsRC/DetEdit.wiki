@@ -521,9 +521,9 @@ A batch of detections are annotated as false positives using the MATLAB's brushi
 - select detections by flagging the area of interest (highlighted in yellow).
 - press <kbd>r</kbd> to annotate selection as false positive, detections will be displayed in red as well as averaged sound pressure waveform and power spectra of the annotated detections. Detection times will be automatically saved in the corresponding `*FD.mat` file.
 
-> The selection performed here is just for the purpose of showing how signals are annotated as false detections.
-
 ![brushing_colors_numbers](https://user-images.githubusercontent.com/29802707/68271449-5fcff980-0015-11ea-88e2-a6f68a241d23.gif)
+
+> The selection performed here is just for the purpose of showing how signals are annotated as false detections.
 
 <a name='modDet'/>
 
