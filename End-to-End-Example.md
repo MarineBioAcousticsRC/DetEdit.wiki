@@ -515,6 +515,10 @@ END SESSION: 1 Start: 05-Feb-2013 05:48:18 End:05-Feb-2013 06:04:33
 ```
 </details>
 
+An example is shown on how to select signals as false detections. Although the selected signals here are from the same species, this selection is just for the purpose of showing how signals could be annotated as false detections and be remove posteriorly using [modDet](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/modDet.m).
+
+![brushing_colors_numbers](https://user-images.githubusercontent.com/29802707/68271449-5fcff980-0015-11ea-88e2-a6f68a241d23.gif)
+
 <a name='modDet'/>
 
 ## 5. `modDet`: Clean up of TPWS files
