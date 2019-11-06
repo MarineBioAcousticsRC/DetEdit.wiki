@@ -515,8 +515,19 @@ The user can remove the annotated detections as false positive detections stored
 <details>
 
 _<summary>Click here to visualize printed information in Command Window</summary>_
-```Matlab
 
+```Matlab
+>> modDet
+Make new folder: G:\EndToEnd_Example_Test_Set\TPWS2
+No TF Applied
+ Removed too low:148
+Number of Starting Detections = 2231
+Number of Final Detections = 2203
+Save G:\EndToEnd_Example_Test_Set\TPWS2\DCPP01C_Cuviers_ID2.mat
+Done Modifying File
+Number Bouts : 1
+Save G:\EndToEnd_Example_Test_Set\TPWS2\DCPP01C_Cuviers_TPWS2.mat
+No parameters calculated
 ```
 </details>
 This will create `DCPP01C_Cuviers_TPWS2.mat` file in a new folder (`TPWS2` folder) within the current folder.
