@@ -565,6 +565,42 @@ Elasped Time : 7.5421 s
 
 </details>
 
+Invoke the interface again:
+
+```Matlab
+>> detEdit(@EndToEnd_Example_Settings)
+``
+
+![beaked_whale_example_results_itr2](https://user-images.githubusercontent.com/29802707/68273843-5eee9600-001c-11ea-84ca-ff92c789a1d2.PNG)
+
+<details>
+
+_<summary>Click here to visualize printed information in Command Window</summary>_
+
+>> detEdit(@EndToEnd_Example_Settings)
+No TF Applied
+Made new FD file
+ Removed too low:0
+ Removed 1 detections that do not match detection times
+Number Bouts : 1
+Loading LTSA Sessions, please wait ...
+Done Loading LTSA Sessions
+ Make new TD file
+Starting Session:  1
+Press 'b' key to go backward 
+Press any other key to go forward
+ BEGIN SESSION: 1
+ Detection times:2203
+ Test False Detection times:23
+ No False Detections
+ No identified detections (ID)
+ True Detections: 2203
+END SESSION: 1 Start: 05-Feb-2013 05:48:18 End:05-Feb-2013 06:04:33
+
+</details>
+
+> Notice that the annotated false detections have been removed
+
 <a name='summaryParams'/>
 
 ## 6. `summaryParams`: Create summary plots of annotated data
