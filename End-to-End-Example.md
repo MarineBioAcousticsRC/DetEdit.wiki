@@ -487,7 +487,32 @@ Done Loading LTSA Sessions
  Make new TD file
 Starting Session:  
 ```
+</details>
 
+![beaked_whale_example_results_make_TPWS](https://user-images.githubusercontent.com/29802707/68270846-a1f83b80-0013-11ea-928c-56091c0387af.PNG)
+
+<details>
+
+_<summary>Click here to visualize printed information in Command Window</summary>_
+
+```Matlab
+>> detEdit
+No TF Applied
+ Removed too low:148
+Number Bouts : 1
+Loading LTSA Sessions, please wait ...
+Done Loading LTSA Sessions
+Starting Session:  1
+Press 'b' key to go backward 
+Press any other key to go forward
+ BEGIN SESSION: 1
+ Detection times:2231
+ Test False Detection times:23
+ No False Detections
+ No identified detections (ID)
+ True Detections: 2231
+END SESSION: 1 Start: 05-Feb-2013 05:48:18 End:05-Feb-2013 06:04:33
+```
 </details>
 
 <a name='modDet'/>
