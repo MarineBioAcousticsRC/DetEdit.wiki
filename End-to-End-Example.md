@@ -468,7 +468,9 @@ Invoke the interface as follows:
 >> detEdit(@EndToEnd_Example_Settings)
 ```
 
-The user will be ask to select the starting session, press <kbd>1</kbd> to start with the first bout.
+Automatically the annotation files (`DCPP01C_Cuviers_FD1.mat`, `DCPP01C_Cuviers_TD1.mat`, `DCPP01C_Cuviers_ID1.mat`) are created in the same folder, where the annotations will be store accordingly. 
+
+The user will be asked to select the starting session, press <kbd>1</kbd> to start with the first bout.
 
 <details>
 
@@ -504,7 +506,20 @@ A batch of detections are annotated as false positives using the MATLAB's brushi
 
 ## 5. `modDet`: Clean up of TPWS files
 
-[modDet](https://github.com/MarineBioAcousticsRC/DetEdit/blob/master/modDet.m).
+The user can remove the annotated detections as false positive detections stored in `DCPP01C_Cuviers_FD1.mat` file from the `DCPP01C_Cuviers_TPWS1.mat` files as follows:
+
+```Matlab
+>> modDet(@EndToEnd_Example_Settings)
+```
+
+<details>
+
+_<summary>Click here to visualize printed information in Command Window</summary>_
+```Matlab
+
+```
+</details>
+This will create `DCPP01C_Cuviers_TPWS2.mat` file in a new folder (`TPWS2` folder) within the current folder.
 
 <a name='summaryParams'/>
 
