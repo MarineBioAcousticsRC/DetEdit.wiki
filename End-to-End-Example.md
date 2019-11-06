@@ -265,7 +265,7 @@ Modify _make_TPWS_ as follows:
 inDir = 'G:\EndToEnd_Example_Test_Set'; % identify folder containing detection files.
 myFileFlag = 'DCPP01C_beaked_whale_detections_example1.mat'; % include a string to match for identifying the files to be processed.
 iterationNum = 1; % Iteration number, usually 1 when creating TPWS files from scratch.
-saveDir = 'G:\EndToEnd_Example_Test_Set\TPWS';
+saveDir = 'G:\EndToEnd_Example_Test_Set';
 outputFileName = 'DCPP01C_Cuviers';
 
 %% Begin calculations
@@ -312,7 +312,7 @@ save(fullfile(saveDir,fullOutputFileName),'MPP','MSP','MSN','MTT','f','-v7.3')
 
 #### **Example file containing start times, waveform, and spectra of each detection**
 
-If the user provides spectra of detections, a vector with the corresponding frequencies must be given as well. In addition, the user is required to specify a minimum received level (dB<sub>pp</sub> re 1uPa).
+A vector with the corresponding frequencies is required if the user provides spectra of detections. In addition, the user is required to specify a minimum received level (dB<sub>pp</sub> re 1uPa).
 
 The detection file (`DCPP01C_beakedwhale_detections_example2.mat`) contains 4 variables: 
 * _detTimes_ vector of detection start times.
@@ -328,7 +328,7 @@ Modify _make_TPWS_ as follows:
 inDir = 'G:\EndToEnd_Example_Test_Set'; % identify folder containing detection files.
 myFileFlag = 'DCPP01C_beaked_whale_detections_example2.mat'; % include a string to match for identifying the files to be processed.
 iterationNum = 1; % Iteration number, usually 1 when creating TPWS files from scratch.
-saveDir = 'G:\EndToEnd_Example_Test_Set\TPWS';
+saveDir = 'G:\EndToEnd_Example_Test_Set';
 outputFileName = 'DCPP01C_Cuviers';
 
 %% Begin calculations
@@ -366,7 +366,7 @@ fullOutputFileName = [outputFileName,'_TPWS',num2str(iterationNum),'.mat'];
 save(fullfile(saveDir,fullOutputFileName),'MPP','MSP','MSN','MTT','f','-v7.3')
 ```
 
-After executing the modified make_TPWS, a TPWS file (e.g. `DCPP01C_Cuviers_TPWS1.mat`) will be created in the specified folder, in this case, the `TPWS` folder.
+After executing the modified make_TPWS, a TPWS file (e.g. `DCPP01C_Cuviers_TPWS1.mat`) will be created in the specified folder.
 
 <a name='mkLTSAsessions'/>
 
@@ -395,7 +395,7 @@ sampleRate = 200; % replace with your sample rate
 sp = 'Zc'; % species code 
 % Example:  '' (Unknown), 'De' (Dolphin), 'Pm' (sperm whale)
 % (See comments in initSpParams.m for more species codes)
-tpwsDir = 'G:\EndToEnd_Example_Test_Set\TPWS'; % identify folder containing TPWS files
+tpwsDir = 'G:\EndToEnd_Example_Test_Set'; % identify folder containing TPWS files
 
 % Specific input/output locations (comment them if not in use)
 % tfName = 'E:\MyTFfolder'; % identify folder containing transfer function 
@@ -412,7 +412,7 @@ ltsaDir = 'G:\EndToEnd_Example_Test_Set'; % identify folder containing ltsa file
 
 %% Bout preferences
 % paramsUser.threshRL = 130; % minimum RL threshold in dB peak-to-peak
-paramsUser.tfSelect = 0; % freq used for transfer function, leave at 0 if no adjustment
+paramsUser.tfSelect = 40200; % freq used for transfer function, leave at 0 if no adjustment
 paramsUser.c4fd = 100; % Detections step size to estimate false detection rate
 paramsUser.threshRMS = 58; % default for < command, RMS threshold cutoff
 ```
