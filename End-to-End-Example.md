@@ -517,7 +517,7 @@ The user can remove the annotated detections as false positive detections stored
 _<summary>Click here to visualize printed information in Command Window</summary>_
 
 ```Matlab
->> modDet
+>> modDet(@EndToEnd_Example_Settings)
 Make new folder: G:\EndToEnd_Example_Test_Set\TPWS2
 No TF Applied
  Removed too low:148
