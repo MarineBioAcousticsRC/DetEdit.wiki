@@ -533,6 +533,38 @@ No parameters calculated
 
 This will create `DCPP01C_Cuviers_TPWS2.mat` file in a new folder (`TPWS2` folder) within the current folder.
 
+### Visualize cleaned up TPWS in _DetEdit_
+
+The user can visualize the new `TPWS2` files by changing the iteration number to <kbd>2</kbd> in the `EndToEnd_Example_Settings` as follows:
+
+```Matlab
+line 12: iterationNum = 2; 
+```
+
+After, create the LTSA snippets for the `DCPP01C_Cuviers_TPWS2.mat` file:
+
+```Matlab
+>> mkLTSAsessions(@EndToEnd_Example_Settings)
+```
+
+<details>
+
+_<summary>Click here to visualize printed information in Command Window</summary>_
+
+```Matlab
+>> mkLTSAsessions
+No TF Applied 
+ Removed too low:148
+reading ltsa headers, please be patient ...
+done reading ltsa headers
+Number Bouts : 1
+Session: 1  Start: 05-Feb-2013 05:45:00  End:05-Feb-2013 06:22:30   Duration: 975.4317 sec
+Done with file G:\EndToEnd_Example_Test_Set\DCPP01C_Cuviers_TPWS1.mat
+Elasped Time : 13.6579 s
+```
+
+</details>
+
 <a name='summaryParams'/>
 
 ## 6. `summaryParams`: Create summary plots of annotated data
