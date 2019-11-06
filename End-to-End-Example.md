@@ -552,15 +552,15 @@ After, create the LTSA snippets for the `DCPP01C_Cuviers_TPWS2.mat` file:
 _<summary>Click here to visualize printed information in Command Window</summary>_
 
 ```Matlab
->> mkLTSAsessions
+>> mkLTSAsessions(@EndToEnd_Example_Settings)
 No TF Applied 
- Removed too low:148
+ Removed too low:0
 reading ltsa headers, please be patient ...
 done reading ltsa headers
 Number Bouts : 1
 Session: 1  Start: 05-Feb-2013 05:45:00  End:05-Feb-2013 06:22:30   Duration: 975.4317 sec
-Done with file G:\EndToEnd_Example_Test_Set\DCPP01C_Cuviers_TPWS1.mat
-Elasped Time : 13.6579 s
+Done with file G:\EndToEnd_Example_Test_Set\TPWS2\DCPP01C_Cuviers_TPWS2.mat
+Elasped Time : 7.5421 s
 ```
 
 </details>
