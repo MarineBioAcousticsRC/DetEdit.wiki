@@ -248,7 +248,7 @@ The user is required to modify [make_TPWS](https://github.com/MarineBioAcoustics
 * waveform for each detection
 * transfer function: preamp gain per frequency  
 
-The detection file (`DCPP01C_beakedwhale_detections_example1.mat`) contains 3 variables: 
+The detection file (`DCPP01C_beakedwhale_detections_example.mat`) contains 3 variables: 
 * _detTimes_ vector of detection start times
 * _detWaveform_ is matrix of detection time series.
 * _transferFunction_ matrix with frequency and gain values.
