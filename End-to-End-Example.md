@@ -475,7 +475,7 @@ The user will be ask to select the starting session, press <kbd>1</kbd> to start
 _<summary>Click here to visualize printed information in Command Window</summary>_
 
 ```Matlab
->> detEdit("EndToEnd_Example_Settings)
+>> detEdit(@EndToEnd_Example_Settings)
 No TF Applied
 Made new FD file
 Made new ID file
