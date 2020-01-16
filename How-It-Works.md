@@ -282,7 +282,7 @@ Other keyboard shortcuts to modify the interface settings, this will prompt the 
 |'<'|Change transformed received levels (dB<sub>rms </sub>) threshold|
 |`:`|Change received levels (dB<sub>pp </sub>) threshold|	
 |`^`|Change peak frequency threshold|
-
+|`e`|Re-label selected data <br> If points are brushed, the new label will be applied to the set of selected points with the chosen ID number. If no points are brushed, then all points in the current window with the selected ID will be re-labeled.| 
 
 <a name='Analysis'/>
 
