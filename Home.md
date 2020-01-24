@@ -12,6 +12,8 @@ A tool to visualize and annotate events from large acoustic datasets. It is high
 
 The tool has been used mainly to process extensive acoustic datasets of odontocete echolocation clicks and human impulsive noise. It can be used to process any stereotyped impulsive signals such as species-specific acoustic signals or calls from fish, crustaceans, bats, birds, insects, etc.
 
+[Download article: "DetEdit: A graphical user interface for annotating and editing events detected in long-term acoustic monitoring data](https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1007598&type=printable)
+
 ------------
 
 Get a quick view of the interface at [[Getting Started]], and learn more about [[How It Works]].
