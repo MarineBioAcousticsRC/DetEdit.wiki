@@ -4,7 +4,7 @@ The *DetEdit* repository contains two dataset examples of odontocete acoustic da
 1. <a href="#C2">**Case Study: Dolphins' Species**</a>
 1. <a href="#C3">**What Is The Next Step?**</a>
 
-Sample *DetEdit* files can be found at [Test datasets](https://drive.google.com/drive/folders/0B1N3RJM5Uw4ha25lVEhLRF9FMUk) Drive folder.
+Sample *DetEdit* files can be found at [Test datasets](https://drive.google.com/drive/folders/10fZwAyyfN54OgBxiBmOeHr2Iqw8e7XaD?usp=sharing) Drive folder.
 
 <a name='C1'/>
 
